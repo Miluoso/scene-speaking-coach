@@ -195,8 +195,10 @@ def main():
                         "atlas_scene": atlas_scene}
 
     meta = {
-        "version": "1.1",
-        "source": raw.get("meta", {}).get("source", ""),
+        "version": "1.2",
+        "source": (raw.get("meta", {}).get("source", "") or "")
+                  + (f"；来源标称话题数未校正，去空后实际入库 {stats['topics']} 个话题、{stats['questions']} 题"
+                     if raw.get("meta", {}).get("source") else ""),
         "source_license": "来源仓库无 LICENSE 文件；本文件只保留题目文本与中文方向标签，不含其英文回答与地道表达",
         "note": "tier 由提问形式判定：part3 为抽象/社会性讨论，part1 为个人化事实提问，unsure 无法判定。"
                 "draw_part3.py 默认只抽 part3。",

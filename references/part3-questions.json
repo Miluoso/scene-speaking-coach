@@ -1,7 +1,7 @@
 {
  "meta": {
-  "version": "1.1",
-  "source": "moo-gh/IELTS-Speaking-Preparation (235 topics)",
+  "version": "1.2",
+  "source": "moo-gh/IELTS-Speaking-Preparation (235 topics)；来源标称话题数未校正，去空后实际入库 233 个话题、1351 题",
   "source_license": "来源仓库无 LICENSE 文件；本文件只保留题目文本与中文方向标签，不含其英文回答与地道表达",
   "note": "tier 由提问形式判定：part3 为抽象/社会性讨论，part1 为个人化事实提问，unsure 无法判定。draw_part3.py 默认只抽 part3。",
   "typo_fix": {
