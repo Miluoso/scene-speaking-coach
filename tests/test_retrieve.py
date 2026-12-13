@@ -54,6 +54,32 @@ class RetrieveTest(unittest.TestCase):
         self.assertEqual(len(cards), 20)
         self.assertTrue(any(c["scene"] == "general" for c in cards))
 
+    def test_default_load_uses_full_deck_when_present(self):
+        deck = rc.load_deck(DECK, True)
+        full = REFS / "activation_deck_full.json"
+        if full.is_file():
+            import json
+            expected = json.loads(full.read_text(encoding="utf-8"))["deck"]
+            self.assertEqual({k: len(v) for k, v in deck.items()}, {k: len(v) for k, v in expected.items()})
+
+    def test_atlas_topic_filter(self):
+        cards = rc.retrieve(DECK, "cambridge_part3", 3, atlas_topic="technology")
+        self.assertTrue(cards)
+        self.assertTrue(all(c.get("topic") == "technology" for c in cards), [c.get("topic") for c in cards])
+
+    def test_unknown_atlas_topic_rejected(self):
+        with self.assertRaises(ValueError):
+            rc.retrieve(DECK, "cambridge_part3", 3, atlas_topic="no-such-topic")
+
+    def test_strict_topic_warns_when_unmatched(self):
+        import contextlib
+        import io
+        buf = io.StringIO()
+        with contextlib.redirect_stderr(buf):
+            cards = rc.retrieve(DECK, "cambridge_part3", 2, topic="money-&-expensive-things", strict_topic=True)
+        self.assertIn("未命中", buf.getvalue())
+        self.assertTrue(all(c.get("topic_matched") is False for c in cards))
+
     def test_books_in_order_includes_atlas(self):
         cards = base_deck()["deck"]["travel"]
         books = rc._books_in(cards)

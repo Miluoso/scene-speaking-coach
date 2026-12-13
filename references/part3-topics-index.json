@@ -1,934 +1,1400 @@
 {
  "furniture": {
   "scene": "cambridge_part3",
-  "n": 4
+  "n": 4,
+  "atlas_topic": "city",
+  "atlas_scene": "travel"
  },
  "shopping": {
   "scene": "cambridge_part3",
-  "n": 3
+  "n": 3,
+  "atlas_topic": "economy",
+  "atlas_scene": "cambridge_part3"
  },
  "picnic": {
   "scene": "cambridge_part3",
-  "n": 4
+  "n": 4,
+  "atlas_topic": "city",
+  "atlas_scene": "travel"
  },
  "recycling": {
   "scene": "cambridge_part3",
-  "n": 4
+  "n": 4,
+  "atlas_topic": "environment",
+  "atlas_scene": "cambridge_part3"
  },
  "sports": {
   "scene": "cambridge_part3",
-  "n": 4
+  "n": 4,
+  "atlas_topic": "sport",
+  "atlas_scene": "daily"
  },
  "texting": {
   "scene": "cambridge_part3",
-  "n": 4
+  "n": 4,
+  "atlas_topic": "technology",
+  "atlas_scene": "cambridge_part3"
  },
  "weekends": {
   "scene": "cambridge_part3",
-  "n": 4
+  "n": 4,
+  "atlas_topic": "daily",
+  "atlas_scene": "daily"
  },
  "hurrying-&-rushing": {
   "scene": "cambridge_part3",
-  "n": 4
+  "n": 4,
+  "atlas_topic": "daily",
+  "atlas_scene": "daily"
  },
  "behavior": {
   "scene": "cambridge_part3",
-  "n": 4
+  "n": 4,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "decision": {
   "scene": "cambridge_part3",
-  "n": 4
+  "n": 4,
+  "atlas_topic": "thinking",
+  "atlas_scene": "cambridge_part3"
  },
  "music": {
   "scene": "cambridge_part3",
-  "n": 4
+  "n": 4,
+  "atlas_topic": "daily",
+  "atlas_scene": "daily"
  },
  "songs-&-memorising": {
   "scene": "cambridge_part3",
-  "n": 4
+  "n": 4,
+  "atlas_topic": "thinking",
+  "atlas_scene": "cambridge_part3"
  },
  "memory": {
   "scene": "cambridge_part3",
-  "n": 4
+  "n": 4,
+  "atlas_topic": "thinking",
+  "atlas_scene": "cambridge_part3"
  },
  "weather": {
   "scene": "cambridge_part3",
-  "n": 5
+  "n": 5,
+  "atlas_topic": "nature",
+  "atlas_scene": "daily"
  },
  "jokes-&-comedy": {
   "scene": "cambridge_part3",
-  "n": 4
+  "n": 4,
+  "atlas_topic": "emotion",
+  "atlas_scene": "daily"
  },
  "going-abroad": {
   "scene": "cambridge_part3",
-  "n": 4
+  "n": 4,
+  "atlas_topic": "travel",
+  "atlas_scene": "travel"
  },
  "jobs": {
   "scene": "interview",
-  "n": 4
+  "n": 4,
+  "atlas_topic": "economy",
+  "atlas_scene": "cambridge_part3"
  },
  "prizes-&-awards": {
   "scene": "cambridge_part3",
-  "n": 4
+  "n": 4,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "parenting": {
   "scene": "cambridge_part3",
-  "n": 4
+  "n": 4,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "languages": {
   "scene": "cambridge_part3",
-  "n": 4
+  "n": 4,
+  "atlas_topic": "education",
+  "atlas_scene": "cambridge_part3"
  },
  "money-&-expensive-things": {
   "scene": "cambridge_part3",
-  "n": 4
+  "n": 4,
+  "atlas_topic": "economy",
+  "atlas_scene": "cambridge_part3"
  },
  "feeling-&-emotion": {
   "scene": "cambridge_part3",
-  "n": 4
+  "n": 4,
+  "atlas_topic": "emotion",
+  "atlas_scene": "daily"
  },
  "conversation": {
   "scene": "cambridge_part3",
-  "n": 4
+  "n": 4,
+  "atlas_topic": "technology",
+  "atlas_scene": "cambridge_part3"
  },
  "intelligence": {
   "scene": "cambridge_part3",
-  "n": 4
+  "n": 4,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "science": {
   "scene": "cambridge_part3",
-  "n": 4
+  "n": 4,
+  "atlas_topic": "science",
+  "atlas_scene": "cambridge_part3"
  },
  "reading-&-books": {
   "scene": "cambridge_part3",
-  "n": 4
+  "n": 4,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "news": {
   "scene": "cambridge_part3",
-  "n": 4
+  "n": 4,
+  "atlas_topic": "media",
+  "atlas_scene": "cambridge_part3"
  },
  "relationship": {
   "scene": "cambridge_part3",
-  "n": 2
+  "n": 2,
+  "atlas_topic": "thinking",
+  "atlas_scene": "cambridge_part3"
  },
  "technology": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "technology",
+  "atlas_scene": "cambridge_part3"
  },
  "environment": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "environment",
+  "atlas_scene": "cambridge_part3"
  },
  "food": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "daily",
+  "atlas_scene": "daily"
  },
  "animals": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "nature",
+  "atlas_scene": "daily"
  },
  "films": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "media",
+  "atlas_scene": "cambridge_part3"
  },
  "television": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "media",
+  "atlas_scene": "cambridge_part3"
  },
  "photography": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "arts",
+  "atlas_scene": "daily"
  },
  "neighbours": {
   "scene": "describe",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "public-transport": {
   "scene": "travel",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "travel",
+  "atlas_scene": "travel"
  },
  "daily-routine": {
   "scene": "cambridge_part3",
-  "n": 7
+  "n": 7,
+  "atlas_topic": "daily",
+  "atlas_scene": "daily"
  },
  "hometown": {
   "scene": "travel",
-  "n": 7
+  "n": 7,
+  "atlas_topic": "city",
+  "atlas_scene": "travel"
  },
  "accommodation": {
   "scene": "cambridge_part3",
-  "n": 7
+  "n": 7,
+  "atlas_topic": "city",
+  "atlas_scene": "travel"
  },
  "birthdays": {
   "scene": "cambridge_part3",
-  "n": 7
+  "n": 7,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "advertising": {
   "scene": "cambridge_part3",
-  "n": 7
+  "n": 7,
+  "atlas_topic": "economy",
+  "atlas_scene": "cambridge_part3"
  },
  "clothes": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "daily",
+  "atlas_scene": "daily"
  },
  "cooking": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "daily",
+  "atlas_scene": "daily"
  },
  "walking": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "thinking",
+  "atlas_scene": "cambridge_part3"
  },
  "singing": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "health",
+  "atlas_scene": "cambridge_part3"
  },
  "swimming": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "sport",
+  "atlas_scene": "daily"
  },
  "cycling": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "thinking",
+  "atlas_scene": "cambridge_part3"
  },
  "handwriting": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "education",
+  "atlas_scene": "cambridge_part3"
  },
  "mirrors": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "city",
+  "atlas_scene": "travel"
  },
  "dreams": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "rain": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "nature",
+  "atlas_scene": "daily"
  },
  "stars": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "education",
+  "atlas_scene": "cambridge_part3"
  },
  "trees": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "nature",
+  "atlas_scene": "daily"
  },
  "tea-&-coffee": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "watches": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "jewellery": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "bags": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "daily",
+  "atlas_scene": "daily"
  },
  "snacks": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "noise": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "economy",
+  "atlas_scene": "cambridge_part3"
  },
  "flowers": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "nature",
+  "atlas_scene": "daily"
  },
  "museums": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "history",
+  "atlas_scene": "cambridge_part3"
  },
  "staying-up-late": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "concentration": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "environment",
+  "atlas_scene": "cambridge_part3"
  },
  "colours": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "emotion",
+  "atlas_scene": "daily"
  },
  "names": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "daily",
+  "atlas_scene": "daily"
  },
  "borrowing-things": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "public-holidays": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "government",
+  "atlas_scene": "cambridge_part3"
  },
  "maps": {
   "scene": "travel",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "education",
+  "atlas_scene": "cambridge_part3"
  },
  "fixing-things": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "shoes": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "daily",
+  "atlas_scene": "daily"
  },
  "mornings": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "daily",
+  "atlas_scene": "daily"
  },
  "evenings": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "daily",
+  "atlas_scene": "daily"
  },
  "library": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "city",
+  "atlas_scene": "travel"
  },
  "hats": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "history": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "history",
+  "atlas_scene": "cambridge_part3"
  },
  "happiness": {
   "scene": "describe",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "technology",
+  "atlas_scene": "cambridge_part3"
  },
  "relaxation": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "plans": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "daily",
+  "atlas_scene": "daily"
  },
  "geography": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "education",
+  "atlas_scene": "cambridge_part3"
  },
  "insects": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "education",
+  "atlas_scene": "cambridge_part3"
  },
  "birds": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "nature",
+  "atlas_scene": "daily"
  },
  "sharing": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "clouds": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "education",
+  "atlas_scene": "cambridge_part3"
  },
  "magazines": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "media",
+  "atlas_scene": "cambridge_part3"
  },
  "pens-&-pencils": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "art": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "arts",
+  "atlas_scene": "daily"
  },
  "seaside": {
   "scene": "travel",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "nature",
+  "atlas_scene": "daily"
  },
  "scenery": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "nature",
+  "atlas_scene": "daily"
  },
  "gifts": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "hobby": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "daily",
+  "atlas_scene": "daily"
  },
  "plants": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "nature",
+  "atlas_scene": "daily"
  },
  "rules": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "education",
+  "atlas_scene": "cambridge_part3"
  },
  "buildings": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "city",
+  "atlas_scene": "travel"
  },
  "crowded-places": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "cars": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "thinking",
+  "atlas_scene": "cambridge_part3"
  },
  "websites": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "technology",
+  "atlas_scene": "cambridge_part3"
  },
  "parks": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "city",
+  "atlas_scene": "travel"
  },
  "tidiness": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "teachers": {
   "scene": "describe",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "education",
+  "atlas_scene": "cambridge_part3"
  },
  "social-media": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "headphones": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "technology",
+  "atlas_scene": "cambridge_part3"
  },
  "sports-programs": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "daily",
+  "atlas_scene": "daily"
  },
  "sport-team": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "sport",
+  "atlas_scene": "daily"
  },
  "childhood-activities": {
   "scene": "cambridge_part3",
-  "n": 12
+  "n": 12,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "life-stages": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "spare-time": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "daily",
+  "atlas_scene": "daily"
  },
  "the-area-you-live-in": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "the-city-you-live-in": {
   "scene": "travel",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "city",
+  "atlas_scene": "travel"
  },
  "views": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "city",
+  "atlas_scene": "travel"
  },
  "dream-and-ambition": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "economy",
+  "atlas_scene": "cambridge_part3"
  },
  "going-out": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "history",
+  "atlas_scene": "cambridge_part3"
  },
  "typing": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "education",
+  "atlas_scene": "cambridge_part3"
  },
  "public-places": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "government",
+  "atlas_scene": "cambridge_part3"
  },
  "older-people": {
   "scene": "describe",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "doing-something-well": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "work",
+  "atlas_scene": "interview"
  },
  "growing-vegetables-&-fruits": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "education",
+  "atlas_scene": "cambridge_part3"
  },
  "taking-a-break": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "economy",
+  "atlas_scene": "cambridge_part3"
  },
  "chatting": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "friends": {
   "scene": "describe",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "days-off": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "keys": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "mobile-phone": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "technology",
+  "atlas_scene": "cambridge_part3"
  },
  "old-buildings": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "city",
+  "atlas_scene": "travel"
  },
  "happy-things": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "emotion",
+  "atlas_scene": "daily"
  },
  "cash": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "apps": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "technology",
+  "atlas_scene": "cambridge_part3"
  },
  "health": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "health",
+  "atlas_scene": "cambridge_part3"
  },
  "politeness": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "education",
+  "atlas_scene": "cambridge_part3"
  },
  "education": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "education",
+  "atlas_scene": "cambridge_part3"
  },
  "sugar": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "nature": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "nature",
+  "atlas_scene": "daily"
  },
  "numbers": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "education",
+  "atlas_scene": "cambridge_part3"
  },
  "confidence": {
   "scene": "describe",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "emotion",
+  "atlas_scene": "daily"
  },
  "dictionaries": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "education",
+  "atlas_scene": "cambridge_part3"
  },
  "online-learning": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "technology",
+  "atlas_scene": "cambridge_part3"
  },
  "broken-promises": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "computers": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "technology",
+  "atlas_scene": "cambridge_part3"
  },
  "challenges": {
   "scene": "interview",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "education",
+  "atlas_scene": "cambridge_part3"
  },
  "carrying-things": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "daily",
+  "atlas_scene": "daily"
  },
  "noisy-and-quiet-places": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "city",
+  "atlas_scene": "travel"
  },
  "small-businesses": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "economy",
+  "atlas_scene": "cambridge_part3"
  },
  "wallets": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "ice-cream": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "economy",
+  "atlas_scene": "cambridge_part3"
  },
  "study-and-work": {
   "scene": "interview",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "economy",
+  "atlas_scene": "cambridge_part3"
  },
  "losing-things": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "travel-and-holidays": {
   "scene": "travel",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "travel",
+  "atlas_scene": "travel"
  },
  "staying-with-friends": {
   "scene": "describe",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "pets": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "thinking",
+  "atlas_scene": "cambridge_part3"
  },
  "family": {
   "scene": "describe",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "festivals": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "exercise": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "health",
+  "atlas_scene": "cambridge_part3"
  },
  "learning-new-skills": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "education",
+  "atlas_scene": "cambridge_part3"
  },
  "teamwork": {
   "scene": "interview",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "work",
+  "atlas_scene": "interview"
  },
  "concerts": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "arts",
+  "atlas_scene": "daily"
  },
  "internet": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "technology",
+  "atlas_scene": "cambridge_part3"
  },
  "seasons": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "nature",
+  "atlas_scene": "daily"
  },
  "sleep": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "health",
+  "atlas_scene": "cambridge_part3"
  },
  "hair": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "daily",
+  "atlas_scene": "daily"
  },
  "restaurants": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "economy",
+  "atlas_scene": "cambridge_part3"
  },
  "collecting-things": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "patience": {
   "scene": "describe",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "dancing": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "flying": {
   "scene": "travel",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "travel",
+  "atlas_scene": "travel"
  },
  "punctuality": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "thinking",
+  "atlas_scene": "cambridge_part3"
  },
  "theatre": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "arts",
+  "atlas_scene": "daily"
  },
  "stress": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "emotion",
+  "atlas_scene": "daily"
  },
  "smiling": {
   "scene": "describe",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "video-games": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "daily",
+  "atlas_scene": "daily"
  },
  "gardening": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "nature",
+  "atlas_scene": "daily"
  },
  "volunteering": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "breakfast": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "thinking",
+  "atlas_scene": "cambridge_part3"
  },
  "podcasts": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "media",
+  "atlas_scene": "cambridge_part3"
  },
  "exams": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "education",
+  "atlas_scene": "cambridge_part3"
  },
  "fast-food": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "daily",
+  "atlas_scene": "daily"
  },
  "chocolate": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "camping": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "daily",
+  "atlas_scene": "daily"
  },
  "hotels": {
   "scene": "travel",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "travel",
+  "atlas_scene": "travel"
  },
  "traffic": {
   "scene": "travel",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "city",
+  "atlas_scene": "travel"
  },
  "homework": {
   "scene": "interview",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "economy",
+  "atlas_scene": "cambridge_part3"
  },
  "coffee-shops": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "economy",
+  "atlas_scene": "cambridge_part3"
  },
  "celebrities": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "supermarkets": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "economy",
+  "atlas_scene": "cambridge_part3"
  },
  "emails-and-letters": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "health",
+  "atlas_scene": "cambridge_part3"
  },
  "parties": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "arts",
+  "atlas_scene": "daily"
  },
  "radio": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "media",
+  "atlas_scene": "cambridge_part3"
  },
  "school-subjects": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "education",
+  "atlas_scene": "cambridge_part3"
  },
  "souvenirs": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "markets": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "economy",
+  "atlas_scene": "cambridge_part3"
  },
  "baking": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "competition": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "sport",
+  "atlas_scene": "daily"
  },
  "weddings": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "diet": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "health",
+  "atlas_scene": "cambridge_part3"
  },
  "yoga": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "alcohol": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "perfume": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "public-speaking": {
   "scene": "interview",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "government",
+  "atlas_scene": "cambridge_part3"
  },
  "procrastination": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "running": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "sport",
+  "atlas_scene": "daily"
  },
  "loneliness": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "personality": {
   "scene": "describe",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "drawing": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "arts",
+  "atlas_scene": "daily"
  },
  "board-games": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "daily",
+  "atlas_scene": "daily"
  },
  "countryside": {
   "scene": "travel",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "motivation": {
   "scene": "interview",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "luck": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "sky": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "nature",
+  "atlas_scene": "daily"
  },
  "water": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "environment",
+  "atlas_scene": "cambridge_part3"
  },
  "mountains": {
   "scene": "travel",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "nature",
+  "atlas_scene": "daily"
  },
  "sunglasses": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "daily",
+  "atlas_scene": "daily"
  },
  "umbrellas": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "health",
+  "atlas_scene": "cambridge_part3"
  },
  "fishing": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "toys": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "housework": {
   "scene": "interview",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "city",
+  "atlas_scene": "travel"
  },
  "snow": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "writing": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "technology",
+  "atlas_scene": "cambridge_part3"
  },
  "honesty": {
   "scene": "describe",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "robots": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "technology",
+  "atlas_scene": "cambridge_part3"
  },
  "hiking": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "fashion": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "daily",
+  "atlas_scene": "daily"
  },
  "brands": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "economy",
+  "atlas_scene": "cambridge_part3"
  },
  "change": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "helping": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "newspapers": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "media",
+  "atlas_scene": "cambridge_part3"
  },
  "lunch": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "thinking",
+  "atlas_scene": "cambridge_part3"
  },
  "dinner": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "daily",
+  "atlas_scene": "daily"
  },
  "river": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "nature",
+  "atlas_scene": "daily"
  },
  "island": {
   "scene": "travel",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "moon": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "sunrise": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "age": {
   "scene": "cambridge_part3",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "respect": {
   "scene": "describe",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  },
  "kindness": {
   "scene": "describe",
-  "n": 6
+  "n": 6,
+  "atlas_topic": "society",
+  "atlas_scene": "cambridge_part3"
  }
 }

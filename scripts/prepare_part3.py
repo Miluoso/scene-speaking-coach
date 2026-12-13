@@ -42,6 +42,51 @@ TYPO_FIX = {
     "  ": " ",
 }
 
+# Part 3 话题是 233 个具体 slug（picnic / recycling / money-&-expensive-things），
+# 卡库话题是 Word Atlas 的 19 个大类。直接用 slug 检索卡库只有 39.9% 命中，
+# 所以在这里做一次显式映射：slug + 题面关键词 → 19 个大类之一，抽题时给教练正确的检索词。
+ATLAS_TOPIC_RULES = {
+    "society": ["society", "social", "people", "community", "behaviour", "behavior", "tradition",
+                "culture", "family", "friend", "neighbour", "neighbor", "generation", "gender",
+                "charity", "volunteer", "law", "crime", "religion", "festival", "gift", "prize"],
+    "economy": ["money", "econom", "price", "expensive", "cost", "income", "salary", "job", "work",
+                "career", "business", "shop", "shopping", "market", "advertis", "consumer", "tax"],
+    "government": ["government", "politic", "policy", "public", "citizen", "state", "leader", "vote",
+                   "regulation", "law"],
+    "technology": ["technolog", "computer", "internet", "phone", "texting", "online", "digital",
+                   "app", "robot", "device", "smartphone", "social media"],
+    "science": ["science", "research", "space", "experiment", "discover", "invent"],
+    "education": ["educat", "school", "study", "student", "teacher", "learn", "exam", "university",
+                  "homework", "course", "language"],
+    "health": ["health", "doctor", "hospital", "ill", "sick", "fitness", "exercise", "diet", "sleep",
+               "stress", "medicine", "mental"],
+    "media": ["media", "news", "television", "tv", "film", "movie", "radio", "journal", "celebrity",
+              "newspaper", "entertain"],
+    "environment": ["environment", "climate", "pollution", "recycl", "waste", "energy", "green",
+                    "plastic", "sustainab", "litter", "water"],
+    "thinking": ["think", "decision", "memory", "memoris", "memoriz", "opinion", "idea", "belief",
+                 "logic", "habit", "attitude", "imagination", "creativ"],
+    "history": ["history", "histor", "past", "tradition", "museum", "ancient", "heritage"],
+    "nature": ["nature", "animal", "plant", "weather", "season", "forest", "sea", "mountain",
+               "river", "bird", "garden", "flower"],
+    "travel": ["travel", "trip", "holiday", "tour", "abroad", "airport", "hotel", "transport",
+               "journey", "vacation", "visa"],
+    "city": ["city", "town", "urban", "street", "building", "traffic", "park", "village",
+             "accommodation", "house", "home", "furnitur"],
+    "work": ["work", "career", "colleague", "office", "manager", "boss", "interview", "employ",
+             "profession", "job", "team"],
+    "daily": ["daily", "routine", "weekend", "morning", "evening", "chore", "cook", "meal", "food",
+              "clothes", "fashion", "shopping", "hobby", "music", "sport", "game",
+              "bag", "hair", "camp", "hurry", "rush", "name", "plan", "sunglasses", "shoes"],
+    "emotion": ["emotion", "feel", "happy", "sad", "anger", "angry", "fear", "worry", "smile",
+                "laugh", "joke", "comedy", "surprise", "stress", "mood", "confidence"],
+    "arts": ["art", "paint", "draw", "craft", "design", "photograph", "dance", "theatre", "theater",
+             "concert", "instrument"],
+    "sport": ["sport", "game", "football", "basketball", "swim", "run", "gym", "exercise",
+              "competition", "team", "match"],
+}
+DEFAULT_ATLAS_TOPIC = "society"
+
 
 def fix_text(s: str, stats=None) -> str:
     for bad, good in TYPO_FIX.items():
@@ -67,6 +112,43 @@ def tier_of(q: str) -> str:
     return "unsure"
 
 
+def atlas_topic_of(slug: str, questions) -> str:
+    """把 Part 3 的具体话题 slug 映射到 Word Atlas 的 19 个大类。
+
+    打分依据：slug 命中次数权重 2，题面命中次数权重 1；全不命中时落到 DEFAULT_ATLAS_TOPIC。
+    """
+    text = slug.replace("-", " ").replace("&", " ").lower()
+    qtext = " ".join(q.get("q", "") for q in questions).lower()
+    best, best_score = DEFAULT_ATLAS_TOPIC, 0
+    for topic, kws in ATLAS_TOPIC_RULES.items():
+        score = 2 * sum(1 for k in kws if k in text) + sum(1 for k in kws if k in qtext)
+        if score > best_score:
+            best, best_score = topic, score
+    return best
+
+
+def atlas_scene_map(atlas_deck_path=None):
+    """从 atlas 卡库读出「atlas topic → 场景桶」的真实分布，不依赖其它脚本的常量。"""
+    path = Path(atlas_deck_path) if atlas_deck_path else HERE / "references" / "activation_deck_atlas.json"
+    if not path.is_file():
+        return {}
+    data = json.loads(path.read_text(encoding="utf-8"))
+    mapping = {}
+    for sid, cards in data.get("deck", {}).items():
+        for c in cards:
+            t = c.get("topic")
+            if t and t not in mapping:
+                mapping[t] = sid
+    return mapping
+
+
+def atlas_scene_of(atlas_topic: str, mapping=None) -> str:
+    """Word Atlas 的 19 个大类落在本 Skill 的哪个场景桶里（按卡库实际分布）。"""
+    if mapping and atlas_topic in mapping:
+        return mapping[atlas_topic]
+    return "cambridge_part3"
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--raw", required=True, help="原始题库 JSON 路径")
@@ -75,6 +157,7 @@ def main():
     a = ap.parse_args()
 
     raw = json.loads(Path(a.raw).read_text(encoding="utf-8"))
+    scene_map = atlas_scene_map()
     topics = raw.get("topics", {})
     stats = {"topics": 0, "questions": 0, "by_tier": {}, "fixed": 0, "trimmed": 0}
     out_topics = {}
@@ -102,8 +185,14 @@ def main():
         if not qs:
             continue
         stats["topics"] += 1
-        out_topics[topic] = {"scene": scene, "questions": qs}
-        index[topic] = {"scene": scene, "n": len(qs)}
+        atlas_topic = atlas_topic_of(topic, qs)
+        stats["by_atlas_topic"] = stats.get("by_atlas_topic", {})
+        stats["by_atlas_topic"][atlas_topic] = stats["by_atlas_topic"].get(atlas_topic, 0) + 1
+        atlas_scene = atlas_scene_of(atlas_topic, scene_map)
+        out_topics[topic] = {"scene": scene, "atlas_topic": atlas_topic,
+                             "atlas_scene": atlas_scene, "questions": qs}
+        index[topic] = {"scene": scene, "n": len(qs), "atlas_topic": atlas_topic,
+                        "atlas_scene": atlas_scene}
 
     meta = {
         "version": "1.1",

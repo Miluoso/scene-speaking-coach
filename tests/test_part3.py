@@ -111,6 +111,54 @@ class DrawTest(unittest.TestCase):
             if g["direction"] in dp.ANGLE_SECTION:
                 self.assertTrue(g["angle_section"])
 
+    def test_every_topic_has_atlas_topic(self):
+        atlas = atlas_deck()
+        valid = {c["topic"] for cards in atlas["deck"].values() for c in cards if c.get("topic")} if atlas else set()
+        idx = topic_index()
+        for t, v in idx.items():
+            self.assertIn("atlas_topic", v, t)
+            self.assertTrue(v["atlas_topic"], t)
+            if valid:
+                self.assertIn(v["atlas_topic"], valid, f"{t} 映射到不存在的 atlas topic {v['atlas_topic']}")
+
+    def test_mapping_has_no_unmapped_topics(self):
+        """slug + 题面关键词都无信号的话题不应太多（默认值兜底即可覆盖）。"""
+        idx = topic_index()
+        counts = {}
+        for v in idx.values():
+            counts[v["atlas_topic"]] = counts.get(v["atlas_topic"], 0) + 1
+        self.assertLessEqual(counts.get(pp.DEFAULT_ATLAS_TOPIC, 0) / len(idx), 0.40,
+                             f"落到默认话题的比例过高：{counts.get(pp.DEFAULT_ATLAS_TOPIC)}/{len(idx)}")
+
+    def test_atlas_hint_uses_structured_topic(self):
+        idx = topic_index()
+        for g in dp.draw(self.data, 10, seed=9, topics_index=idx):
+            self.assertIn("--atlas-topic", g["atlas_hint"])
+            self.assertIn(g["atlas_topic"], g["atlas_hint"])
+
+    def test_atlas_topic_hint_resolves_in_deck(self):
+        """hint 给出的（场景, atlas topic）组合必须真的能取到卡——这是 B1 的回归测试。"""
+        import retrieve_cards as rc
+        idx = topic_index()
+        deck = rc.load_deck(rc.DEFAULT_DECK, True)
+        pairs = set()
+        for sid, cards in deck.items():
+            for c in cards:
+                if c.get("topic"):
+                    pairs.add((sid, c["topic"]))
+        missing = [(t, v["atlas_scene"], v["atlas_topic"]) for t, v in idx.items()
+                   if (v["atlas_scene"], v["atlas_topic"]) not in pairs]
+        self.assertEqual(missing, [], f"{len(missing)} 个话题的 atlas 指引在卡库里取不到卡")
+
+    def test_sample_topics_really_return_matching_cards(self):
+        import retrieve_cards as rc
+        idx = topic_index()
+        for t in list(idx)[:5]:
+            v = idx[t]
+            cards = rc.retrieve(rc.DEFAULT_DECK, v["atlas_scene"], 3, atlas_topic=v["atlas_topic"])
+            self.assertTrue(cards, t)
+            self.assertTrue(all(c.get("topic") == v["atlas_topic"] for c in cards), t)
+
 
 if __name__ == "__main__":
     unittest.main()

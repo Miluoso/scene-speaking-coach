@@ -26,17 +26,23 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
-      - name: 卡库与题库数据校验
+      - name: 卡库、题库与状态机校验
         run: python -m unittest discover -s tests -t tests -v
-      - name: dist 包一致性
-        run: python scripts/package_skill.py --check
+      - name: 数据一致性（全量卡库 / dist 包）
+        run: |
+          python scripts/build_full_deck.py --check
+          python scripts/package_skill.py --check
       - name: 脚本命令冒烟
         run: |
           python scripts/retrieve_cards.py --list-scenes
           python scripts/retrieve_cards.py --scene travel --n 3
+          python scripts/retrieve_cards.py --scene cambridge_part3 --n 3 --atlas-topic technology
           python scripts/draw_part3.py --random --n 1 --seed 1
+          python scripts/record_activation.py --state /tmp/state.json --en "to be fair" --scene daily
+          python scripts/record_activation.py --state /tmp/state.json --report
           python scripts/export_reviewlog.py --demo --out /tmp/reviewlog.csv
           python scripts/build_activation_deck.py --help > /dev/null
           python scripts/merge_atlas.py --help > /dev/null
+          python scripts/build_full_deck.py --help > /dev/null
           python scripts/prepare_part3.py --help > /dev/null
           python scripts/package_skill.py --help > /dev/null

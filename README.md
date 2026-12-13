@@ -1,4 +1,4 @@
-# 场景化英语口语陪练 Skill
+﻿# 场景化英语口语陪练 Skill
 
 标准 Agent Skill：把文件夹装进支持 `SKILL.md` 的客户端，AI 按场景开场、在对话内纠错、给地道表达替换、听不懂时降级救援，并把笔记里的固定表达与 Word Atlas 话题搭配在对话中逼出来用；需要练雅思 Part 3 时另有抽题 + 观点角度的一条路径。与「雅思遗忘体检」相互独立，仅以一份 CSV 数据格式对接。
 
@@ -18,33 +18,47 @@
 
 ## 卡库构成
 
-两份卡库合并检索，`scripts/retrieve_cards.py` 会同时装载：
+两份源卡库合并成一份全量卡库（`activation_deck_full.json`），检索脚本与纯文本宿主都读同一份：
 
 | 来源 | 张数 | 场景标签 | 说明 |
 |---|---|---|---|
-| 作品一三本笔记（`activation_deck.json`） | 1220 | 92（7.5%） | 英语重点短语 149 / 六级真题核心词组 798 / 雅思真题拓展词组 273，其余 1128 张无场景标签，落 general 桶 |
-| Word Atlas 搭配（`activation_deck_atlas.json`） | 5474 | 5474（100%） | CC BY 4.0，CEFR B1–C2 且带搭配的词条，按 19 个话题归入四个场景 |
-| 合计 | 6694 | 5566（83.1%） | 按 en 去重，两份卡库零重复 |
+| 作品一三本笔记（`activation_deck.json`） | 1220 | 98（8.0%） | 英语重点短语 149 / 六级真题核心词组 798 / 雅思真题拓展词组 273，其余落 general 桶 |
+| Word Atlas 搭配（`activation_deck_atlas.json`） | 5474 | 5474（100%） | CC BY 4.0，CEFR B1–C2 且带搭配的词条，按 19 个话题归入五个场景 |
+| 合计（`activation_deck_full.json`） | 6694 | 5565（83.1%） | 按 en 去重，两份卡库零重复 |
 
-合并后按场景的卡量：travel 295 / interview 366 / daily 1885 / cambridge_part3 3006 / describe 14。`describe`（人物与物品描述）在 Word Atlas 的话题体系里没有对应分类，保持原有 14 张，不扩容。
+合并后按场景的卡量与来源：
+
+| 场景 | 卡数 | 主要来源 | 可用性 |
+|---|---|---|---|
+| cambridge_part3 | 2970 | Word Atlas 2927 + 笔记 43 | 充足 |
+| daily | 1796 | Word Atlas 1781 + 笔记 15 | 充足 |
+| interview | 364 | Word Atlas 353 + 笔记 11 | 够用 |
+| travel | 292 | Word Atlas 277 + 笔记 15 | 够用 |
+| describe | 143 | Word Atlas 136 + 笔记 7 | 偏薄：Word Atlas 没有"人物/物品描述"分类，按外观、材质、气味、性格关键词挑出 136 张搭配补入，取卡不足 14 张时由 general 兜底 |
+| general | 1129 | 全部来自笔记 | 无场景标签的通用表达，各场景兜底 |
+
+场景标签覆盖率 83.1% 是"打标率"，不等于每个场景都均衡：`describe` 与 `travel` 的实际可用卡量明显少于 `cambridge_part3`，上表按场景列出真实数字。
 
 ## 主动激活怎么落地
 
 作品一三本笔记只有英文 + 中文释义，没有语境，认得但开不了口；把被动词汇变主动需要提取练习 + 语境化（`references/research.md`）。实现路径：
 
 1. `scripts/build_activation_deck.py` 把作品一 v9 源文件里的三本笔记编译成带触发时机的卡库；
-2. `scripts/merge_atlas.py` 把 Word Atlas 的话题分类与搭配编译成带场景标签的卡库；
-3. `scripts/retrieve_cards.py` 按当前场景 / 话题 / 来源取卡，每张卡带 `hint`（何时该用）；
-4. 对话中按 `hint` 铺情境，用户先说，说不出再按"中文锚点 → 首字母 → 半成品 → 完整答案"逐级提示，每级留一次补说机会；
-5. 记录成功提取次数，跨话题用对才降频；靠提示才说出的下次优先复现。
+2. `scripts/merge_atlas.py` 把 Word Atlas 的话题分类与搭配编译成带场景标签的卡库，并按语义关键词补 `describe` 桶；
+3. `scripts/build_full_deck.py` 合并两份卡库，供不能执行脚本的宿主直接读（卡量与脚本路径一致，不再出现"回退路径只有十几张"的断层）；
+4. `scripts/retrieve_cards.py` 按场景 / 来源 / atlas 话题取卡，每张卡带 `hint`；给 `--state` 时把待复现的卡排到最前；
+5. 对话中按 `hint` 铺情境，用户先说，说不出再按"中文锚点 → 首字母 → 半成品 → 完整答案"逐级提示；
+6. 用户自己说出后，`scripts/record_activation.py --state activate_state.json --en "<表达>" --scene <场景>` 记一次；累计 3 次且跨 2 个场景才算激活，已激活的卡默认不再抽。
+
+状态文件是可选的：不给它，激活判定只在本次会话内有效，SKILL.md 不允许凭记忆断言跨会话进度。
 
 规则细节见 `references/activation.md`。
 
 ## Part 3 观点陪练
 
-1. `scripts/draw_part3.py --random --n 1` 抽题。题库 1351 题 / 233 话题，按提问形式分三层：part3 272 题（抽象讨论）、part1 845 题（个人化事实提问）、unsure 234 题。默认只抽 part3，避免抽到 `Do you have a lot of furniture in your home?` 这类个人题。
+1. `scripts/draw_part3.py --random --n 1` 抽题。题库 1351 题 / 233 话题，按提问形式分三层：part3 272 题（抽象讨论）、part1 845 题（个人化事实提问）、unsure 234 题。默认只抽 part3 这 272 题，其余两层保留在库里供 `--tier any` 使用。
 2. 按返回的 `direction` 查 `references/part3-angle-framework.md`，给 2–3 个中文角度 + 一个论证套路。
-3. `scripts/retrieve_cards.py --scene cambridge_part3 --topic <topic>` 取该话题搭配，埋进对话让用户用出来。
+3. 按返回的 `atlas_topic`（Part 3 话题 → Word Atlas 19 个大类的显式映射）取搭配：`scripts/retrieve_cards.py --scene cambridge_part3 --atlas-topic <atlas_topic>`。不用 `--topic`，那是文本子串匹配，233 个话题里只有 39.9% 能在搭配文本里命中。
 4. 收尾按 CSV 格式导出复习日志。
 
 ## 安装
@@ -104,6 +118,7 @@ scene-speaking-coach/
 │   ├── activation.md                 主动激活协议（埋点 → 先提取 → 分级提示 → 跨场景判定）
 │   ├── activation_deck.json          作品一三本笔记卡库（1220 张）
 │   ├── activation_deck_atlas.json    Word Atlas 搭配卡库（5474 张，CC BY 4.0）
+│   ├── activation_deck_full.json     合并后的全量卡库（6694 张，检索与纯文本宿主共用）
 │   ├── note-activation.md            CSV 导出格式 + 标签树
 │   ├── part3-questions.json          Part 3 题库（1351 题，带 tier 分层）
 │   ├── part3-topics-index.json       话题 → 场景 + 题量
@@ -112,9 +127,11 @@ scene-speaking-coach/
 │   └── research.md                   研究依据与数据口径
 ├── scripts/
 │   ├── build_activation_deck.py      作品一笔记 → 卡库
-│   ├── merge_atlas.py                Word Atlas → 场景卡库
-│   ├── retrieve_cards.py             按场景 / 书目 / 话题取卡
-│   ├── prepare_part3.py              第三方题库 → 带 tier 的题面数据
+│   ├── merge_atlas.py                Word Atlas → 场景卡库（含 describe 桶）
+│   ├── build_full_deck.py            两份卡库 → 全量卡库
+│   ├── retrieve_cards.py             按场景 / 书目 / atlas 话题取卡，可接状态文件
+│   ├── record_activation.py          记录一次成功提取，维护激活状态文件
+│   ├── prepare_part3.py              第三方题库 → 带 tier 与 atlas_topic 的题面数据
 │   ├── draw_part3.py                 按话题抽 Part 3 题
 │   ├── export_reviewlog.py           导出作品一可导入 CSV
 │   └── package_skill.py              打包 dist 并做一致性校验
@@ -126,7 +143,7 @@ scene-speaking-coach/
 ## 校验
 
 ```bash
-python3 -m unittest discover -s tests -t tests -v    # 45 个测试
+python3 -m unittest discover -s tests -t tests -v    # 68 个测试
 python3 scripts/package_skill.py --check             # dist 与仓库一致性
 ```
 
@@ -134,16 +151,19 @@ CI 在三个 Python 版本上跑同一套测试，并冒烟全部脚本命令。
 
 ## 能力边界
 
-- 不做音素级发音打分（无 ASR / GOP 管线），只做语言层、语用层纠错。
+- 不做音素级发音打分，也不做发音打分（无 ASR / GOP 管线），只做语言层、语用层纠错；description 里的触发词为"纠正语法用词"，不含发音。
 - 不承诺实时延迟指标，取决于宿主语音通道。
 - 笔记归类用规则 + 标签树，不额外接小模型。
 - 不自建记忆库与账号体系，复习交给作品一；两端导入导出为手动触发。
+- 激活进度跨会话需要用户提供状态文件；不给状态文件时只在本次会话内判定。
+- Part 3 的英文表达由客户端模型临场组织，本 Skill 提供角度与搭配，不保证逐句地道。
 - 不做零基础启蒙，不替代真人，不做考试分数认证。
 - 1 / 3 / 7 天延时复现依赖宿主定时任务，Skill 自身不能主动推送。
-- `describe` 场景只有 14 张卡，词库不覆盖该话题，激活靠话题而非数量。
+- `describe` 只有 143 张卡（其中 Word Atlas 供给 136 张），`travel` 292 张，明显少于 `cambridge_part3` 的 2970 张，场景间不均衡。
 
 ## 版本记录
 
+- **v1.4.0**：修复标签与检索链路。`describe` 桶原来 14 张全是"影响/惊讶/特征"类抽象表达，现改为只按外貌、材质、气味、性格关键词打标（笔记侧 7 张），并由 Word Atlas 补 136 张搭配，`describe` 合计 143 张；`draw_part3.py` 改为输出 `atlas_topic` 并用 `--atlas-topic` 精确过滤（原 `--topic` 文本匹配在 233 个话题中仅 39.9% 命中）；新增 `build_full_deck.py` 固化全量卡库，纯文本宿主回退路径的卡量从十几张升到与脚本路径一致；新增可选激活状态文件（`record_activation.py` + `retrieve_cards.py --state`）；`retrieve_cards.py` 增 `--strict-topic` 告警与 `--atlas-topic`；README 补各场景卡数与来源明细、Part 3 题库口径、客户端模型依赖说明；测试 45 → 68 项。
 - **v1.3.1**：删除不属于 Skill 形态的附属指令文本与相关渠道说明，`references/research.md` 同步去掉对应条目；dist 重打包，文件数 25 → 24。
 - **v1.3.0**：卡库扩容与 Part 3 观点层。新增 Word Atlas 场景卡库（5474 张，CC BY 4.0，场景标签覆盖率 7.5% → 83.1%）；新增 Part 3 题库与话题索引（1351 题 / 233 话题，按提问形式分 part3 / part1 / unsure 三层，默认只抽 part3）、原创观点角度框架、`draw_part3.py`；`build_activation_deck.py` 默认源路径由写死的 v8 绝对路径改为 v9 相对定位并给出缺失提示；`retrieve_cards.py` 增加场景校验、`--n` 上限、`--no-atlas`、`--list-scenes`；`export_reviewlog.py` 对未知类别告警并自动创建输出目录；新增 40 项 unittest 与 CI。
 - **v1.2.1**：新增 `references/speaking-elements.md`，把 78 条市面元素中属口语陪练范畴的部分逐条落到现状与处置。`SKILL.md` 必读表、本文件结构树各增加一行指向该文件，工作流逻辑不变。
@@ -162,3 +182,4 @@ Word Atlas 词库与 Part 3 题库的来源、许可、署名与实际改动见 
 ## License
 
 MIT（第三方数据另按各自许可，见 `THIRD_PARTY_NOTICES.md`）
+

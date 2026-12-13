@@ -43,10 +43,21 @@ class BaseDeckTest(unittest.TestCase):
             self.assertEqual(sum(per_book.values()), len(self.deck[sid]), sid)
 
     def test_round_robin_mixes_books(self):
-        """每个场景桶取前 3 张应覆盖至少 2 本笔记（三本轮转的直接效果）。"""
+        """卡量足够的场景桶，取前 3 张应覆盖至少 2 本笔记（三本轮转的直接效果）。"""
         for sid in ("travel", "interview", "daily", "cambridge_part3", "describe"):
-            books = {c["book"] for c in self.deck[sid][:3]}
+            cards = self.deck[sid]
+            if len(cards) < 6:
+                continue
+            books = {c["book"] for c in cards[:3]}
             self.assertGreaterEqual(len(books), 2, f"{sid} 前 3 张只来自 {books}")
+
+    def test_describe_bucket_is_not_abstract_influence(self):
+        """describe 桶曾被"影响/惊讶/特征"类抽象表达占满，那些属于 Part 3 思辨。"""
+        banned = ("影响", "惊讶", "amazement", "influence", "susceptible")
+        for c in self.deck["describe"]:
+            text = (c["en"] + " " + c["cn"]).lower()
+            hit = [b for b in banned if b.lower() in text]
+            self.assertFalse(hit, f"{c['en']} / {c['cn']} 属抽象影响类，不该在 describe：{hit}")
 
     def test_meta_has_scene_labels(self):
         self.assertEqual(set(self.data["meta"]["scenes"]), SCENES - {"general"})

@@ -5,7 +5,8 @@
    "travel": "旅行·机场·问路",
    "interview": "面试·职场",
    "daily": "日常·偏好·生活",
-   "cambridge_part3": "雅思 Part 3·社会思辨"
+   "cambridge_part3": "雅思 Part 3·社会思辨",
+   "describe": "雅思 Part 2·人/物描述"
   },
   "source": "Word Atlas contributors — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)。来源 https://github.com/designfuchen/word-atlas 的 data/word-atlas.json。本文件为修改后使用：只保留 CEFR B1–C2 且有 col 搭配的词条，按话题归入场景，每条取 1 个搭配拆为 en/cn 两字段，并与作品一卡库去重。",
   "params": {
@@ -26,10 +27,11 @@
    "skipped_no_col": 0,
    "skipped_level": 1824,
    "by_scene": {
-    "travel": 280,
-    "interview": 355,
-    "daily": 1870,
-    "cambridge_part3": 2969,
+    "travel": 277,
+    "interview": 353,
+    "daily": 1781,
+    "cambridge_part3": 2927,
+    "describe": 136,
     "general": 0
    },
    "by_topic": {
@@ -52,20 +54,13 @@
     "government": 205,
     "science": 325,
     "environment": 145
-   }
+   },
+   "describe_from_atlas": 136,
+   "describe_capped": 0
   }
  },
  "deck": {
   "travel": [
-   {
-    "en": "wooden hut",
-    "cn": "木屋",
-    "book": "Word Atlas 搭配",
-    "scene": "travel",
-    "conf": "topic",
-    "topic": "travel",
-    "hint": "想表达「木屋」时用 wooden hut（话题：travel）"
-   },
    {
     "en": "a block of flats",
     "cn": "一栋公寓楼",
@@ -1516,15 +1511,6 @@
     "hint": "想表达「高速公路出口」时用 expressway exit（话题：travel）"
    },
    {
-    "en": "a glass dome",
-    "cn": "玻璃穹顶",
-    "book": "Word Atlas 搭配",
-    "scene": "travel",
-    "conf": "topic",
-    "topic": "city",
-    "hint": "想表达「玻璃穹顶」时用 a glass dome（话题：city）"
-   },
-   {
     "en": "shuttle bus",
     "cn": "接驳巴士",
     "book": "Word Atlas 搭配",
@@ -2279,15 +2265,6 @@
     "conf": "topic",
     "topic": "city",
     "hint": "想表达「与……的邻近」时用 proximity to（话题：city）"
-   },
-   {
-    "en": "a glass partition",
-    "cn": "玻璃隔墙",
-    "book": "Word Atlas 搭配",
-    "scene": "travel",
-    "conf": "topic",
-    "topic": "city",
-    "hint": "想表达「玻璃隔墙」时用 a glass partition（话题：city）"
    },
    {
     "en": "a fishing vessel",
@@ -5037,15 +5014,6 @@
     "hint": "想表达「努力做某事」时用 endeavour to do something（话题：work）"
    },
    {
-    "en": "weld metal",
-    "cn": "焊接金属",
-    "book": "Word Atlas 搭配",
-    "scene": "interview",
-    "conf": "topic",
-    "topic": "work",
-    "hint": "想表达「焊接金属」时用 weld metal（话题：work）"
-   },
-   {
     "en": "at the outset",
     "cn": "在开始时",
     "book": "Word Atlas 搭配",
@@ -5089,15 +5057,6 @@
     "conf": "topic",
     "topic": "work",
     "hint": "想表达「鼓舞士气」时用 boost morale（话题：work）"
-   },
-   {
-    "en": "diligent student",
-    "cn": "勤奋的学生",
-    "book": "Word Atlas 搭配",
-    "scene": "interview",
-    "conf": "topic",
-    "topic": "work",
-    "hint": "想表达「勤奋的学生」时用 diligent student（话题：work）"
    },
    {
     "en": "disciplinary action",
@@ -5777,15 +5736,6 @@
   ],
   "daily": [
    {
-    "en": "sour taste",
-    "cn": "酸味",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「酸味」时用 sour taste（话题：daily）"
-   },
-   {
     "en": "stay indoors",
     "cn": "待在室内",
     "book": "Word Atlas 搭配",
@@ -5912,24 +5862,6 @@
     "hint": "想表达「铜像」时用 a bronze statue（话题：arts）"
    },
    {
-    "en": "red cabbage",
-    "cn": "紫甘蓝",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「紫甘蓝」时用 red cabbage（话题：daily）"
-   },
-   {
-    "en": "a wool rug",
-    "cn": "羊毛小地毯",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「羊毛小地毯」时用 a wool rug（话题：daily）"
-   },
-   {
     "en": "near the equator",
     "cn": "在赤道附近",
     "book": "Word Atlas 搭配",
@@ -5937,15 +5869,6 @@
     "conf": "topic",
     "topic": "nature",
     "hint": "想表达「在赤道附近」时用 near the equator（话题：nature）"
-   },
-   {
-    "en": "a waterproof jacket",
-    "cn": "防水夹克",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「防水夹克」时用 a waterproof jacket（话题：daily）"
    },
    {
     "en": "make a request",
@@ -6056,15 +5979,6 @@
     "hint": "想表达「爬梯子」时用 climb a ladder（话题：daily）"
    },
    {
-    "en": "shiny shoes",
-    "cn": "锃亮的鞋",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「锃亮的鞋」时用 shiny shoes（话题：daily）"
-   },
-   {
     "en": "a giant leap",
     "cn": "巨大的飞跃",
     "book": "Word Atlas 搭配",
@@ -6119,15 +6033,6 @@
     "hint": "想表达「海怪」时用 sea monster（话题：arts）"
    },
    {
-    "en": "rub your eyes",
-    "cn": "揉眼睛",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「揉眼睛」时用 rub your eyes（话题：daily）"
-   },
-   {
     "en": "a response to",
     "cn": "对……的回应",
     "book": "Word Atlas 搭配",
@@ -6180,15 +6085,6 @@
     "conf": "topic",
     "topic": "emotion",
     "hint": "想表达「做噩梦」时用 have a nightmare（话题：emotion）"
-   },
-   {
-    "en": "cotton underwear",
-    "cn": "棉质内衣",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「棉质内衣」时用 cotton underwear（话题：daily）"
    },
    {
     "en": "join the queue",
@@ -6362,15 +6258,6 @@
     "hint": "想表达「生存所必需的」时用 essential for survival（话题：daily）"
    },
    {
-    "en": "blue whale",
-    "cn": "蓝鲸",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "nature",
-    "hint": "想表达「蓝鲸」时用 blue whale（话题：nature）"
-   },
-   {
     "en": "garden pond",
     "cn": "花园池塘",
     "book": "Word Atlas 搭配",
@@ -6533,15 +6420,6 @@
     "hint": "想表达「建议某人做某事」时用 advise someone to do something（话题：daily）"
    },
    {
-    "en": "a wool overcoat",
-    "cn": "羊毛大衣",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「羊毛大衣」时用 a wool overcoat（话题：daily）"
-   },
-   {
     "en": "weigh yourself",
     "cn": "称体重",
     "book": "Word Atlas 搭配",
@@ -6585,15 +6463,6 @@
     "conf": "topic",
     "topic": "sport",
     "hint": "想表达「赢得奖杯」时用 win a trophy（话题：sport）"
-   },
-   {
-    "en": "silk scarf",
-    "cn": "丝巾",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "arts",
-    "hint": "想表达「丝巾」时用 silk scarf（话题：arts）"
    },
    {
     "en": "a flat-head screwdriver",
@@ -6650,15 +6519,6 @@
     "hint": "想表达「椰奶」时用 coconut milk（话题：nature）"
    },
    {
-    "en": "wooden fence",
-    "cn": "木栅栏",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「木栅栏」时用 wooden fence（话题：daily）"
-   },
-   {
     "en": "plenty of time",
     "cn": "充裕的时间",
     "book": "Word Atlas 搭配",
@@ -6695,15 +6555,6 @@
     "hint": "想表达「但愿很快」时用 hopefully soon（话题：emotion）"
    },
    {
-    "en": "a bitter taste",
-    "cn": "苦味",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「苦味」时用 a bitter taste（话题：daily）"
-   },
-   {
     "en": "on the shore",
     "cn": "在岸边",
     "book": "Word Atlas 搭配",
@@ -6711,15 +6562,6 @@
     "conf": "topic",
     "topic": "nature",
     "hint": "想表达「在岸边」时用 on the shore（话题：nature）"
-   },
-   {
-    "en": "smooth surface",
-    "cn": "光滑表面",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「光滑表面」时用 smooth surface（话题：daily）"
    },
    {
     "en": "airtight container",
@@ -6819,15 +6661,6 @@
     "conf": "topic",
     "topic": "emotion",
     "hint": "想表达「青梅竹马的恋人」时用 childhood sweetheart（话题：emotion）"
-   },
-   {
-    "en": "a cosy room",
-    "cn": "温暖舒适的房间",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「温暖舒适的房间」时用 a cosy room（话题：daily）"
    },
    {
     "en": "scare someone away",
@@ -6965,15 +6798,6 @@
     "hint": "想表达「严重依赖」时用 rely heavily on（话题：daily）"
    },
    {
-    "en": "salty food",
-    "cn": "咸的食物",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「咸的食物」时用 salty food（话题：daily）"
-   },
-   {
     "en": "throughout the world",
     "cn": "遍及世界",
     "book": "Word Atlas 搭配",
@@ -7008,15 +6832,6 @@
     "conf": "topic",
     "topic": "emotion",
     "hint": "想表达「恋爱关系」时用 romantic relationship（话题：emotion）"
-   },
-   {
-    "en": "a red dot",
-    "cn": "一个红点",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「一个红点」时用 a red dot（话题：daily）"
    },
    {
     "en": "a fairy tale",
@@ -7082,15 +6897,6 @@
     "hint": "想表达「热情地问候某人」时用 greet someone warmly（话题：daily）"
    },
    {
-    "en": "a red ladybird",
-    "cn": "一只红色瓢虫",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "nature",
-    "hint": "想表达「一只红色瓢虫」时用 a red ladybird（话题：nature）"
-   },
-   {
     "en": "long sleeves",
     "cn": "长袖",
     "book": "Word Atlas 搭配",
@@ -7143,15 +6949,6 @@
     "conf": "topic",
     "topic": "emotion",
     "hint": "想表达「敢于提问」时用 dare to ask（话题：emotion）"
-   },
-   {
-    "en": "feel confident",
-    "cn": "感到自信",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "emotion",
-    "hint": "想表达「感到自信」时用 feel confident（话题：emotion）"
    },
    {
     "en": "a picture frame",
@@ -7532,15 +7329,6 @@
     "hint": "想表达「舒舒服服地」时用 in comfort（话题：emotion）"
    },
    {
-    "en": "rich flavour",
-    "cn": "浓郁的味道",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「浓郁的味道」时用 rich flavour（话题：daily）"
-   },
-   {
     "en": "wild geese",
     "cn": "野鹅",
     "book": "Word Atlas 搭配",
@@ -7856,15 +7644,6 @@
     "hint": "想表达「网上注册」时用 online registration（话题：daily）"
    },
    {
-    "en": "a disgusting smell",
-    "cn": "令人恶心的气味",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "emotion",
-    "hint": "想表达「令人恶心的气味」时用 a disgusting smell（话题：emotion）"
-   },
-   {
     "en": "whenever possible",
     "cn": "只要有可能",
     "book": "Word Atlas 搭配",
@@ -7881,15 +7660,6 @@
     "conf": "topic",
     "topic": "daily",
     "hint": "想表达「预订餐桌」时用 reserve a table（话题：daily）"
-   },
-   {
-    "en": "an unpleasant smell",
-    "cn": "难闻的气味",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "emotion",
-    "hint": "想表达「难闻的气味」时用 an unpleasant smell（话题：emotion）"
    },
    {
     "en": "greet warmly",
@@ -8007,24 +7777,6 @@
     "conf": "topic",
     "topic": "daily",
     "hint": "想表达「一片漆黑」时用 complete darkness（话题：daily）"
-   },
-   {
-    "en": "an odd smell",
-    "cn": "怪味",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「怪味」时用 an odd smell（话题：daily）"
-   },
-   {
-    "en": "a glass ashtray",
-    "cn": "玻璃烟灰缸",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「玻璃烟灰缸」时用 a glass ashtray（话题：daily）"
    },
    {
     "en": "main ingredient",
@@ -8189,15 +7941,6 @@
     "hint": "想表达「壮观的瀑布」时用 a spectacular waterfall（话题：nature）"
    },
    {
-    "en": "spicy food",
-    "cn": "辛辣食物",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「辛辣食物」时用 spicy food（话题：daily）"
-   },
-   {
     "en": "play rugby",
     "cn": "打英式橄榄球",
     "book": "Word Atlas 搭配",
@@ -8322,15 +8065,6 @@
     "conf": "topic",
     "topic": "daily",
     "hint": "想表达「衣帽钩」时用 coat hook（话题：daily）"
-   },
-   {
-    "en": "a rough surface",
-    "cn": "粗糙的表面",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「粗糙的表面」时用 a rough surface（话题：daily）"
    },
    {
     "en": "in the meanwhile",
@@ -8540,15 +8274,6 @@
     "hint": "想表达「保持冷静」时用 remain calm（话题：daily）"
    },
    {
-    "en": "a cotton vest",
-    "cn": "棉背心",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「棉背心」时用 a cotton vest（话题：daily）"
-   },
-   {
     "en": "rose bush",
     "cn": "玫瑰丛",
     "book": "Word Atlas 搭配",
@@ -8574,15 +8299,6 @@
     "conf": "topic",
     "topic": "daily",
     "hint": "想表达「坏掉的拉链」时用 a broken zipper（话题：daily）"
-   },
-   {
-    "en": "charming smile",
-    "cn": "迷人的微笑",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "emotion",
-    "hint": "想表达「迷人的微笑」时用 charming smile（话题：emotion）"
    },
    {
     "en": "wear makeup",
@@ -8801,15 +8517,6 @@
     "hint": "想表达「难以置信的故事」时用 an unbelievable story（话题：emotion）"
    },
    {
-    "en": "a slim figure",
-    "cn": "苗条的身材",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「苗条的身材」时用 a slim figure（话题：daily）"
-   },
-   {
     "en": "combine A with B",
     "cn": "把A与B结合",
     "book": "Word Atlas 搭配",
@@ -8835,15 +8542,6 @@
     "conf": "topic",
     "topic": "sport",
     "hint": "想表达「去划船」时用 go rowing（话题：sport）"
-   },
-   {
-    "en": "cotton nightgown",
-    "cn": "棉质睡裙",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「棉质睡裙」时用 cotton nightgown（话题：daily）"
    },
    {
     "en": "washing powder",
@@ -9033,15 +8731,6 @@
     "conf": "topic",
     "topic": "nature",
     "hint": "想表达「鸟笼」时用 bird cage（话题：nature）"
-   },
-   {
-    "en": "in a good mood",
-    "cn": "心情好",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "emotion",
-    "hint": "想表达「心情好」时用 in a good mood（话题：emotion）"
    },
    {
     "en": "annoy someone",
@@ -9647,15 +9336,6 @@
     "hint": "想表达「去滑水」时用 go waterskiing（话题：sport）"
    },
    {
-    "en": "comfortable sportswear",
-    "cn": "舒适的运动服装",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "sport",
-    "hint": "想表达「舒适的运动服装」时用 comfortable sportswear（话题：sport）"
-   },
-   {
     "en": "a tight-fitting lid",
     "cn": "严密贴合的盖子",
     "book": "Word Atlas 搭配",
@@ -10007,15 +9687,6 @@
     "hint": "想表达「亲切周到的女主人」时用 a gracious hostess（话题：daily）"
    },
    {
-    "en": "an easy-going personality",
-    "cn": "随和的性格",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "emotion",
-    "hint": "想表达「随和的性格」时用 an easy-going personality（话题：emotion）"
-   },
-   {
     "en": "remain silent",
     "cn": "保持沉默",
     "book": "Word Atlas 搭配",
@@ -10365,15 +10036,6 @@
     "conf": "topic",
     "topic": "daily",
     "hint": "想表达「倒着走」时用 walk backwards（话题：daily）"
-   },
-   {
-    "en": "pale blue",
-    "cn": "浅蓝色",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「浅蓝色」时用 pale blue（话题：daily）"
    },
    {
     "en": "tough decision",
@@ -10988,15 +10650,6 @@
     "hint": "想表达「为某人加油」时用 cheer someone on（话题：emotion）"
    },
    {
-    "en": "soft cushion",
-    "cn": "柔软的靠垫",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「柔软的靠垫」时用 soft cushion（话题：daily）"
-   },
-   {
     "en": "remove stains",
     "cn": "去除污渍",
     "book": "Word Atlas 搭配",
@@ -11258,15 +10911,6 @@
     "hint": "想表达「墙上的裂缝」时用 a crack in the wall（话题：daily）"
    },
    {
-    "en": "cheerful smile",
-    "cn": "愉快的笑容",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "emotion",
-    "hint": "想表达「愉快的笑容」时用 cheerful smile（话题：emotion）"
-   },
-   {
     "en": "terrified of",
     "cn": "极度害怕",
     "book": "Word Atlas 搭配",
@@ -11319,15 +10963,6 @@
     "conf": "topic",
     "topic": "nature",
     "hint": "想表达「公共步行道」时用 public footpath（话题：nature）"
-   },
-   {
-    "en": "patterned wallpaper",
-    "cn": "带图案的墙纸",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「带图案的墙纸」时用 patterned wallpaper（话题：daily）"
    },
    {
     "en": "get undressed",
@@ -11609,15 +11244,6 @@
     "hint": "想表达「现代建筑」时用 modern architecture（话题：arts）"
    },
    {
-    "en": "hair conditioner",
-    "cn": "护发素",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「护发素」时用 hair conditioner（话题：daily）"
-   },
-   {
     "en": "within walking distance",
     "cn": "步行可达",
     "book": "Word Atlas 搭配",
@@ -11789,15 +11415,6 @@
     "hint": "想表达「原谅某人某事」时用 forgive someone for something（话题：emotion）"
    },
    {
-    "en": "a red fox",
-    "cn": "赤狐",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "nature",
-    "hint": "想表达「赤狐」时用 a red fox（话题：nature）"
-   },
-   {
     "en": "a typical example",
     "cn": "典型例子",
     "book": "Word Atlas 搭配",
@@ -11924,15 +11541,6 @@
     "hint": "想表达「在黎明时分」时用 at dawn（话题：nature）"
    },
    {
-    "en": "transparent glass",
-    "cn": "透明玻璃",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「透明玻璃」时用 transparent glass（话题：daily）"
-   },
-   {
     "en": "a handful of rice",
     "cn": "一把米",
     "book": "Word Atlas 搭配",
@@ -12003,15 +11611,6 @@
     "conf": "topic",
     "topic": "arts",
     "hint": "想表达「吹单簧管」时用 play the clarinet（话题：arts）"
-   },
-   {
-    "en": "a white dove",
-    "cn": "白鸽",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "nature",
-    "hint": "想表达「白鸽」时用 a white dove（话题：nature）"
    },
    {
     "en": "in astonishment",
@@ -12473,15 +12072,6 @@
     "hint": "想表达「对……的不满」时用 dissatisfaction with（话题：emotion）"
    },
    {
-    "en": "a wooden crate",
-    "cn": "木制板条箱",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「木制板条箱」时用 a wooden crate（话题：daily）"
-   },
-   {
     "en": "fresh mint",
     "cn": "新鲜薄荷",
     "book": "Word Atlas 搭配",
@@ -12498,15 +12088,6 @@
     "conf": "topic",
     "topic": "daily",
     "hint": "想表达「一桶水」时用 a pail of water（话题：daily）"
-   },
-   {
-    "en": "foul smell",
-    "cn": "恶臭",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「恶臭」时用 foul smell（话题：daily）"
    },
    {
     "en": "a gigantic task",
@@ -12579,15 +12160,6 @@
     "conf": "topic",
     "topic": "daily",
     "hint": "想表达「可靠的服务」时用 dependable service（话题：daily）"
-   },
-   {
-    "en": "cotton fabric",
-    "cn": "棉织物",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「棉织物」时用 cotton fabric（话题：daily）"
    },
    {
     "en": "urgently needed",
@@ -12714,15 +12286,6 @@
     "conf": "topic",
     "topic": "daily",
     "hint": "想表达「小幅增长」时用 a slight increase（话题：daily）"
-   },
-   {
-    "en": "a green grasshopper",
-    "cn": "一只绿色蚱蜢",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "nature",
-    "hint": "想表达「一只绿色蚱蜢」时用 a green grasshopper（话题：nature）"
    },
    {
     "en": "a passport expires",
@@ -12867,15 +12430,6 @@
     "conf": "topic",
     "topic": "daily",
     "hint": "想表达「感到精神焕发」时用 feel refreshed（话题：daily）"
-   },
-   {
-    "en": "silky hair",
-    "cn": "柔顺光亮的头发",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「柔顺光亮的头发」时用 silky hair（话题：daily）"
    },
    {
     "en": "straighten your back",
@@ -13148,15 +12702,6 @@
     "hint": "想表达「等待决定」时用 await a decision（话题：daily）"
    },
    {
-    "en": "a round of applause",
-    "cn": "一阵掌声",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "arts",
-    "hint": "想表达「一阵掌声」时用 a round of applause（话题：arts）"
-   },
-   {
     "en": "the making of a film",
     "cn": "电影的制作",
     "book": "Word Atlas 搭配",
@@ -13281,15 +12826,6 @@
     "conf": "topic",
     "topic": "emotion",
     "hint": "想表达「抱怨延误」时用 grumble about delays（话题：emotion）"
-   },
-   {
-    "en": "soft flesh",
-    "cn": "柔软的肉",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "nature",
-    "hint": "想表达「柔软的肉」时用 soft flesh（话题：nature）"
    },
    {
     "en": "feel relieved",
@@ -13454,15 +12990,6 @@
     "hint": "想表达「淡雅的香气」时用 delicate fragrance（话题：daily）"
    },
    {
-    "en": "a grey squirrel",
-    "cn": "灰松鼠",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "nature",
-    "hint": "想表达「灰松鼠」时用 a grey squirrel（话题：nature）"
-   },
-   {
     "en": "overlapping responsibilities",
     "cn": "交叉的职责",
     "book": "Word Atlas 搭配",
@@ -13535,15 +13062,6 @@
     "hint": "想表达「炭火烤架」时用 charcoal grill（话题：nature）"
    },
    {
-    "en": "fragile glass",
-    "cn": "易碎的玻璃",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「易碎的玻璃」时用 fragile glass（话题：daily）"
-   },
-   {
     "en": "feel lonesome",
     "cn": "感到寂寞",
     "book": "Word Atlas 搭配",
@@ -13614,15 +13132,6 @@
     "conf": "topic",
     "topic": "arts",
     "hint": "想表达「管弦乐队指挥」时用 an orchestra conductor（话题：arts）"
-   },
-   {
-    "en": "sniff the air",
-    "cn": "嗅空气中的气味",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「嗅空气中的气味」时用 sniff the air（话题：daily）"
    },
    {
     "en": "furnish a flat",
@@ -14318,15 +13827,6 @@
     "hint": "想表达「对……占有欲强」时用 possessive about（话题：emotion）"
    },
    {
-    "en": "an unpleasant odour",
-    "cn": "难闻的气味",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「难闻的气味」时用 an unpleasant odour（话题：daily）"
-   },
-   {
     "en": "soften butter",
     "cn": "使黄油变软",
     "book": "Word Atlas 搭配",
@@ -14415,15 +13915,6 @@
     "conf": "topic",
     "topic": "emotion",
     "hint": "想表达「精神健康」时用 spiritual well-being（话题：emotion）"
-   },
-   {
-    "en": "a smooth pebble",
-    "cn": "光滑的卵石",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "nature",
-    "hint": "想表达「光滑的卵石」时用 a smooth pebble（话题：nature）"
    },
    {
     "en": "football pitch",
@@ -14732,15 +14223,6 @@
     "hint": "想表达「大口喘气」时用 gasp for breath（话题：daily）"
    },
    {
-    "en": "irregular shapes",
-    "cn": "不规则形状",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「不规则形状」时用 irregular shapes（话题：daily）"
-   },
-   {
     "en": "loose screw",
     "cn": "松动的螺丝",
     "book": "Word Atlas 搭配",
@@ -14784,15 +14266,6 @@
     "conf": "topic",
     "topic": "daily",
     "hint": "想表达「活饵」时用 live bait（话题：daily）"
-   },
-   {
-    "en": "durable materials",
-    "cn": "耐用材料",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「耐用材料」时用 durable materials（话题：daily）"
    },
    {
     "en": "glare at someone",
@@ -15072,15 +14545,6 @@
     "conf": "topic",
     "topic": "daily",
     "hint": "想表达「向外打开」时用 open outwards（话题：daily）"
-   },
-   {
-    "en": "ceramic tiles",
-    "cn": "陶瓷砖",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "arts",
-    "hint": "想表达「陶瓷砖」时用 ceramic tiles（话题：arts）"
    },
    {
     "en": "bear a resemblance to",
@@ -15659,15 +15123,6 @@
     "hint": "想表达「乡村的宁静」时用 the quietness of the countryside（话题：daily）"
    },
    {
-    "en": "a chatty mood",
-    "cn": "想聊天的心情",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「想聊天的心情」时用 a chatty mood（话题：daily）"
-   },
-   {
     "en": "a lasting impression",
     "cn": "持久的印象",
     "book": "Word Atlas 搭配",
@@ -15758,15 +15213,6 @@
     "hint": "想表达「间接影响」时用 indirect impact（话题：daily）"
    },
    {
-    "en": "smooth texture",
-    "cn": "光滑的质地",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「光滑的质地」时用 smooth texture（话题：daily）"
-   },
-   {
     "en": "initial reaction",
     "cn": "最初的反应",
     "book": "Word Atlas 搭配",
@@ -15783,15 +15229,6 @@
     "conf": "topic",
     "topic": "nature",
     "hint": "想表达「家禽养殖」时用 poultry farming（话题：nature）"
-   },
-   {
-    "en": "peculiar smell",
-    "cn": "奇怪的气味",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「奇怪的气味」时用 peculiar smell（话题：daily）"
    },
    {
     "en": "lean against a wall",
@@ -15938,15 +15375,6 @@
     "hint": "想表达「扮演反派」时用 play the villain（话题：arts）"
    },
    {
-    "en": "wooden barrel",
-    "cn": "木桶",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「木桶」时用 wooden barrel（话题：daily）"
-   },
-   {
     "en": "birds of prey",
     "cn": "猛禽",
     "book": "Word Atlas 搭配",
@@ -16017,15 +15445,6 @@
     "conf": "topic",
     "topic": "emotion",
     "hint": "想表达「令人捧腹的故事」时用 hilarious story（话题：emotion）"
-   },
-   {
-    "en": "elastic material",
-    "cn": "弹性材料",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「弹性材料」时用 elastic material（话题：daily）"
    },
    {
     "en": "exclaim in surprise",
@@ -16341,24 +15760,6 @@
     "conf": "topic",
     "topic": "daily",
     "hint": "想表达「烟蒂」时用 cigarette butt（话题：daily）"
-   },
-   {
-    "en": "glass beads",
-    "cn": "玻璃珠",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "arts",
-    "hint": "想表达「玻璃珠」时用 glass beads（话题：arts）"
-   },
-   {
-    "en": "spin round",
-    "cn": "转圈",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「转圈」时用 spin round（话题：daily）"
    },
    {
     "en": "public versus private",
@@ -16973,15 +16374,6 @@
     "hint": "想表达「使房间明亮」时用 brighten a room（话题：daily）"
    },
    {
-    "en": "a leather whip",
-    "cn": "皮鞭",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「皮鞭」时用 a leather whip（话题：daily）"
-   },
-   {
     "en": "film critic",
     "cn": "影评人",
     "book": "Word Atlas 搭配",
@@ -17297,15 +16689,6 @@
     "hint": "想表达「乡村环境」时用 a rural setting（话题：daily）"
    },
    {
-    "en": "a strand of hair",
-    "cn": "一缕头发",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「一缕头发」时用 a strand of hair（话题：daily）"
-   },
-   {
     "en": "exhibit artwork",
     "cn": "展出艺术作品",
     "book": "Word Atlas 搭配",
@@ -17385,15 +16768,6 @@
     "conf": "topic",
     "topic": "nature",
     "hint": "想表达「橡树」时用 oak tree（话题：nature）"
-   },
-   {
-    "en": "fluffy towel",
-    "cn": "蓬松柔软的毛巾",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「蓬松柔软的毛巾」时用 fluffy towel（话题：daily）"
    },
    {
     "en": "light refreshments",
@@ -17702,15 +17076,6 @@
     "hint": "想表达「童年的幻想」时用 a childhood fantasy（话题：arts）"
    },
    {
-    "en": "golden brown",
-    "cn": "金黄偏褐色的",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「金黄偏褐色的」时用 golden brown（话题：daily）"
-   },
-   {
     "en": "first-person narrator",
     "cn": "第一人称叙述者",
     "book": "Word Atlas 搭配",
@@ -17936,15 +17301,6 @@
     "hint": "想表达「准备盛宴」时用 prepare a feast（话题：daily）"
    },
    {
-    "en": "plump cheeks",
-    "cn": "圆润的脸颊",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「圆润的脸颊」时用 plump cheeks（话题：daily）"
-   },
-   {
     "en": "cause misery",
     "cn": "造成痛苦",
     "book": "Word Atlas 搭配",
@@ -17952,15 +17308,6 @@
     "conf": "topic",
     "topic": "emotion",
     "hint": "想表达「造成痛苦」时用 cause misery（话题：emotion）"
-   },
-   {
-    "en": "glass ornament",
-    "cn": "玻璃饰品",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "arts",
-    "hint": "想表达「玻璃饰品」时用 glass ornament（话题：arts）"
    },
    {
     "en": "a fabulous time",
@@ -18125,15 +17472,6 @@
     "hint": "想表达「拍摄影像」时用 capture an image（话题：nature）"
    },
    {
-    "en": "lose your temper",
-    "cn": "发脾气",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "emotion",
-    "hint": "想表达「发脾气」时用 lose your temper（话题：emotion）"
-   },
-   {
     "en": "typically require",
     "cn": "通常需要",
     "book": "Word Atlas 搭配",
@@ -18159,15 +17497,6 @@
     "conf": "topic",
     "topic": "daily",
     "hint": "想表达「不稳定的经济」时用 unstable economy（话题：daily）"
-   },
-   {
-    "en": "white lily",
-    "cn": "白百合",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "nature",
-    "hint": "想表达「白百合」时用 white lily（话题：nature）"
    },
    {
     "en": "fascination with",
@@ -18350,15 +17679,6 @@
     "hint": "想表达「大步穿过房间」时用 stride across a room（话题：daily）"
    },
    {
-    "en": "fume over something",
-    "cn": "为某事大发脾气",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "emotion",
-    "hint": "想表达「为某事大发脾气」时用 fume over something（话题：emotion）"
-   },
-   {
     "en": "shall henceforth",
     "cn": "今后将",
     "book": "Word Atlas 搭配",
@@ -18411,15 +17731,6 @@
     "conf": "topic",
     "topic": "daily",
     "hint": "想表达「开一道槽」时用 cut a groove（话题：daily）"
-   },
-   {
-    "en": "a wooden plank",
-    "cn": "一块厚木板",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「一块厚木板」时用 a wooden plank（话题：daily）"
    },
    {
     "en": "relish a challenge",
@@ -18537,15 +17848,6 @@
     "conf": "topic",
     "topic": "daily",
     "hint": "想表达「踉跄后退」时用 stagger backwards（话题：daily）"
-   },
-   {
-    "en": "a sheepish smile",
-    "cn": "难为情的笑容",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "emotion",
-    "hint": "想表达「难为情的笑容」时用 a sheepish smile（话题：emotion）"
    },
    {
     "en": "mythical creature",
@@ -18854,15 +18156,6 @@
     "hint": "想表达「在黄昏时分」时用 at twilight（话题：nature）"
    },
    {
-    "en": "a plastic funnel",
-    "cn": "塑料漏斗",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「塑料漏斗」时用 a plastic funnel（话题：daily）"
-   },
-   {
     "en": "cutting remark",
     "cn": "尖刻的评论",
     "book": "Word Atlas 搭配",
@@ -19025,15 +18318,6 @@
     "hint": "想表达「情感共鸣」时用 emotional resonance（话题：arts）"
    },
    {
-    "en": "an apologetic smile",
-    "cn": "歉意的微笑",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "emotion",
-    "hint": "想表达「歉意的微笑」时用 an apologetic smile（话题：emotion）"
-   },
-   {
     "en": "stoop to pick something up",
     "cn": "弯腰捡东西",
     "book": "Word Atlas 搭配",
@@ -19113,15 +18397,6 @@
     "conf": "topic",
     "topic": "daily",
     "hint": "想表达「长方形桌子」时用 oblong table（话题：daily）"
-   },
-   {
-    "en": "outward appearance",
-    "cn": "外表",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「外表」时用 outward appearance（话题：daily）"
    },
    {
     "en": "soil fungus",
@@ -19286,15 +18561,6 @@
     "hint": "想表达「感觉无精打采」时用 feel sluggish（话题：daily）"
    },
    {
-    "en": "embroider a pattern",
-    "cn": "绣图案",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "arts",
-    "hint": "想表达「绣图案」时用 embroider a pattern（话题：arts）"
-   },
-   {
     "en": "a traditional papercut",
     "cn": "传统剪纸作品",
     "book": "Word Atlas 搭配",
@@ -19365,15 +18631,6 @@
     "conf": "topic",
     "topic": "daily",
     "hint": "想表达「到期日期」时用 expiration date（话题：daily）"
-   },
-   {
-    "en": "angular shape",
-    "cn": "有棱角的形状",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "arts",
-    "hint": "想表达「有棱角的形状」时用 angular shape（话题：arts）"
    },
    {
     "en": "a magic potion",
@@ -20258,15 +19515,6 @@
     "hint": "想表达「文化复兴」时用 a cultural renaissance（话题：arts）"
    },
    {
-    "en": "sly smile",
-    "cn": "会意的微笑",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「会意的微笑」时用 sly smile（话题：daily）"
-   },
-   {
     "en": "a steep ascent",
     "cn": "陡峭的上坡路",
     "book": "Word Atlas 搭配",
@@ -20274,15 +19522,6 @@
     "conf": "topic",
     "topic": "nature",
     "hint": "想表达「陡峭的上坡路」时用 a steep ascent（话题：nature）"
-   },
-   {
-    "en": "youthful appearance",
-    "cn": "年轻的外貌",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「年轻的外貌」时用 youthful appearance（话题：daily）"
    },
    {
     "en": "quicken your pace",
@@ -20393,15 +19632,6 @@
     "hint": "想表达「重新捕获逃走的动物」时用 recapture an escaped animal（话题：daily）"
    },
    {
-    "en": "black panther",
-    "cn": "黑豹",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "nature",
-    "hint": "想表达「黑豹」时用 black panther（话题：nature）"
-   },
-   {
     "en": "an animal enclosure",
     "cn": "动物围场",
     "book": "Word Atlas 搭配",
@@ -20409,15 +19639,6 @@
     "conf": "topic",
     "topic": "nature",
     "hint": "想表达「动物围场」时用 an animal enclosure（话题：nature）"
-   },
-   {
-    "en": "a glass of brandy",
-    "cn": "一杯白兰地",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「一杯白兰地」时用 a glass of brandy（话题：daily）"
    },
    {
     "en": "pull on the reins",
@@ -21221,15 +20442,6 @@
     "hint": "想表达「猛烈拍打窗户」时用 lash against the windows（话题：nature）"
    },
    {
-    "en": "triumphant smile",
-    "cn": "得意的微笑",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "emotion",
-    "hint": "想表达「得意的微笑」时用 triumphant smile（话题：emotion）"
-   },
-   {
     "en": "a well-stocked pantry",
     "cn": "储备充足的食品储藏室",
     "book": "Word Atlas 搭配",
@@ -21707,15 +20919,6 @@
     "hint": "想表达「精神折磨」时用 mental torment（话题：emotion）"
    },
    {
-    "en": "a personality quirk",
-    "cn": "性格上的小怪癖",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「性格上的小怪癖」时用 a personality quirk（话题：daily）"
-   },
-   {
     "en": "reed bed",
     "cn": "芦苇丛",
     "book": "Word Atlas 搭配",
@@ -21741,15 +20944,6 @@
     "conf": "topic",
     "topic": "emotion",
     "hint": "想表达「学习热情」时用 zeal for learning（话题：emotion）"
-   },
-   {
-    "en": "a radiant smile",
-    "cn": "灿烂的笑容",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "emotion",
-    "hint": "想表达「灿烂的笑容」时用 a radiant smile（话题：emotion）"
    },
    {
     "en": "contempt for",
@@ -21822,15 +21016,6 @@
     "conf": "topic",
     "topic": "emotion",
     "hint": "想表达「严峻的前景」时用 a grim outlook（话题：emotion）"
-   },
-   {
-    "en": "a wooden wedge",
-    "cn": "木楔",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "daily",
-    "hint": "想表达「木楔」时用 a wooden wedge（话题：daily）"
    },
    {
     "en": "mourn someone's death",
@@ -22067,15 +21252,6 @@
     "hint": "想表达「桉树」时用 eucalyptus tree（话题：nature）"
    },
    {
-    "en": "a leather bridle",
-    "cn": "皮制马笼头",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "sport",
-    "hint": "想表达「皮制马笼头」时用 a leather bridle（话题：sport）"
-   },
-   {
     "en": "arboreal species",
     "cn": "树栖物种",
     "book": "Word Atlas 搭配",
@@ -22137,15 +21313,6 @@
     "conf": "topic",
     "topic": "daily",
     "hint": "想表达「戴眼镜的男子」时用 a bespectacled man（话题：daily）"
-   },
-   {
-    "en": "disgustful smell",
-    "cn": "令人作呕的气味",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "emotion",
-    "hint": "想表达「令人作呕的气味」时用 disgustful smell（话题：emotion）"
    },
    {
     "en": "wear a mackintosh",
@@ -22254,15 +21421,6 @@
     "conf": "topic",
     "topic": "daily",
     "hint": "想表达「表现一般」时用 perform averagely（话题：daily）"
-   },
-   {
-    "en": "cheerful disposition",
-    "cn": "开朗的性格",
-    "book": "Word Atlas 搭配",
-    "scene": "daily",
-    "conf": "topic",
-    "topic": "emotion",
-    "hint": "想表达「开朗的性格」时用 cheerful disposition（话题：emotion）"
    },
    {
     "en": "intersperse A with B",
@@ -24490,15 +23648,6 @@
     "hint": "想表达「接受治疗」时用 receive treatment（话题：health）"
    },
    {
-    "en": "an honest person",
-    "cn": "诚实的人",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "society",
-    "hint": "想表达「诚实的人」时用 an honest person（话题：society）"
-   },
-   {
     "en": "victim of crime",
     "cn": "犯罪受害者",
     "book": "Word Atlas 搭配",
@@ -24875,15 +24024,6 @@
     "conf": "topic",
     "topic": "thinking",
     "hint": "想表达「积极的态度」时用 positive attitude（话题：thinking）"
-   },
-   {
-    "en": "brand loyalty",
-    "cn": "品牌忠诚度",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "economy",
-    "hint": "想表达「品牌忠诚度」时用 brand loyalty（话题：economy）"
    },
    {
     "en": "complete a questionnaire",
@@ -25570,15 +24710,6 @@
     "hint": "想表达「亲密的友谊」时用 close friendship（话题：society）"
    },
    {
-    "en": "physical appearance",
-    "cn": "外貌",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "society",
-    "hint": "想表达「外貌」时用 physical appearance（话题：society）"
-   },
-   {
     "en": "open dialog",
     "cn": "公开对话",
     "book": "Word Atlas 搭配",
@@ -25775,15 +24906,6 @@
     "conf": "topic",
     "topic": "society",
     "hint": "想表达「本土文化」时用 local culture（话题：society）"
-   },
-   {
-    "en": "outgoing personality",
-    "cn": "外向的性格",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "society",
-    "hint": "想表达「外向的性格」时用 outgoing personality（话题：society）"
    },
    {
     "en": "global warming",
@@ -26794,15 +25916,6 @@
     "hint": "想表达「受伤」时用 suffer an injury（话题：health）"
    },
    {
-    "en": "a smooth surface",
-    "cn": "光滑的表面",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "science",
-    "hint": "想表达「光滑的表面」时用 a smooth surface（话题：science）"
-   },
-   {
     "en": "the latest version",
     "cn": "最新版本",
     "book": "Word Atlas 搭配",
@@ -27622,15 +26735,6 @@
     "hint": "想表达「躲避」时用 take shelter（话题：society）"
    },
    {
-    "en": "sense of smell",
-    "cn": "嗅觉",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "thinking",
-    "hint": "想表达「嗅觉」时用 sense of smell（话题：thinking）"
-   },
-   {
     "en": "a large sum of money",
     "cn": "一大笔钱",
     "book": "Word Atlas 搭配",
@@ -27791,15 +26895,6 @@
     "conf": "topic",
     "topic": "economy",
     "hint": "想表达「礼品券」时用 gift voucher（话题：economy）"
-   },
-   {
-    "en": "main character",
-    "cn": "主要角色",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "society",
-    "hint": "想表达「主要角色」时用 main character（话题：society）"
    },
    {
     "en": "a real possibility",
@@ -28151,15 +27246,6 @@
     "conf": "topic",
     "topic": "government",
     "hint": "想表达「投票反对」时用 vote against（话题：government）"
-   },
-   {
-    "en": "generous donation",
-    "cn": "慷慨捐助",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "society",
-    "hint": "想表达「慷慨捐助」时用 generous donation（话题：society）"
    },
    {
     "en": "flash flood",
@@ -28754,15 +27840,6 @@
     "conf": "topic",
     "topic": "economy",
     "hint": "想表达「通货膨胀率」时用 the rate of inflation（话题：economy）"
-   },
-   {
-    "en": "wooden spear",
-    "cn": "木矛",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "history",
-    "hint": "想表达「木矛」时用 wooden spear（话题：history）"
    },
    {
     "en": "lower jaw",
@@ -29863,15 +28940,6 @@
     "hint": "想表达「数字时代」时用 digital era（话题：history）"
    },
    {
-    "en": "personality trait",
-    "cn": "性格特征",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "thinking",
-    "hint": "想表达「性格特征」时用 personality trait（话题：thinking）"
-   },
-   {
     "en": "gay couple",
     "cn": "同性伴侣",
     "book": "Word Atlas 搭配",
@@ -30934,15 +30002,6 @@
     "hint": "想表达「断裂的肋骨」时用 broken rib（话题：health）"
    },
    {
-    "en": "a wooden coffin",
-    "cn": "木棺",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "society",
-    "hint": "想表达「木棺」时用 a wooden coffin（话题：society）"
-   },
-   {
     "en": "financial transaction",
     "cn": "金融交易",
     "book": "Word Atlas 搭配",
@@ -31175,15 +30234,6 @@
     "conf": "topic",
     "topic": "thinking",
     "hint": "想表达「情绪智力」时用 emotional intelligence（话题：thinking）"
-   },
-   {
-    "en": "triangular shape",
-    "cn": "三角形",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "science",
-    "hint": "想表达「三角形」时用 triangular shape（话题：science）"
    },
    {
     "en": "attend a tutorial",
@@ -31663,15 +30713,6 @@
     "hint": "想表达「实际成本」时用 actual cost（话题：thinking）"
    },
    {
-    "en": "a fragment of glass",
-    "cn": "一块玻璃碎片",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "science",
-    "hint": "想表达「一块玻璃碎片」时用 a fragment of glass（话题：science）"
-   },
-   {
     "en": "abolish a law",
     "cn": "废除法律",
     "book": "Word Atlas 搭配",
@@ -31888,15 +30929,6 @@
     "hint": "想表达「传统谚语」时用 traditional proverb（话题：education）"
    },
    {
-    "en": "a smooth transition",
-    "cn": "平稳过渡",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "society",
-    "hint": "想表达「平稳过渡」时用 a smooth transition（话题：society）"
-   },
-   {
     "en": "apparently harmless",
     "cn": "看似无害的",
     "book": "Word Atlas 搭配",
@@ -32057,15 +31089,6 @@
     "conf": "topic",
     "topic": "health",
     "hint": "想表达「良好的营养」时用 good nutrition（话题：health）"
-   },
-   {
-    "en": "red-green color-blind",
-    "cn": "红绿色盲的",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "health",
-    "hint": "想表达「红绿色盲的」时用 red-green color-blind（话题：health）"
    },
    {
     "en": "the faculty of science",
@@ -32255,15 +31278,6 @@
     "conf": "topic",
     "topic": "society",
     "hint": "想表达「进行咨询」时用 make an enquiry（话题：society）"
-   },
-   {
-    "en": "masculine appearance",
-    "cn": "男性化的外表",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "society",
-    "hint": "想表达「男性化的外表」时用 masculine appearance（话题：society）"
    },
    {
     "en": "kidney disease",
@@ -32786,15 +31800,6 @@
     "conf": "topic",
     "topic": "economy",
     "hint": "想表达「免息贷款」时用 interest-free loan（话题：economy）"
-   },
-   {
-    "en": "invisible to the naked eye",
-    "cn": "肉眼看不见的",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "science",
-    "hint": "想表达「肉眼看不见的」时用 invisible to the naked eye（话题：science）"
    },
    {
     "en": "an information pamphlet",
@@ -34291,15 +33296,6 @@
     "hint": "想表达「家庭团聚」时用 family reunion（话题：society）"
    },
    {
-    "en": "a rectangular table",
-    "cn": "长方形桌子",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "science",
-    "hint": "想表达「长方形桌子」时用 a rectangular table（话题：science）"
-   },
-   {
     "en": "sustainable agriculture",
     "cn": "可持续农业",
     "book": "Word Atlas 搭配",
@@ -35729,15 +34725,6 @@
     "conf": "topic",
     "topic": "government",
     "hint": "想表达「军事指挥官」时用 military commander（话题：government）"
-   },
-   {
-    "en": "portable device",
-    "cn": "便携设备",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "technology",
-    "hint": "想表达「便携设备」时用 portable device（话题：technology）"
    },
    {
     "en": "during the reign of",
@@ -37288,15 +36275,6 @@
     "hint": "想表达「哮喘发作」时用 asthma attack（话题：health）"
    },
    {
-    "en": "take measurements",
-    "cn": "测量尺寸",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "science",
-    "hint": "想表达「测量尺寸」时用 take measurements（话题：science）"
-   },
-   {
     "en": "supposing that",
     "cn": "假如",
     "book": "Word Atlas 搭配",
@@ -37466,15 +36444,6 @@
     "conf": "topic",
     "topic": "government",
     "hint": "想表达「对…施加限制」时用 impose restrictions on（话题：government）"
-   },
-   {
-    "en": "shape your own destiny",
-    "cn": "塑造自己的命运",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "thinking",
-    "hint": "想表达「塑造自己的命运」时用 shape your own destiny（话题：thinking）"
    },
    {
     "en": "economic stability",
@@ -38485,15 +37454,6 @@
     "hint": "想表达「表现出慷慨」时用 show generosity（话题：society）"
    },
    {
-    "en": "muscular strength",
-    "cn": "肌肉力量",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "health",
-    "hint": "想表达「肌肉力量」时用 muscular strength（话题：health）"
-   },
-   {
     "en": "local youngsters",
     "cn": "当地青少年",
     "book": "Word Atlas 搭配",
@@ -38726,24 +37686,6 @@
     "conf": "topic",
     "topic": "government",
     "hint": "想表达「遵守规定」时用 compliance with regulations（话题：government）"
-   },
-   {
-    "en": "phony smile",
-    "cn": "假笑",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "society",
-    "hint": "想表达「假笑」时用 phony smile（话题：society）"
-   },
-   {
-    "en": "spherical shape",
-    "cn": "球形",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "science",
-    "hint": "想表达「球形」时用 spherical shape（话题：science）"
    },
    {
     "en": "technical specifications",
@@ -40094,15 +39036,6 @@
     "conf": "topic",
     "topic": "society",
     "hint": "想表达「公开嘲笑」时用 public ridicule（话题：society）"
-   },
-   {
-    "en": "dimensional accuracy",
-    "cn": "尺寸精度",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "technology",
-    "hint": "想表达「尺寸精度」时用 dimensional accuracy（话题：technology）"
    },
    {
     "en": "annual depreciation",
@@ -42310,15 +41243,6 @@
     "hint": "想表达「巨额财产的女继承人」时用 heiress to a fortune（话题：society）"
    },
    {
-    "en": "composite material",
-    "cn": "复合材料",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "science",
-    "hint": "想表达「复合材料」时用 composite material（话题：science）"
-   },
-   {
     "en": "publish a manifesto",
     "cn": "发表宣言",
     "book": "Word Atlas 搭配",
@@ -42470,15 +41394,6 @@
     "conf": "topic",
     "topic": "economy",
     "hint": "想表达「经济繁荣」时用 economic prosperity（话题：economy）"
-   },
-   {
-    "en": "metallic components",
-    "cn": "金属部件",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "science",
-    "hint": "想表达「金属部件」时用 metallic components（话题：science）"
    },
    {
     "en": "temporary paralysis",
@@ -42850,15 +41765,6 @@
     "hint": "想表达「喷雾罐」时用 an aerosol can（话题：science）"
    },
    {
-    "en": "ceramic ware",
-    "cn": "陶瓷制品",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "economy",
-    "hint": "想表达「陶瓷制品」时用 ceramic ware（话题：economy）"
-   },
-   {
     "en": "rigorous testing",
     "cn": "严格测试",
     "book": "Word Atlas 搭配",
@@ -42920,15 +41826,6 @@
     "conf": "topic",
     "topic": "education",
     "hint": "想表达「实现目标」时用 attain a goal（话题：education）"
-   },
-   {
-    "en": "suppress a smile",
-    "cn": "忍住笑",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "society",
-    "hint": "想表达「忍住笑」时用 suppress a smile（话题：society）"
    },
    {
     "en": "anti-dumping measures",
@@ -43199,15 +42096,6 @@
     "conf": "topic",
     "topic": "society",
     "hint": "想表达「罪恶的行为」时用 sinful behaviour（话题：society）"
-   },
-   {
-    "en": "granular material",
-    "cn": "颗粒状材料",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "science",
-    "hint": "想表达「颗粒状材料」时用 granular material（话题：science）"
    },
    {
     "en": "distil water",
@@ -43588,15 +42476,6 @@
     "hint": "想表达「逐一列出原因」时用 enumerate the reasons（话题：thinking）"
    },
    {
-    "en": "muscular physique",
-    "cn": "肌肉发达的体格",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "health",
-    "hint": "想表达「肌肉发达的体格」时用 muscular physique（话题：health）"
-   },
-   {
     "en": "be deafened by",
     "cn": "被……震得听不见",
     "book": "Word Atlas 搭配",
@@ -43685,15 +42564,6 @@
     "conf": "topic",
     "topic": "history",
     "hint": "想表达「在封建制度下」时用 under feudalism（话题：history）"
-   },
-   {
-    "en": "corrode metal",
-    "cn": "腐蚀金属",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "science",
-    "hint": "想表达「腐蚀金属」时用 corrode metal（话题：science）"
    },
    {
     "en": "chant slogans",
@@ -43811,15 +42681,6 @@
     "conf": "topic",
     "topic": "technology",
     "hint": "想表达「高炉」时用 a blast furnace（话题：technology）"
-   },
-   {
-    "en": "a rough approximation",
-    "cn": "粗略估计",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "thinking",
-    "hint": "想表达「粗略估计」时用 a rough approximation（话题：thinking）"
    },
    {
     "en": "shortly thereafter",
@@ -43955,15 +42816,6 @@
     "conf": "topic",
     "topic": "thinking",
     "hint": "想表达「根本原因」时用 underlying cause（话题：thinking）"
-   },
-   {
-    "en": "plastic deformation",
-    "cn": "塑性变形",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "science",
-    "hint": "想表达「塑性变形」时用 plastic deformation（话题：science）"
    },
    {
     "en": "the domain of science",
@@ -44657,15 +43509,6 @@
     "conf": "topic",
     "topic": "environment",
     "hint": "想表达「有限的资源」时用 finite resources（话题：environment）"
-   },
-   {
-    "en": "a metal clamp",
-    "cn": "金属夹具",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "technology",
-    "hint": "想表达「金属夹具」时用 a metal clamp（话题：technology）"
    },
    {
     "en": "an import quota",
@@ -45629,15 +44472,6 @@
     "conf": "topic",
     "topic": "education",
     "hint": "想表达「捐资设立奖学金」时用 endow a scholarship（话题：education）"
-   },
-   {
-    "en": "translucent glass",
-    "cn": "半透明玻璃",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "science",
-    "hint": "想表达「半透明玻璃」时用 translucent glass（话题：science）"
    },
    {
     "en": "household indebtedness",
@@ -47728,15 +46562,6 @@
     "hint": "想表达「打开阀门」时用 open a valve（话题：technology）"
    },
    {
-    "en": "radial pattern",
-    "cn": "放射状图案",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "science",
-    "hint": "想表达「放射状图案」时用 radial pattern（话题：science）"
-   },
-   {
     "en": "amplify sound",
     "cn": "放大声音",
     "book": "Word Atlas 搭配",
@@ -48088,15 +46913,6 @@
     "hint": "想表达「以美元计价」时用 denominated in dollars（话题：economy）"
    },
    {
-    "en": "malleable metal",
-    "cn": "可锻金属",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "science",
-    "hint": "想表达「可锻金属」时用 malleable metal（话题：science）"
-   },
-   {
     "en": "improve salability",
     "cn": "提高适销性",
     "book": "Word Atlas 搭配",
@@ -48221,15 +47037,6 @@
     "conf": "topic",
     "topic": "economy",
     "hint": "想表达「转运货物」时用 transship cargo（话题：economy）"
-   },
-   {
-    "en": "an ingenuous smile",
-    "cn": "天真无邪的微笑",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "society",
-    "hint": "想表达「天真无邪的微笑」时用 an ingenuous smile（话题：society）"
    },
    {
     "en": "historical antecedents",
@@ -48419,15 +47226,6 @@
     "conf": "topic",
     "topic": "government",
     "hint": "想表达「随同提交的文件」时用 documents submitted therewith（话题：government）"
-   },
-   {
-    "en": "a wooden yoke",
-    "cn": "木轭",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "history",
-    "hint": "想表达「木轭」时用 a wooden yoke（话题：history）"
    },
    {
     "en": "repudiate an allegation",
@@ -48970,15 +47768,6 @@
     "hint": "想表达「数字词典编纂」时用 digital lexicography（话题：education）"
    },
    {
-    "en": "illusive appearance",
-    "cn": "虚幻的外表",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "thinking",
-    "hint": "想表达「虚幻的外表」时用 illusive appearance（话题：thinking）"
-   },
-   {
     "en": "common subsequence",
     "cn": "公共子序列",
     "book": "Word Atlas 搭配",
@@ -49294,15 +48083,6 @@
     "hint": "想表达「划时代的发现」时用 an epoch-making discovery（话题：history）"
    },
    {
-    "en": "soft and pliable",
-    "cn": "柔软易弯曲的",
-    "book": "Word Atlas 搭配",
-    "scene": "cambridge_part3",
-    "conf": "topic",
-    "topic": "science",
-    "hint": "想表达「柔软易弯曲的」时用 soft and pliable（话题：science）"
-   },
-   {
     "en": "a fatuous remark",
     "cn": "愚蠢的言论",
     "book": "Word Atlas 搭配",
@@ -49328,6 +48108,1232 @@
     "conf": "topic",
     "topic": "society",
     "hint": "想表达「声称知道」时用 profess to know（话题：society）"
+   }
+  ],
+  "describe": [
+   {
+    "en": "wooden hut",
+    "cn": "木屋",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "travel",
+    "hint": "想表达「木屋」时用 wooden hut（话题：travel）"
+   },
+   {
+    "en": "sour taste",
+    "cn": "酸味",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「酸味」时用 sour taste（话题：daily）"
+   },
+   {
+    "en": "red cabbage",
+    "cn": "紫甘蓝",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「紫甘蓝」时用 red cabbage（话题：daily）"
+   },
+   {
+    "en": "a wool rug",
+    "cn": "羊毛小地毯",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「羊毛小地毯」时用 a wool rug（话题：daily）"
+   },
+   {
+    "en": "a waterproof jacket",
+    "cn": "防水夹克",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「防水夹克」时用 a waterproof jacket（话题：daily）"
+   },
+   {
+    "en": "shiny shoes",
+    "cn": "锃亮的鞋",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「锃亮的鞋」时用 shiny shoes（话题：daily）"
+   },
+   {
+    "en": "rub your eyes",
+    "cn": "揉眼睛",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「揉眼睛」时用 rub your eyes（话题：daily）"
+   },
+   {
+    "en": "cotton underwear",
+    "cn": "棉质内衣",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「棉质内衣」时用 cotton underwear（话题：daily）"
+   },
+   {
+    "en": "blue whale",
+    "cn": "蓝鲸",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "nature",
+    "hint": "想表达「蓝鲸」时用 blue whale（话题：nature）"
+   },
+   {
+    "en": "a wool overcoat",
+    "cn": "羊毛大衣",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「羊毛大衣」时用 a wool overcoat（话题：daily）"
+   },
+   {
+    "en": "silk scarf",
+    "cn": "丝巾",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "arts",
+    "hint": "想表达「丝巾」时用 silk scarf（话题：arts）"
+   },
+   {
+    "en": "wooden fence",
+    "cn": "木栅栏",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「木栅栏」时用 wooden fence（话题：daily）"
+   },
+   {
+    "en": "a bitter taste",
+    "cn": "苦味",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「苦味」时用 a bitter taste（话题：daily）"
+   },
+   {
+    "en": "smooth surface",
+    "cn": "光滑表面",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「光滑表面」时用 smooth surface（话题：daily）"
+   },
+   {
+    "en": "a cosy room",
+    "cn": "温暖舒适的房间",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「温暖舒适的房间」时用 a cosy room（话题：daily）"
+   },
+   {
+    "en": "salty food",
+    "cn": "咸的食物",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「咸的食物」时用 salty food（话题：daily）"
+   },
+   {
+    "en": "a red dot",
+    "cn": "一个红点",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「一个红点」时用 a red dot（话题：daily）"
+   },
+   {
+    "en": "a red ladybird",
+    "cn": "一只红色瓢虫",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "nature",
+    "hint": "想表达「一只红色瓢虫」时用 a red ladybird（话题：nature）"
+   },
+   {
+    "en": "feel confident",
+    "cn": "感到自信",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "emotion",
+    "hint": "想表达「感到自信」时用 feel confident（话题：emotion）"
+   },
+   {
+    "en": "rich flavour",
+    "cn": "浓郁的味道",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「浓郁的味道」时用 rich flavour（话题：daily）"
+   },
+   {
+    "en": "an honest person",
+    "cn": "诚实的人",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "society",
+    "hint": "想表达「诚实的人」时用 an honest person（话题：society）"
+   },
+   {
+    "en": "a disgusting smell",
+    "cn": "令人恶心的气味",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "emotion",
+    "hint": "想表达「令人恶心的气味」时用 a disgusting smell（话题：emotion）"
+   },
+   {
+    "en": "an unpleasant smell",
+    "cn": "难闻的气味",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "emotion",
+    "hint": "想表达「难闻的气味」时用 an unpleasant smell（话题：emotion）"
+   },
+   {
+    "en": "an odd smell",
+    "cn": "怪味",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「怪味」时用 an odd smell（话题：daily）"
+   },
+   {
+    "en": "a glass ashtray",
+    "cn": "玻璃烟灰缸",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「玻璃烟灰缸」时用 a glass ashtray（话题：daily）"
+   },
+   {
+    "en": "brand loyalty",
+    "cn": "品牌忠诚度",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "economy",
+    "hint": "想表达「品牌忠诚度」时用 brand loyalty（话题：economy）"
+   },
+   {
+    "en": "spicy food",
+    "cn": "辛辣食物",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「辛辣食物」时用 spicy food（话题：daily）"
+   },
+   {
+    "en": "a rough surface",
+    "cn": "粗糙的表面",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「粗糙的表面」时用 a rough surface（话题：daily）"
+   },
+   {
+    "en": "a cotton vest",
+    "cn": "棉背心",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「棉背心」时用 a cotton vest（话题：daily）"
+   },
+   {
+    "en": "charming smile",
+    "cn": "迷人的微笑",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "emotion",
+    "hint": "想表达「迷人的微笑」时用 charming smile（话题：emotion）"
+   },
+   {
+    "en": "a slim figure",
+    "cn": "苗条的身材",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「苗条的身材」时用 a slim figure（话题：daily）"
+   },
+   {
+    "en": "cotton nightgown",
+    "cn": "棉质睡裙",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「棉质睡裙」时用 cotton nightgown（话题：daily）"
+   },
+   {
+    "en": "physical appearance",
+    "cn": "外貌",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "society",
+    "hint": "想表达「外貌」时用 physical appearance（话题：society）"
+   },
+   {
+    "en": "in a good mood",
+    "cn": "心情好",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "emotion",
+    "hint": "想表达「心情好」时用 in a good mood（话题：emotion）"
+   },
+   {
+    "en": "outgoing personality",
+    "cn": "外向的性格",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "society",
+    "hint": "想表达「外向的性格」时用 outgoing personality（话题：society）"
+   },
+   {
+    "en": "comfortable sportswear",
+    "cn": "舒适的运动服装",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "sport",
+    "hint": "想表达「舒适的运动服装」时用 comfortable sportswear（话题：sport）"
+   },
+   {
+    "en": "an easy-going personality",
+    "cn": "随和的性格",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "emotion",
+    "hint": "想表达「随和的性格」时用 an easy-going personality（话题：emotion）"
+   },
+   {
+    "en": "pale blue",
+    "cn": "浅蓝色",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「浅蓝色」时用 pale blue（话题：daily）"
+   },
+   {
+    "en": "a smooth surface",
+    "cn": "光滑的表面",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "science",
+    "hint": "想表达「光滑的表面」时用 a smooth surface（话题：science）"
+   },
+   {
+    "en": "soft cushion",
+    "cn": "柔软的靠垫",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「柔软的靠垫」时用 soft cushion（话题：daily）"
+   },
+   {
+    "en": "cheerful smile",
+    "cn": "愉快的笑容",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "emotion",
+    "hint": "想表达「愉快的笑容」时用 cheerful smile（话题：emotion）"
+   },
+   {
+    "en": "sense of smell",
+    "cn": "嗅觉",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "thinking",
+    "hint": "想表达「嗅觉」时用 sense of smell（话题：thinking）"
+   },
+   {
+    "en": "patterned wallpaper",
+    "cn": "带图案的墙纸",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「带图案的墙纸」时用 patterned wallpaper（话题：daily）"
+   },
+   {
+    "en": "main character",
+    "cn": "主要角色",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "society",
+    "hint": "想表达「主要角色」时用 main character（话题：society）"
+   },
+   {
+    "en": "hair conditioner",
+    "cn": "护发素",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「护发素」时用 hair conditioner（话题：daily）"
+   },
+   {
+    "en": "generous donation",
+    "cn": "慷慨捐助",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "society",
+    "hint": "想表达「慷慨捐助」时用 generous donation（话题：society）"
+   },
+   {
+    "en": "a red fox",
+    "cn": "赤狐",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "nature",
+    "hint": "想表达「赤狐」时用 a red fox（话题：nature）"
+   },
+   {
+    "en": "transparent glass",
+    "cn": "透明玻璃",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「透明玻璃」时用 transparent glass（话题：daily）"
+   },
+   {
+    "en": "a white dove",
+    "cn": "白鸽",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "nature",
+    "hint": "想表达「白鸽」时用 a white dove（话题：nature）"
+   },
+   {
+    "en": "wooden spear",
+    "cn": "木矛",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "history",
+    "hint": "想表达「木矛」时用 wooden spear（话题：history）"
+   },
+   {
+    "en": "a wooden crate",
+    "cn": "木制板条箱",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「木制板条箱」时用 a wooden crate（话题：daily）"
+   },
+   {
+    "en": "foul smell",
+    "cn": "恶臭",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「恶臭」时用 foul smell（话题：daily）"
+   },
+   {
+    "en": "cotton fabric",
+    "cn": "棉织物",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「棉织物」时用 cotton fabric（话题：daily）"
+   },
+   {
+    "en": "a green grasshopper",
+    "cn": "一只绿色蚱蜢",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "nature",
+    "hint": "想表达「一只绿色蚱蜢」时用 a green grasshopper（话题：nature）"
+   },
+   {
+    "en": "silky hair",
+    "cn": "柔顺光亮的头发",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「柔顺光亮的头发」时用 silky hair（话题：daily）"
+   },
+   {
+    "en": "personality trait",
+    "cn": "性格特征",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "thinking",
+    "hint": "想表达「性格特征」时用 personality trait（话题：thinking）"
+   },
+   {
+    "en": "a round of applause",
+    "cn": "一阵掌声",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "arts",
+    "hint": "想表达「一阵掌声」时用 a round of applause（话题：arts）"
+   },
+   {
+    "en": "soft flesh",
+    "cn": "柔软的肉",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "nature",
+    "hint": "想表达「柔软的肉」时用 soft flesh（话题：nature）"
+   },
+   {
+    "en": "a grey squirrel",
+    "cn": "灰松鼠",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "nature",
+    "hint": "想表达「灰松鼠」时用 a grey squirrel（话题：nature）"
+   },
+   {
+    "en": "fragile glass",
+    "cn": "易碎的玻璃",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「易碎的玻璃」时用 fragile glass（话题：daily）"
+   },
+   {
+    "en": "a wooden coffin",
+    "cn": "木棺",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "society",
+    "hint": "想表达「木棺」时用 a wooden coffin（话题：society）"
+   },
+   {
+    "en": "sniff the air",
+    "cn": "嗅空气中的气味",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「嗅空气中的气味」时用 sniff the air（话题：daily）"
+   },
+   {
+    "en": "triangular shape",
+    "cn": "三角形",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "science",
+    "hint": "想表达「三角形」时用 triangular shape（话题：science）"
+   },
+   {
+    "en": "a fragment of glass",
+    "cn": "一块玻璃碎片",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "science",
+    "hint": "想表达「一块玻璃碎片」时用 a fragment of glass（话题：science）"
+   },
+   {
+    "en": "a smooth transition",
+    "cn": "平稳过渡",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "society",
+    "hint": "想表达「平稳过渡」时用 a smooth transition（话题：society）"
+   },
+   {
+    "en": "an unpleasant odour",
+    "cn": "难闻的气味",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「难闻的气味」时用 an unpleasant odour（话题：daily）"
+   },
+   {
+    "en": "a smooth pebble",
+    "cn": "光滑的卵石",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "nature",
+    "hint": "想表达「光滑的卵石」时用 a smooth pebble（话题：nature）"
+   },
+   {
+    "en": "red-green color-blind",
+    "cn": "红绿色盲的",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "health",
+    "hint": "想表达「红绿色盲的」时用 red-green color-blind（话题：health）"
+   },
+   {
+    "en": "masculine appearance",
+    "cn": "男性化的外表",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "society",
+    "hint": "想表达「男性化的外表」时用 masculine appearance（话题：society）"
+   },
+   {
+    "en": "irregular shapes",
+    "cn": "不规则形状",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「不规则形状」时用 irregular shapes（话题：daily）"
+   },
+   {
+    "en": "durable materials",
+    "cn": "耐用材料",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「耐用材料」时用 durable materials（话题：daily）"
+   },
+   {
+    "en": "invisible to the naked eye",
+    "cn": "肉眼看不见的",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "science",
+    "hint": "想表达「肉眼看不见的」时用 invisible to the naked eye（话题：science）"
+   },
+   {
+    "en": "ceramic tiles",
+    "cn": "陶瓷砖",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "arts",
+    "hint": "想表达「陶瓷砖」时用 ceramic tiles（话题：arts）"
+   },
+   {
+    "en": "a glass dome",
+    "cn": "玻璃穹顶",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "city",
+    "hint": "想表达「玻璃穹顶」时用 a glass dome（话题：city）"
+   },
+   {
+    "en": "a chatty mood",
+    "cn": "想聊天的心情",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「想聊天的心情」时用 a chatty mood（话题：daily）"
+   },
+   {
+    "en": "smooth texture",
+    "cn": "光滑的质地",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「光滑的质地」时用 smooth texture（话题：daily）"
+   },
+   {
+    "en": "peculiar smell",
+    "cn": "奇怪的气味",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「奇怪的气味」时用 peculiar smell（话题：daily）"
+   },
+   {
+    "en": "wooden barrel",
+    "cn": "木桶",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「木桶」时用 wooden barrel（话题：daily）"
+   },
+   {
+    "en": "a rectangular table",
+    "cn": "长方形桌子",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "science",
+    "hint": "想表达「长方形桌子」时用 a rectangular table（话题：science）"
+   },
+   {
+    "en": "elastic material",
+    "cn": "弹性材料",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「弹性材料」时用 elastic material（话题：daily）"
+   },
+   {
+    "en": "glass beads",
+    "cn": "玻璃珠",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "arts",
+    "hint": "想表达「玻璃珠」时用 glass beads（话题：arts）"
+   },
+   {
+    "en": "spin round",
+    "cn": "转圈",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「转圈」时用 spin round（话题：daily）"
+   },
+   {
+    "en": "portable device",
+    "cn": "便携设备",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "technology",
+    "hint": "想表达「便携设备」时用 portable device（话题：technology）"
+   },
+   {
+    "en": "a leather whip",
+    "cn": "皮鞭",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「皮鞭」时用 a leather whip（话题：daily）"
+   },
+   {
+    "en": "a strand of hair",
+    "cn": "一缕头发",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「一缕头发」时用 a strand of hair（话题：daily）"
+   },
+   {
+    "en": "fluffy towel",
+    "cn": "蓬松柔软的毛巾",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「蓬松柔软的毛巾」时用 fluffy towel（话题：daily）"
+   },
+   {
+    "en": "take measurements",
+    "cn": "测量尺寸",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "science",
+    "hint": "想表达「测量尺寸」时用 take measurements（话题：science）"
+   },
+   {
+    "en": "shape your own destiny",
+    "cn": "塑造自己的命运",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "thinking",
+    "hint": "想表达「塑造自己的命运」时用 shape your own destiny（话题：thinking）"
+   },
+   {
+    "en": "golden brown",
+    "cn": "金黄偏褐色的",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「金黄偏褐色的」时用 golden brown（话题：daily）"
+   },
+   {
+    "en": "plump cheeks",
+    "cn": "圆润的脸颊",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「圆润的脸颊」时用 plump cheeks（话题：daily）"
+   },
+   {
+    "en": "glass ornament",
+    "cn": "玻璃饰品",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "arts",
+    "hint": "想表达「玻璃饰品」时用 glass ornament（话题：arts）"
+   },
+   {
+    "en": "lose your temper",
+    "cn": "发脾气",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "emotion",
+    "hint": "想表达「发脾气」时用 lose your temper（话题：emotion）"
+   },
+   {
+    "en": "white lily",
+    "cn": "白百合",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "nature",
+    "hint": "想表达「白百合」时用 white lily（话题：nature）"
+   },
+   {
+    "en": "muscular strength",
+    "cn": "肌肉力量",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "health",
+    "hint": "想表达「肌肉力量」时用 muscular strength（话题：health）"
+   },
+   {
+    "en": "phony smile",
+    "cn": "假笑",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "society",
+    "hint": "想表达「假笑」时用 phony smile（话题：society）"
+   },
+   {
+    "en": "spherical shape",
+    "cn": "球形",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "science",
+    "hint": "想表达「球形」时用 spherical shape（话题：science）"
+   },
+   {
+    "en": "fume over something",
+    "cn": "为某事大发脾气",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "emotion",
+    "hint": "想表达「为某事大发脾气」时用 fume over something（话题：emotion）"
+   },
+   {
+    "en": "a wooden plank",
+    "cn": "一块厚木板",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「一块厚木板」时用 a wooden plank（话题：daily）"
+   },
+   {
+    "en": "a sheepish smile",
+    "cn": "难为情的笑容",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "emotion",
+    "hint": "想表达「难为情的笑容」时用 a sheepish smile（话题：emotion）"
+   },
+   {
+    "en": "dimensional accuracy",
+    "cn": "尺寸精度",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "technology",
+    "hint": "想表达「尺寸精度」时用 dimensional accuracy（话题：technology）"
+   },
+   {
+    "en": "a plastic funnel",
+    "cn": "塑料漏斗",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「塑料漏斗」时用 a plastic funnel（话题：daily）"
+   },
+   {
+    "en": "an apologetic smile",
+    "cn": "歉意的微笑",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "emotion",
+    "hint": "想表达「歉意的微笑」时用 an apologetic smile（话题：emotion）"
+   },
+   {
+    "en": "outward appearance",
+    "cn": "外表",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「外表」时用 outward appearance（话题：daily）"
+   },
+   {
+    "en": "embroider a pattern",
+    "cn": "绣图案",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "arts",
+    "hint": "想表达「绣图案」时用 embroider a pattern（话题：arts）"
+   },
+   {
+    "en": "angular shape",
+    "cn": "有棱角的形状",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "arts",
+    "hint": "想表达「有棱角的形状」时用 angular shape（话题：arts）"
+   },
+   {
+    "en": "composite material",
+    "cn": "复合材料",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "science",
+    "hint": "想表达「复合材料」时用 composite material（话题：science）"
+   },
+   {
+    "en": "metallic components",
+    "cn": "金属部件",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "science",
+    "hint": "想表达「金属部件」时用 metallic components（话题：science）"
+   },
+   {
+    "en": "weld metal",
+    "cn": "焊接金属",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "work",
+    "hint": "想表达「焊接金属」时用 weld metal（话题：work）"
+   },
+   {
+    "en": "ceramic ware",
+    "cn": "陶瓷制品",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "economy",
+    "hint": "想表达「陶瓷制品」时用 ceramic ware（话题：economy）"
+   },
+   {
+    "en": "suppress a smile",
+    "cn": "忍住笑",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "society",
+    "hint": "想表达「忍住笑」时用 suppress a smile（话题：society）"
+   },
+   {
+    "en": "diligent student",
+    "cn": "勤奋的学生",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "work",
+    "hint": "想表达「勤奋的学生」时用 diligent student（话题：work）"
+   },
+   {
+    "en": "granular material",
+    "cn": "颗粒状材料",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "science",
+    "hint": "想表达「颗粒状材料」时用 granular material（话题：science）"
+   },
+   {
+    "en": "muscular physique",
+    "cn": "肌肉发达的体格",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "health",
+    "hint": "想表达「肌肉发达的体格」时用 muscular physique（话题：health）"
+   },
+   {
+    "en": "a glass partition",
+    "cn": "玻璃隔墙",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "city",
+    "hint": "想表达「玻璃隔墙」时用 a glass partition（话题：city）"
+   },
+   {
+    "en": "corrode metal",
+    "cn": "腐蚀金属",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "science",
+    "hint": "想表达「腐蚀金属」时用 corrode metal（话题：science）"
+   },
+   {
+    "en": "sly smile",
+    "cn": "会意的微笑",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「会意的微笑」时用 sly smile（话题：daily）"
+   },
+   {
+    "en": "youthful appearance",
+    "cn": "年轻的外貌",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「年轻的外貌」时用 youthful appearance（话题：daily）"
+   },
+   {
+    "en": "a rough approximation",
+    "cn": "粗略估计",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "thinking",
+    "hint": "想表达「粗略估计」时用 a rough approximation（话题：thinking）"
+   },
+   {
+    "en": "plastic deformation",
+    "cn": "塑性变形",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "science",
+    "hint": "想表达「塑性变形」时用 plastic deformation（话题：science）"
+   },
+   {
+    "en": "black panther",
+    "cn": "黑豹",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "nature",
+    "hint": "想表达「黑豹」时用 black panther（话题：nature）"
+   },
+   {
+    "en": "a glass of brandy",
+    "cn": "一杯白兰地",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「一杯白兰地」时用 a glass of brandy（话题：daily）"
+   },
+   {
+    "en": "a metal clamp",
+    "cn": "金属夹具",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "technology",
+    "hint": "想表达「金属夹具」时用 a metal clamp（话题：technology）"
+   },
+   {
+    "en": "translucent glass",
+    "cn": "半透明玻璃",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "science",
+    "hint": "想表达「半透明玻璃」时用 translucent glass（话题：science）"
+   },
+   {
+    "en": "triumphant smile",
+    "cn": "得意的微笑",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "emotion",
+    "hint": "想表达「得意的微笑」时用 triumphant smile（话题：emotion）"
+   },
+   {
+    "en": "a personality quirk",
+    "cn": "性格上的小怪癖",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「性格上的小怪癖」时用 a personality quirk（话题：daily）"
+   },
+   {
+    "en": "a radiant smile",
+    "cn": "灿烂的笑容",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "emotion",
+    "hint": "想表达「灿烂的笑容」时用 a radiant smile（话题：emotion）"
+   },
+   {
+    "en": "a wooden wedge",
+    "cn": "木楔",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "daily",
+    "hint": "想表达「木楔」时用 a wooden wedge（话题：daily）"
+   },
+   {
+    "en": "radial pattern",
+    "cn": "放射状图案",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "science",
+    "hint": "想表达「放射状图案」时用 radial pattern（话题：science）"
+   },
+   {
+    "en": "malleable metal",
+    "cn": "可锻金属",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "science",
+    "hint": "想表达「可锻金属」时用 malleable metal（话题：science）"
+   },
+   {
+    "en": "a leather bridle",
+    "cn": "皮制马笼头",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "sport",
+    "hint": "想表达「皮制马笼头」时用 a leather bridle（话题：sport）"
+   },
+   {
+    "en": "an ingenuous smile",
+    "cn": "天真无邪的微笑",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "society",
+    "hint": "想表达「天真无邪的微笑」时用 an ingenuous smile（话题：society）"
+   },
+   {
+    "en": "disgustful smell",
+    "cn": "令人作呕的气味",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "emotion",
+    "hint": "想表达「令人作呕的气味」时用 disgustful smell（话题：emotion）"
+   },
+   {
+    "en": "a wooden yoke",
+    "cn": "木轭",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "history",
+    "hint": "想表达「木轭」时用 a wooden yoke（话题：history）"
+   },
+   {
+    "en": "cheerful disposition",
+    "cn": "开朗的性格",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "emotion",
+    "hint": "想表达「开朗的性格」时用 cheerful disposition（话题：emotion）"
+   },
+   {
+    "en": "illusive appearance",
+    "cn": "虚幻的外表",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "thinking",
+    "hint": "想表达「虚幻的外表」时用 illusive appearance（话题：thinking）"
+   },
+   {
+    "en": "soft and pliable",
+    "cn": "柔软易弯曲的",
+    "book": "Word Atlas 搭配",
+    "scene": "describe",
+    "conf": "topic",
+    "topic": "science",
+    "hint": "想表达「柔软易弯曲的」时用 soft and pliable（话题：science）"
    }
   ],
   "general": []

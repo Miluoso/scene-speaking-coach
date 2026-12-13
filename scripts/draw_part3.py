@@ -54,6 +54,9 @@ def draw(data, n, topic="", tier="part3", seed=None, topics_index=None):
     out = []
     for t, q in picks:
         direction = q.get("direction", "")
+        meta = (topics_index or {}).get(t, {})
+        atlas_topic = meta.get("atlas_topic", "")
+        atlas_scene = meta.get("atlas_scene", "cambridge_part3")
         out.append({
             "topic": t,
             "scene": topics[t].get("scene", "cambridge_part3"),
@@ -62,7 +65,13 @@ def draw(data, n, topic="", tier="part3", seed=None, topics_index=None):
             "direction": direction,
             "frames": q.get("frames", []),
             "angle_section": ANGLE_SECTION.get(direction, ""),
-            "atlas_hint": f"用 scripts/retrieve_cards.py --scene cambridge_part3 --topic {t} 取该话题搭配",
+            "atlas_topic": atlas_topic,
+            "atlas_scene": atlas_scene,
+            # 用结构化字段取卡：atlas_topic 是 Word Atlas 的 19 个大类，atlas_scene 是它所在的场景桶。
+            # 不用 --topic：那是文本子串匹配，233 个话题里只有 39.9% 能命中。
+            "atlas_hint": (f"用 scripts/retrieve_cards.py --scene {atlas_scene} --atlas-topic {atlas_topic}"
+                           if atlas_topic else
+                           "用 scripts/retrieve_cards.py --scene cambridge_part3 抽该场景搭配"),
         })
     return out
 
@@ -87,7 +96,8 @@ def main():
     if a.n < 1:
         raise SystemExit("--n 必须 >= 1")
     data = load(Path(a.questions))
-    print(json.dumps(draw(data, a.n, a.topic, a.tier, a.seed), ensure_ascii=False, indent=1))
+    index = load(Path(a.index)) if Path(a.index).is_file() else {}
+    print(json.dumps(draw(data, a.n, a.topic, a.tier, a.seed, index), ensure_ascii=False, indent=1))
 
 
 if __name__ == "__main__":

@@ -18,12 +18,12 @@ python3 scripts/merge_atlas.py --atlas /path/to/word-atlas.json
 
 ## 2. 雅思 Part 3 题目（`references/part3-questions.json`、`references/part3-topics-index.json`）
 
-- 来源：`moo-gh/IELTS-Speaking-Preparation`（235 话题）及其上游 `ghorbani-mohammad/ielts-speaking-preparation`
+- 来源：`moo-gh/IELTS-Speaking-Preparation`（来源仓库标称 235 个话题；去空后实际入库 233 个，1351 题）及其上游 `ghorbani-mohammad/ielts-speaking-preparation`
 - 许可状态：**无 LICENSE 文件，README 无版权声明**，按默认规则属"保留所有权利"
 - 本仓库只保留：题目文本、由提问形式判定的 `tier`、中文论证方向标签、论证套路标签
 - 本仓库不收录：该来源的英文回答段落、加粗地道表达、任何英文句子的翻译，也未做改写。`draw_part3.py` 不读取、不落地任何回答文本。
 - 题目文本的作用域：作为练习提问使用。题目为事实性考试提问，与其他题库高度同质；若来源方提出异议，删除对应话题即可，不影响其他数据。
-- 录入修正：原始文件中的拼写与空格问题按 `scripts/prepare_part3.py` 的 `TYPO_FIX` 修正（当前 1 处），规则可逐条核对。
+- 录入修正：按 `scripts/prepare_part3.py` 的 `TYPO_FIX` 与去尾规则修正 2 处（1 处拼写 `a lof of` → `a lot of`；1 处问句后多余的答者评论被去掉），规则可逐条核对。
 
 重新生成：
 

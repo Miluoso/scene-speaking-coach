@@ -17,12 +17,35 @@
     "part3": 272
    },
    "fixed": 2,
-   "trimmed": 1
+   "trimmed": 1,
+   "by_atlas_topic": {
+    "city": 14,
+    "economy": 16,
+    "environment": 4,
+    "sport": 5,
+    "technology": 13,
+    "daily": 25,
+    "society": 71,
+    "thinking": 11,
+    "nature": 15,
+    "emotion": 6,
+    "travel": 5,
+    "education": 19,
+    "science": 1,
+    "media": 7,
+    "arts": 6,
+    "health": 7,
+    "history": 3,
+    "government": 3,
+    "work": 2
+   }
   }
  },
  "topics": {
   "furniture": {
    "scene": "cambridge_part3",
+   "atlas_topic": "city",
+   "atlas_scene": "travel",
    "questions": [
     {
      "q": "Do you have a lot of furniture in your home?",
@@ -58,6 +81,8 @@
   },
   "shopping": {
    "scene": "cambridge_part3",
+   "atlas_topic": "economy",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you make a list when you shop?",
@@ -85,6 +110,8 @@
   },
   "picnic": {
    "scene": "cambridge_part3",
+   "atlas_topic": "city",
+   "atlas_scene": "travel",
    "questions": [
     {
      "q": "Did you go on picnics when you were a child?",
@@ -126,6 +153,8 @@
   },
   "recycling": {
    "scene": "cambridge_part3",
+   "atlas_topic": "environment",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you recycle now? Why?",
@@ -159,6 +188,8 @@
   },
   "sports": {
    "scene": "cambridge_part3",
+   "atlas_topic": "sport",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "What sports did you do when you were a kid?",
@@ -196,6 +227,8 @@
   },
   "texting": {
    "scene": "cambridge_part3",
+   "atlas_topic": "technology",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like texting?",
@@ -237,6 +270,8 @@
   },
   "weekends": {
    "scene": "cambridge_part3",
+   "atlas_topic": "daily",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "What do you usually do on weekends?",
@@ -274,6 +309,8 @@
   },
   "hurrying-&-rushing": {
    "scene": "cambridge_part3",
+   "atlas_topic": "daily",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "What do you always do in a hurry? Why?",
@@ -309,6 +346,8 @@
   },
   "behavior": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "What bad behavior do children usually do?",
@@ -351,6 +390,8 @@
   },
   "decision": {
    "scene": "cambridge_part3",
+   "atlas_topic": "thinking",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "What decision do people make every day?",
@@ -392,6 +433,8 @@
   },
   "music": {
    "scene": "cambridge_part3",
+   "atlas_topic": "daily",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Why do many young people spend a lot of money on music concerts?",
@@ -428,6 +471,8 @@
   },
   "songs-&-memorising": {
    "scene": "cambridge_part3",
+   "atlas_topic": "thinking",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Are you good at memorising things?",
@@ -470,6 +515,8 @@
   },
   "memory": {
    "scene": "cambridge_part3",
+   "atlas_topic": "thinking",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "What kinds of things do people forget easily?",
@@ -509,6 +556,8 @@
   },
   "weather": {
    "scene": "cambridge_part3",
+   "atlas_topic": "nature",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "What is the weather like in your hometown?",
@@ -552,6 +601,8 @@
   },
   "jokes-&-comedy": {
    "scene": "cambridge_part3",
+   "atlas_topic": "emotion",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Do people like comedy?",
@@ -594,6 +645,8 @@
   },
   "going-abroad": {
    "scene": "cambridge_part3",
+   "atlas_topic": "travel",
+   "atlas_scene": "travel",
    "questions": [
     {
      "q": "What kind of work can young people do in foreign countries?",
@@ -634,6 +687,8 @@
   },
   "jobs": {
    "scene": "interview",
+   "atlas_topic": "economy",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "What kinds of jobs need a lot of physical work?",
@@ -677,6 +732,8 @@
   },
   "prizes-&-awards": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "What kinds of prizes do students get?",
@@ -716,6 +773,8 @@
   },
   "parenting": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Who is usually the leader in a family?",
@@ -759,6 +818,8 @@
   },
   "languages": {
    "scene": "cambridge_part3",
+   "atlas_topic": "education",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "At what age should children start learning a foreign language?",
@@ -804,6 +865,8 @@
   },
   "money-&-expensive-things": {
    "scene": "cambridge_part3",
+   "atlas_topic": "economy",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "What kind of expensive things do people like to buy?",
@@ -851,6 +914,8 @@
   },
   "feeling-&-emotion": {
    "scene": "cambridge_part3",
+   "atlas_topic": "emotion",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Is it difficult for some people to express their feelings?",
@@ -894,6 +959,8 @@
   },
   "conversation": {
    "scene": "cambridge_part3",
+   "atlas_topic": "technology",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "What topics do young people talk about?",
@@ -935,6 +1002,8 @@
   },
   "intelligence": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Why are some children more intelligent than others?",
@@ -983,6 +1052,8 @@
   },
   "science": {
    "scene": "cambridge_part3",
+   "atlas_topic": "science",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "What's the best invention in the past one hundred years?",
@@ -1023,6 +1094,8 @@
   },
   "reading-&-books": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "What are the types of books that young people like to read?",
@@ -1066,6 +1139,8 @@
   },
   "news": {
    "scene": "cambridge_part3",
+   "atlas_topic": "media",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Where do people get news?",
@@ -1107,6 +1182,8 @@
   },
   "relationship": {
    "scene": "cambridge_part3",
+   "atlas_topic": "thinking",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "What do you think makes a successful romantic relationship?",
@@ -1130,6 +1207,8 @@
   },
   "technology": {
    "scene": "cambridge_part3",
+   "atlas_topic": "technology",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "What technology do people use most often in everyday life?",
@@ -1190,6 +1269,8 @@
   },
   "environment": {
    "scene": "cambridge_part3",
+   "atlas_topic": "environment",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "What environmental problems are most serious in your country?",
@@ -1243,6 +1324,8 @@
   },
   "food": {
    "scene": "cambridge_part3",
+   "atlas_topic": "daily",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "What kind of food do you like?",
@@ -1296,6 +1379,8 @@
   },
   "animals": {
    "scene": "cambridge_part3",
+   "atlas_topic": "nature",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Are you an animal lover?",
@@ -1347,6 +1432,8 @@
   },
   "films": {
    "scene": "cambridge_part3",
+   "atlas_topic": "media",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you enjoy watching films?",
@@ -1394,6 +1481,8 @@
   },
   "television": {
    "scene": "cambridge_part3",
+   "atlas_topic": "media",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you often watch TV?",
@@ -1439,6 +1528,8 @@
   },
   "photography": {
    "scene": "cambridge_part3",
+   "atlas_topic": "arts",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Do you like taking photographs?",
@@ -1484,6 +1575,8 @@
   },
   "neighbours": {
    "scene": "describe",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you know the people who live next door to you?",
@@ -1531,6 +1624,8 @@
   },
   "public-transport": {
    "scene": "travel",
+   "atlas_topic": "travel",
+   "atlas_scene": "travel",
    "questions": [
     {
      "q": "How often do you use public transport?",
@@ -1572,6 +1667,8 @@
   },
   "daily-routine": {
    "scene": "cambridge_part3",
+   "atlas_topic": "daily",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Do you think it's important to have a daily routine for your study?",
@@ -1628,6 +1725,8 @@
   },
   "hometown": {
    "scene": "travel",
+   "atlas_topic": "city",
+   "atlas_scene": "travel",
    "questions": [
     {
      "q": "Where is your hometown?",
@@ -1684,6 +1783,8 @@
   },
   "accommodation": {
    "scene": "cambridge_part3",
+   "atlas_topic": "city",
+   "atlas_scene": "travel",
    "questions": [
     {
      "q": "Do you live in a house or a flat?",
@@ -1737,6 +1838,8 @@
   },
   "birthdays": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you enjoy celebrating birthdays?",
@@ -1796,6 +1899,8 @@
   },
   "advertising": {
    "scene": "cambridge_part3",
+   "atlas_topic": "economy",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Are there many advertisements in your country?",
@@ -1852,6 +1957,8 @@
   },
   "clothes": {
    "scene": "cambridge_part3",
+   "atlas_topic": "daily",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Do you enjoy shopping for clothes?",
@@ -1899,6 +2006,8 @@
   },
   "cooking": {
    "scene": "cambridge_part3",
+   "atlas_topic": "daily",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Do you like cooking?",
@@ -1947,6 +2056,8 @@
   },
   "walking": {
    "scene": "cambridge_part3",
+   "atlas_topic": "thinking",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like walking?",
@@ -1992,6 +2103,8 @@
   },
   "singing": {
    "scene": "cambridge_part3",
+   "atlas_topic": "health",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like singing?",
@@ -2038,6 +2151,8 @@
   },
   "swimming": {
    "scene": "cambridge_part3",
+   "atlas_topic": "sport",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Do you like swimming?",
@@ -2079,6 +2194,8 @@
   },
   "cycling": {
    "scene": "cambridge_part3",
+   "atlas_topic": "thinking",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like cycling?",
@@ -2120,6 +2237,8 @@
   },
   "handwriting": {
    "scene": "cambridge_part3",
+   "atlas_topic": "education",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you often write by hand?",
@@ -2163,6 +2282,8 @@
   },
   "mirrors": {
    "scene": "cambridge_part3",
+   "atlas_topic": "city",
+   "atlas_scene": "travel",
    "questions": [
     {
      "q": "Do you like looking at yourself in the mirror?",
@@ -2206,6 +2327,8 @@
   },
   "dreams": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you often remember your dreams?",
@@ -2252,6 +2375,8 @@
   },
   "rain": {
    "scene": "cambridge_part3",
+   "atlas_topic": "nature",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Do you like rainy weather?",
@@ -2295,6 +2420,8 @@
   },
   "stars": {
    "scene": "cambridge_part3",
+   "atlas_topic": "education",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you often look at the stars?",
@@ -2336,6 +2463,8 @@
   },
   "trees": {
    "scene": "cambridge_part3",
+   "atlas_topic": "nature",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Do you like trees?",
@@ -2379,6 +2508,8 @@
   },
   "tea-&-coffee": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like tea or coffee?",
@@ -2424,6 +2555,8 @@
   },
   "watches": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you wear a watch?",
@@ -2469,6 +2602,8 @@
   },
   "jewellery": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like jewellery?",
@@ -2514,6 +2649,8 @@
   },
   "bags": {
    "scene": "cambridge_part3",
+   "atlas_topic": "daily",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Do you like bags?",
@@ -2559,6 +2696,8 @@
   },
   "snacks": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "What snacks do you like?",
@@ -2602,6 +2741,8 @@
   },
   "noise": {
    "scene": "cambridge_part3",
+   "atlas_topic": "economy",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you mind noise?",
@@ -2643,6 +2784,8 @@
   },
   "flowers": {
    "scene": "cambridge_part3",
+   "atlas_topic": "nature",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Do you like flowers?",
@@ -2686,6 +2829,8 @@
   },
   "museums": {
    "scene": "cambridge_part3",
+   "atlas_topic": "history",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like visiting museums?",
@@ -2727,6 +2872,8 @@
   },
   "staying-up-late": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you often stay up late?",
@@ -2768,6 +2915,8 @@
   },
   "concentration": {
    "scene": "cambridge_part3",
+   "atlas_topic": "environment",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Is it difficult for you to stay focused?",
@@ -2811,6 +2960,8 @@
   },
   "colours": {
    "scene": "cambridge_part3",
+   "atlas_topic": "emotion",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "What's your favourite colour?",
@@ -2856,6 +3007,8 @@
   },
   "names": {
    "scene": "cambridge_part3",
+   "atlas_topic": "daily",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Does your name have any special meaning?",
@@ -2904,6 +3057,8 @@
   },
   "borrowing-things": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Have you borrowed books from others?",
@@ -2947,6 +3102,8 @@
   },
   "public-holidays": {
    "scene": "cambridge_part3",
+   "atlas_topic": "government",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "What public holidays do you have in your country?",
@@ -2988,6 +3145,8 @@
   },
   "maps": {
    "scene": "travel",
+   "atlas_topic": "education",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you often use maps?",
@@ -3031,6 +3190,8 @@
   },
   "fixing-things": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Can you fix things?",
@@ -3076,6 +3237,8 @@
   },
   "shoes": {
    "scene": "cambridge_part3",
+   "atlas_topic": "daily",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Do you like shoes?",
@@ -3119,6 +3282,8 @@
   },
   "mornings": {
    "scene": "cambridge_part3",
+   "atlas_topic": "daily",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Do you like mornings?",
@@ -3160,6 +3325,8 @@
   },
   "evenings": {
    "scene": "cambridge_part3",
+   "atlas_topic": "daily",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Do you like evenings?",
@@ -3201,6 +3368,8 @@
   },
   "library": {
    "scene": "cambridge_part3",
+   "atlas_topic": "city",
+   "atlas_scene": "travel",
    "questions": [
     {
      "q": "Do you often go to the library?",
@@ -3242,6 +3411,8 @@
   },
   "hats": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like wearing hats?",
@@ -3283,6 +3454,8 @@
   },
   "history": {
    "scene": "cambridge_part3",
+   "atlas_topic": "history",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like history?",
@@ -3326,6 +3499,8 @@
   },
   "happiness": {
    "scene": "describe",
+   "atlas_topic": "technology",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "What makes you happy?",
@@ -3367,6 +3542,8 @@
   },
   "relaxation": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "What do you do to relax?",
@@ -3408,6 +3585,8 @@
   },
   "plans": {
    "scene": "cambridge_part3",
+   "atlas_topic": "daily",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Do you like making plans?",
@@ -3453,6 +3632,8 @@
   },
   "geography": {
    "scene": "cambridge_part3",
+   "atlas_topic": "education",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like geography?",
@@ -3494,6 +3675,8 @@
   },
   "insects": {
    "scene": "cambridge_part3",
+   "atlas_topic": "education",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like insects?",
@@ -3535,6 +3718,8 @@
   },
   "birds": {
    "scene": "cambridge_part3",
+   "atlas_topic": "nature",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "How do you feel about birds?",
@@ -3580,6 +3765,8 @@
   },
   "sharing": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like sharing things with others?",
@@ -3621,6 +3808,8 @@
   },
   "clouds": {
    "scene": "cambridge_part3",
+   "atlas_topic": "education",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like looking at clouds?",
@@ -3664,6 +3853,8 @@
   },
   "magazines": {
    "scene": "cambridge_part3",
+   "atlas_topic": "media",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you read magazines?",
@@ -3705,6 +3896,8 @@
   },
   "pens-&-pencils": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you usually use a pen or a pencil?",
@@ -3748,6 +3941,8 @@
   },
   "art": {
    "scene": "cambridge_part3",
+   "atlas_topic": "arts",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Do you like art?",
@@ -3789,6 +3984,8 @@
   },
   "seaside": {
    "scene": "travel",
+   "atlas_topic": "nature",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Do you like the seaside?",
@@ -3830,6 +4027,8 @@
   },
   "scenery": {
    "scene": "cambridge_part3",
+   "atlas_topic": "nature",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Do you enjoy looking at scenery?",
@@ -3871,6 +4070,8 @@
   },
   "gifts": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you enjoy giving gifts?",
@@ -3914,6 +4115,8 @@
   },
   "hobby": {
    "scene": "cambridge_part3",
+   "atlas_topic": "daily",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Do you have any hobbies?",
@@ -3955,6 +4158,8 @@
   },
   "plants": {
    "scene": "cambridge_part3",
+   "atlas_topic": "nature",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Do you like plants?",
@@ -3996,6 +4201,8 @@
   },
   "rules": {
    "scene": "cambridge_part3",
+   "atlas_topic": "education",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Did your school have strict rules?",
@@ -4041,6 +4248,8 @@
   },
   "buildings": {
    "scene": "cambridge_part3",
+   "atlas_topic": "city",
+   "atlas_scene": "travel",
    "questions": [
     {
      "q": "Are there many tall buildings where you live?",
@@ -4082,6 +4291,8 @@
   },
   "crowded-places": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Is the city where you live crowded?",
@@ -4125,6 +4336,8 @@
   },
   "cars": {
    "scene": "cambridge_part3",
+   "atlas_topic": "thinking",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Did you enjoy travelling by car when you were a kid?",
@@ -4168,6 +4381,8 @@
   },
   "websites": {
    "scene": "cambridge_part3",
+   "atlas_topic": "technology",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "What kinds of websites do you often visit?",
@@ -4213,6 +4428,8 @@
   },
   "parks": {
    "scene": "cambridge_part3",
+   "atlas_topic": "city",
+   "atlas_scene": "travel",
    "questions": [
     {
      "q": "Did you like going to parks as a child?",
@@ -4256,6 +4473,8 @@
   },
   "tidiness": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like to keep things tidy?",
@@ -4297,6 +4516,8 @@
   },
   "teachers": {
    "scene": "describe",
+   "atlas_topic": "education",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you have a favourite teacher?",
@@ -4340,6 +4561,8 @@
   },
   "social-media": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Have you ever posted anything on social media?",
@@ -4383,6 +4606,8 @@
   },
   "headphones": {
    "scene": "cambridge_part3",
+   "atlas_topic": "technology",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you use headphones?",
@@ -4424,6 +4649,8 @@
   },
   "sports-programs": {
    "scene": "cambridge_part3",
+   "atlas_topic": "daily",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Do you like watching sports programs on TV?",
@@ -4465,6 +4692,8 @@
   },
   "sport-team": {
    "scene": "cambridge_part3",
+   "atlas_topic": "sport",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Have you ever been part of a sports team?",
@@ -4506,6 +4735,8 @@
   },
   "childhood-activities": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "What are your favourite activities?",
@@ -4585,6 +4816,8 @@
   },
   "life-stages": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you enjoy being the age you are now?",
@@ -4626,6 +4859,8 @@
   },
   "spare-time": {
    "scene": "cambridge_part3",
+   "atlas_topic": "daily",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Do you have more free time on weekdays or at weekends?",
@@ -4667,6 +4902,8 @@
   },
   "the-area-you-live-in": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you live in a noisy or a quiet area?",
@@ -4710,6 +4947,8 @@
   },
   "the-city-you-live-in": {
    "scene": "travel",
+   "atlas_topic": "city",
+   "atlas_scene": "travel",
    "questions": [
     {
      "q": "Do you like the city you live in? Why?",
@@ -4751,6 +4990,8 @@
   },
   "views": {
    "scene": "cambridge_part3",
+   "atlas_topic": "city",
+   "atlas_scene": "travel",
    "questions": [
     {
      "q": "Do you like taking pictures of different views?",
@@ -4794,6 +5035,8 @@
   },
   "dream-and-ambition": {
    "scene": "cambridge_part3",
+   "atlas_topic": "economy",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "What was your childhood dream?",
@@ -4835,6 +5078,8 @@
   },
   "going-out": {
    "scene": "cambridge_part3",
+   "atlas_topic": "history",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like going out?",
@@ -4876,6 +5121,8 @@
   },
   "typing": {
    "scene": "cambridge_part3",
+   "atlas_topic": "education",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you prefer typing or handwriting?",
@@ -4917,6 +5164,8 @@
   },
   "public-places": {
    "scene": "cambridge_part3",
+   "atlas_topic": "government",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Have you ever talked with a stranger in a public place?",
@@ -4958,6 +5207,8 @@
   },
   "older-people": {
    "scene": "describe",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Have you ever worked with older people?",
@@ -4999,6 +5250,8 @@
   },
   "doing-something-well": {
    "scene": "cambridge_part3",
+   "atlas_topic": "work",
+   "atlas_scene": "interview",
    "questions": [
     {
      "q": "Can you think of a time when you did something really well?",
@@ -5040,6 +5293,8 @@
   },
   "growing-vegetables-&-fruits": {
    "scene": "cambridge_part3",
+   "atlas_topic": "education",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Are you interested in growing vegetables and fruits?",
@@ -5081,6 +5336,8 @@
   },
   "taking-a-break": {
    "scene": "cambridge_part3",
+   "atlas_topic": "economy",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "How often do you take a break during the day?",
@@ -5122,6 +5379,8 @@
   },
   "chatting": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like chatting with friends?",
@@ -5163,6 +5422,8 @@
   },
   "friends": {
    "scene": "describe",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you have a friend you have known for a long time?",
@@ -5204,6 +5465,8 @@
   },
   "days-off": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you have many days off?",
@@ -5245,6 +5508,8 @@
   },
   "keys": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you always bring a lot of keys with you?",
@@ -5292,6 +5557,8 @@
   },
   "mobile-phone": {
    "scene": "cambridge_part3",
+   "atlas_topic": "technology",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you use a mobile phone often?",
@@ -5333,6 +5600,8 @@
   },
   "old-buildings": {
    "scene": "cambridge_part3",
+   "atlas_topic": "city",
+   "atlas_scene": "travel",
    "questions": [
     {
      "q": "Have you ever seen old buildings in the city?",
@@ -5374,6 +5643,8 @@
   },
   "happy-things": {
    "scene": "cambridge_part3",
+   "atlas_topic": "emotion",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Is there anything that has made you feel happy recently?",
@@ -5415,6 +5686,8 @@
   },
   "cash": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you often carry cash with you?",
@@ -5458,6 +5731,8 @@
   },
   "apps": {
    "scene": "cambridge_part3",
+   "atlas_topic": "technology",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you often use apps?",
@@ -5501,6 +5776,8 @@
   },
   "health": {
    "scene": "cambridge_part3",
+   "atlas_topic": "health",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "How do you keep healthy?",
@@ -5542,6 +5819,8 @@
   },
   "politeness": {
    "scene": "cambridge_part3",
+   "atlas_topic": "education",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "How do people show politeness in your country?",
@@ -5583,6 +5862,8 @@
   },
   "education": {
    "scene": "cambridge_part3",
+   "atlas_topic": "education",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Did you enjoy school as a child?",
@@ -5624,6 +5905,8 @@
   },
   "sugar": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you have a sweet tooth?",
@@ -5665,6 +5948,8 @@
   },
   "nature": {
    "scene": "cambridge_part3",
+   "atlas_topic": "nature",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Do you spend much time in nature?",
@@ -5706,6 +5991,8 @@
   },
   "numbers": {
    "scene": "cambridge_part3",
+   "atlas_topic": "education",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Did you like maths at school?",
@@ -5749,6 +6036,8 @@
   },
   "confidence": {
    "scene": "describe",
+   "atlas_topic": "emotion",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Would you describe yourself as a confident person?",
@@ -5792,6 +6081,8 @@
   },
   "dictionaries": {
    "scene": "cambridge_part3",
+   "atlas_topic": "education",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you often use a dictionary?",
@@ -5835,6 +6126,8 @@
   },
   "online-learning": {
    "scene": "cambridge_part3",
+   "atlas_topic": "technology",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Have you ever learned something online?",
@@ -5876,6 +6169,8 @@
   },
   "broken-promises": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "When was the last time you made a promise and did not keep it?",
@@ -5921,6 +6216,8 @@
   },
   "computers": {
    "scene": "cambridge_part3",
+   "atlas_topic": "technology",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you often use a computer?",
@@ -5964,6 +6261,8 @@
   },
   "challenges": {
    "scene": "interview",
+   "atlas_topic": "education",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "When was the last time you tried something new?",
@@ -6007,6 +6306,8 @@
   },
   "carrying-things": {
    "scene": "cambridge_part3",
+   "atlas_topic": "daily",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "When you go out, what do you usually carry with you?",
@@ -6048,6 +6349,8 @@
   },
   "noisy-and-quiet-places": {
    "scene": "cambridge_part3",
+   "atlas_topic": "city",
+   "atlas_scene": "travel",
    "questions": [
     {
      "q": "Do you like quiet or noisy places?",
@@ -6089,6 +6392,8 @@
   },
   "small-businesses": {
    "scene": "cambridge_part3",
+   "atlas_topic": "economy",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you know many small businesses where you live?",
@@ -6130,6 +6435,8 @@
   },
   "wallets": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you use a wallet?",
@@ -6173,6 +6480,8 @@
   },
   "ice-cream": {
    "scene": "cambridge_part3",
+   "atlas_topic": "economy",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like ice cream?",
@@ -6214,6 +6523,8 @@
   },
   "study-and-work": {
    "scene": "interview",
+   "atlas_topic": "economy",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Are you studying or working?",
@@ -6257,6 +6568,8 @@
   },
   "losing-things": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you often lose things?",
@@ -6304,6 +6617,8 @@
   },
   "travel-and-holidays": {
    "scene": "travel",
+   "atlas_topic": "travel",
+   "atlas_scene": "travel",
    "questions": [
     {
      "q": "Do you like travelling?",
@@ -6347,6 +6662,8 @@
   },
   "staying-with-friends": {
    "scene": "describe",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like staying with friends?",
@@ -6390,6 +6707,8 @@
   },
   "pets": {
    "scene": "cambridge_part3",
+   "atlas_topic": "thinking",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "What is your favourite animal?",
@@ -6431,6 +6750,8 @@
   },
   "family": {
    "scene": "describe",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you spend a lot of time with your family?",
@@ -6472,6 +6793,8 @@
   },
   "festivals": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like festivals?",
@@ -6513,6 +6836,8 @@
   },
   "exercise": {
    "scene": "cambridge_part3",
+   "atlas_topic": "health",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you do much exercise?",
@@ -6554,6 +6879,8 @@
   },
   "learning-new-skills": {
    "scene": "cambridge_part3",
+   "atlas_topic": "education",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Are you learning any new skills at the moment?",
@@ -6601,6 +6928,8 @@
   },
   "teamwork": {
    "scene": "interview",
+   "atlas_topic": "work",
+   "atlas_scene": "interview",
    "questions": [
     {
      "q": "Have you worked in a team before?",
@@ -6644,6 +6973,8 @@
   },
   "concerts": {
    "scene": "cambridge_part3",
+   "atlas_topic": "arts",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Do you like going to concerts?",
@@ -6687,6 +7018,8 @@
   },
   "internet": {
    "scene": "cambridge_part3",
+   "atlas_topic": "technology",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "How often do you use the internet?",
@@ -6730,6 +7063,8 @@
   },
   "seasons": {
    "scene": "cambridge_part3",
+   "atlas_topic": "nature",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Which season do you like best?",
@@ -6771,6 +7106,8 @@
   },
   "sleep": {
    "scene": "cambridge_part3",
+   "atlas_topic": "health",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "How many hours do you sleep every day?",
@@ -6816,6 +7153,8 @@
   },
   "hair": {
    "scene": "cambridge_part3",
+   "atlas_topic": "daily",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "How often do you have your hair cut?",
@@ -6857,6 +7196,8 @@
   },
   "restaurants": {
    "scene": "cambridge_part3",
+   "atlas_topic": "economy",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like eating in restaurants?",
@@ -6898,6 +7239,8 @@
   },
   "collecting-things": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you collect anything?",
@@ -6941,6 +7284,8 @@
   },
   "patience": {
    "scene": "describe",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Are you a patient person?",
@@ -6982,6 +7327,8 @@
   },
   "dancing": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like dancing?",
@@ -7025,6 +7372,8 @@
   },
   "flying": {
    "scene": "travel",
+   "atlas_topic": "travel",
+   "atlas_scene": "travel",
    "questions": [
     {
      "q": "Have you ever travelled by plane?",
@@ -7068,6 +7417,8 @@
   },
   "punctuality": {
    "scene": "cambridge_part3",
+   "atlas_topic": "thinking",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Are you a punctual person?",
@@ -7113,6 +7464,8 @@
   },
   "theatre": {
    "scene": "cambridge_part3",
+   "atlas_topic": "arts",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Do you like going to the theatre?",
@@ -7154,6 +7507,8 @@
   },
   "stress": {
    "scene": "cambridge_part3",
+   "atlas_topic": "emotion",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Do you often feel stressed?",
@@ -7195,6 +7550,8 @@
   },
   "smiling": {
    "scene": "describe",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you often smile?",
@@ -7236,6 +7593,8 @@
   },
   "video-games": {
    "scene": "cambridge_part3",
+   "atlas_topic": "daily",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Do you play video games?",
@@ -7277,6 +7636,8 @@
   },
   "gardening": {
    "scene": "cambridge_part3",
+   "atlas_topic": "nature",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Do you like gardening?",
@@ -7318,6 +7679,8 @@
   },
   "volunteering": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Have you ever done volunteer work?",
@@ -7359,6 +7722,8 @@
   },
   "breakfast": {
    "scene": "cambridge_part3",
+   "atlas_topic": "thinking",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "What do you usually have for breakfast?",
@@ -7404,6 +7769,8 @@
   },
   "podcasts": {
    "scene": "cambridge_part3",
+   "atlas_topic": "media",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you listen to podcasts?",
@@ -7447,6 +7814,8 @@
   },
   "exams": {
    "scene": "cambridge_part3",
+   "atlas_topic": "education",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like exams?",
@@ -7492,6 +7861,8 @@
   },
   "fast-food": {
    "scene": "cambridge_part3",
+   "atlas_topic": "daily",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Do you like fast food?",
@@ -7533,6 +7904,8 @@
   },
   "chocolate": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like chocolate?",
@@ -7574,6 +7947,8 @@
   },
   "camping": {
    "scene": "cambridge_part3",
+   "atlas_topic": "daily",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Have you ever been camping?",
@@ -7615,6 +7990,8 @@
   },
   "hotels": {
    "scene": "travel",
+   "atlas_topic": "travel",
+   "atlas_scene": "travel",
    "questions": [
     {
      "q": "Do you stay in hotels very often?",
@@ -7656,6 +8033,8 @@
   },
   "traffic": {
    "scene": "travel",
+   "atlas_topic": "city",
+   "atlas_scene": "travel",
    "questions": [
     {
      "q": "Is there a lot of traffic in your city?",
@@ -7701,6 +8080,8 @@
   },
   "homework": {
    "scene": "interview",
+   "atlas_topic": "economy",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like doing homework?",
@@ -7742,6 +8123,8 @@
   },
   "coffee-shops": {
    "scene": "cambridge_part3",
+   "atlas_topic": "economy",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like going to coffee shops?",
@@ -7783,6 +8166,8 @@
   },
   "celebrities": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you admire any celebrities?",
@@ -7826,6 +8211,8 @@
   },
   "supermarkets": {
    "scene": "cambridge_part3",
+   "atlas_topic": "economy",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "How often do you go to the supermarket?",
@@ -7867,6 +8254,8 @@
   },
   "emails-and-letters": {
    "scene": "cambridge_part3",
+   "atlas_topic": "health",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you often write emails?",
@@ -7908,6 +8297,8 @@
   },
   "parties": {
    "scene": "cambridge_part3",
+   "atlas_topic": "arts",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Do you like going to parties?",
@@ -7953,6 +8344,8 @@
   },
   "radio": {
    "scene": "cambridge_part3",
+   "atlas_topic": "media",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you listen to the radio?",
@@ -7994,6 +8387,8 @@
   },
   "school-subjects": {
    "scene": "cambridge_part3",
+   "atlas_topic": "education",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "What was your favourite subject at school?",
@@ -8039,6 +8434,8 @@
   },
   "souvenirs": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like buying souvenirs when you travel?",
@@ -8080,6 +8477,8 @@
   },
   "markets": {
    "scene": "cambridge_part3",
+   "atlas_topic": "economy",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like going to markets?",
@@ -8121,6 +8520,8 @@
   },
   "baking": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like baking?",
@@ -8164,6 +8565,8 @@
   },
   "competition": {
    "scene": "cambridge_part3",
+   "atlas_topic": "sport",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Do you like competition?",
@@ -8205,6 +8608,8 @@
   },
   "weddings": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Have you ever been to a wedding?",
@@ -8248,6 +8653,8 @@
   },
   "diet": {
    "scene": "cambridge_part3",
+   "atlas_topic": "health",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you follow a special diet?",
@@ -8289,6 +8696,8 @@
   },
   "yoga": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Have you ever tried yoga?",
@@ -8332,6 +8741,8 @@
   },
   "alcohol": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you drink alcohol?",
@@ -8375,6 +8786,8 @@
   },
   "perfume": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like wearing perfume?",
@@ -8420,6 +8833,8 @@
   },
   "public-speaking": {
    "scene": "interview",
+   "atlas_topic": "government",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like public speaking?",
@@ -8463,6 +8878,8 @@
   },
   "procrastination": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you often procrastinate?",
@@ -8508,6 +8925,8 @@
   },
   "running": {
    "scene": "cambridge_part3",
+   "atlas_topic": "sport",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Do you like running?",
@@ -8549,6 +8968,8 @@
   },
   "loneliness": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you often feel lonely?",
@@ -8590,6 +9011,8 @@
   },
   "personality": {
    "scene": "describe",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Are you an introvert or an extrovert?",
@@ -8631,6 +9054,8 @@
   },
   "drawing": {
    "scene": "cambridge_part3",
+   "atlas_topic": "arts",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Do you like drawing?",
@@ -8672,6 +9097,8 @@
   },
   "board-games": {
    "scene": "cambridge_part3",
+   "atlas_topic": "daily",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Do you like playing board games?",
@@ -8713,6 +9140,8 @@
   },
   "countryside": {
    "scene": "travel",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like the countryside?",
@@ -8754,6 +9183,8 @@
   },
   "motivation": {
    "scene": "interview",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "What motivates you in daily life?",
@@ -8795,6 +9226,8 @@
   },
   "luck": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you believe in luck?",
@@ -8838,6 +9271,8 @@
   },
   "sky": {
    "scene": "cambridge_part3",
+   "atlas_topic": "nature",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Do you like looking at the sky?",
@@ -8879,6 +9314,8 @@
   },
   "water": {
    "scene": "cambridge_part3",
+   "atlas_topic": "environment",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you drink a lot of water every day?",
@@ -8920,6 +9357,8 @@
   },
   "mountains": {
    "scene": "travel",
+   "atlas_topic": "nature",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Do you like mountains?",
@@ -8961,6 +9400,8 @@
   },
   "sunglasses": {
    "scene": "cambridge_part3",
+   "atlas_topic": "daily",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Do you wear sunglasses?",
@@ -9002,6 +9443,8 @@
   },
   "umbrellas": {
    "scene": "cambridge_part3",
+   "atlas_topic": "health",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you often use an umbrella?",
@@ -9045,6 +9488,8 @@
   },
   "fishing": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like fishing?",
@@ -9086,6 +9531,8 @@
   },
   "toys": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Did you play with toys when you were a child?",
@@ -9127,6 +9574,8 @@
   },
   "housework": {
    "scene": "interview",
+   "atlas_topic": "city",
+   "atlas_scene": "travel",
    "questions": [
     {
      "q": "Do you do housework at home?",
@@ -9170,6 +9619,8 @@
   },
   "snow": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like snow?",
@@ -9213,6 +9664,8 @@
   },
   "writing": {
    "scene": "cambridge_part3",
+   "atlas_topic": "technology",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you write a lot in your daily life?",
@@ -9256,6 +9709,8 @@
   },
   "honesty": {
    "scene": "describe",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Are you an honest person?",
@@ -9297,6 +9752,8 @@
   },
   "robots": {
    "scene": "cambridge_part3",
+   "atlas_topic": "technology",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Are you interested in robots?",
@@ -9340,6 +9797,8 @@
   },
   "hiking": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like hiking?",
@@ -9381,6 +9840,8 @@
   },
   "fashion": {
    "scene": "cambridge_part3",
+   "atlas_topic": "daily",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Are you interested in fashion?",
@@ -9424,6 +9885,8 @@
   },
   "brands": {
    "scene": "cambridge_part3",
+   "atlas_topic": "economy",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you pay attention to brands when you shop?",
@@ -9465,6 +9928,8 @@
   },
   "change": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like change?",
@@ -9510,6 +9975,8 @@
   },
   "helping": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like helping others?",
@@ -9551,6 +10018,8 @@
   },
   "newspapers": {
    "scene": "cambridge_part3",
+   "atlas_topic": "media",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you often read newspapers?",
@@ -9592,6 +10061,8 @@
   },
   "lunch": {
    "scene": "cambridge_part3",
+   "atlas_topic": "thinking",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "What do you usually have for lunch?",
@@ -9635,6 +10106,8 @@
   },
   "dinner": {
    "scene": "cambridge_part3",
+   "atlas_topic": "daily",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "What do you usually have for dinner?",
@@ -9676,6 +10149,8 @@
   },
   "river": {
    "scene": "cambridge_part3",
+   "atlas_topic": "nature",
+   "atlas_scene": "daily",
    "questions": [
     {
      "q": "Are there any rivers near where you live?",
@@ -9717,6 +10192,8 @@
   },
   "island": {
    "scene": "travel",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Have you ever visited an island?",
@@ -9758,6 +10235,8 @@
   },
   "moon": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like looking at the moon?",
@@ -9799,6 +10278,8 @@
   },
   "sunrise": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you like watching the sunrise?",
@@ -9842,6 +10323,8 @@
   },
   "age": {
    "scene": "cambridge_part3",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you think age is important?",
@@ -9883,6 +10366,8 @@
   },
   "respect": {
    "scene": "describe",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Is respect important to you?",
@@ -9924,6 +10409,8 @@
   },
   "kindness": {
    "scene": "describe",
+   "atlas_topic": "society",
+   "atlas_scene": "cambridge_part3",
    "questions": [
     {
      "q": "Do you think you are a kind person?",

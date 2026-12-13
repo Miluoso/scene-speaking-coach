@@ -47,10 +47,27 @@ SCENE_LABEL = {
     "interview": "面试·职场",
     "daily": "日常·偏好·生活",
     "cambridge_part3": "雅思 Part 3·社会思辨",
+    "describe": "雅思 Part 2·人/物描述",
 }
 GENERAL = "general"
 BOOK = "Word Atlas 搭配"
 LEVELS = ("B1", "B2", "C1", "C2")
+
+# describe（描述一个人/一件物）在 Word Atlas 的 19 个话题里没有对应分类，
+# 按语义关键词从搭配里挑：材质、外观、颜色、气味、性格、物品属性。
+# 用词边界匹配，避免 address an issue 因含 dress 被误判成"衣着描述"。
+DESCRIBE_PATTERNS = [
+    r"\b(appearance|hair|eyes?|smile|tall|slim|plump|muscular|beard|complexion)\b",
+    r"\b(personality|character|temper|mood|talkative|easy-going|kind-hearted|warm-hearted)\b",
+    r"\b(generous|patient|humorous|outgoing|shy|confident|honest|diligent|hardworking|friendly|polite)\b",
+    r"\b(material|wooden|metal|metallic|leather|cotton|silk|wool|plastic|glass|ceramic)\b",
+    r"\b(shape|round|square|rectangular|shiny|smooth|rough|soft|fluffy)\b",
+    r"\b(red|blue|green|black|white|yellow|brown|grey|gray|pink|purple)\b",
+    r"\b(sour|sweet|bitter|salty|spicy|fragrant|smelly|taste|smell|flavour|flavor|texture)\b",
+    r"\b(portable|durable|waterproof|lightweight|multi-functional|comfortable|cosy|cozy)\b",
+    r"(外貌|长相|性格|脾气|材质|形状|颜色|质地|味道|气味|款式|品牌|便携|耐用|柔软|光滑|花纹|图案|尺寸|重量)",
+]
+DESCRIBE_RE = re.compile("|".join(DESCRIBE_PATTERNS), re.I)
 
 SOURCE_NOTE = (
     "Word Atlas contributors — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)。"
@@ -76,7 +93,7 @@ def hint_for(en: str, cn: str, topic: str) -> str:
     return f"想表达「{first}」时用 {en}（话题：{topic}）"
 
 
-def build(atlas: list, base_deck: dict, per_word: int, levels=LEVELS):
+def build(atlas: list, base_deck: dict, per_word: int, levels=LEVELS, describe_cap: int = 150):
     seen = set()
     for bucket in base_deck.get("deck", {}).values():
         for c in bucket:
@@ -85,7 +102,8 @@ def build(atlas: list, base_deck: dict, per_word: int, levels=LEVELS):
     deck = {sid: [] for sid in SCENE_LABEL}
     deck[GENERAL] = []
     stats = {"atlas_words": len(atlas), "eligible": 0, "cards": 0, "skipped_dupe": 0,
-             "skipped_no_col": 0, "skipped_level": 0, "by_scene": {}, "by_topic": {}}
+             "skipped_no_col": 0, "skipped_level": 0, "by_scene": {}, "by_topic": {},
+             "describe_from_atlas": 0, "describe_capped": 0}
 
     for entry in atlas:
         if entry.get("cefr") not in levels:
@@ -110,12 +128,20 @@ def build(atlas: list, base_deck: dict, per_word: int, levels=LEVELS):
             if key in seen:
                 stats["skipped_dupe"] += 1
                 continue
+            # 描述人/物语义优先落 describe（Word Atlas 没有这个话题，按语义关键词补）
+            card_scene = sid
+            if DESCRIBE_RE.search(en + " " + cn):
+                if stats["describe_from_atlas"] < describe_cap:
+                    card_scene = "describe"
+                    stats["describe_from_atlas"] += 1
+                else:
+                    stats["describe_capped"] += 1
             seen.add(key)
-            deck[sid].append({
+            deck[card_scene].append({
                 "en": en,
                 "cn": cn,
                 "book": BOOK,
-                "scene": sid,
+                "scene": card_scene,
                 "conf": "topic",
                 "topic": topic,
                 "hint": hint_for(en, cn, topic),

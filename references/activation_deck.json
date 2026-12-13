@@ -15,12 +15,12 @@
     "travel": 15,
     "interview": 11,
     "daily": 15,
-    "cambridge_part3": 37,
-    "describe": 14,
-    "general": 1128
+    "cambridge_part3": 43,
+    "describe": 7,
+    "general": 1129
    },
-   "scene_tagged": 92,
-   "general": 1128,
+   "scene_tagged": 91,
+   "general": 1129,
    "by_book": {
     "英语重点短语": 149,
     "六级真题核心词组": 798,
@@ -44,18 +44,18 @@
     },
     "cambridge_part3": {
      "英语重点短语": 5,
-     "六级真题核心词组": 19,
-     "雅思真题拓展词组": 13
+     "六级真题核心词组": 24,
+     "雅思真题拓展词组": 14
     },
     "describe": {
      "英语重点短语": 0,
-     "六级真题核心词组": 9,
-     "雅思真题拓展词组": 5
+     "六级真题核心词组": 5,
+     "雅思真题拓展词组": 2
     },
     "general": {
      "英语重点短语": 135,
-     "六级真题核心词组": 752,
-     "雅思真题拓展词组": 241
+     "六级真题核心词组": 751,
+     "雅思真题拓展词组": 243
     }
    }
   }
@@ -501,12 +501,12 @@
     "hint": "想表达「按….的比例」时，主动用它"
    },
    {
-    "en": "be beneficial to",
-    "cn": "对…有益",
+    "en": "make a difference",
+    "cn": "有影响；起作用",
     "book": "六级真题核心词组",
     "scene": "cambridge_part3",
     "conf": "mid",
-    "hint": "想表达「对…有益」时，主动用它"
+    "hint": "想表达「有影响」时，主动用它"
    },
    {
     "en": "a prerequisite for/of sth",
@@ -517,12 +517,12 @@
     "hint": "想表达「…的先决条件」时，主动用它"
    },
    {
-    "en": "be harmful to",
-    "cn": "对…有害",
+    "en": "be beneficial to",
+    "cn": "对…有益",
     "book": "六级真题核心词组",
     "scene": "cambridge_part3",
     "conf": "mid",
-    "hint": "想表达「对…有害」时，主动用它"
+    "hint": "想表达「对…有益」时，主动用它"
    },
    {
     "en": "contrast with",
@@ -533,12 +533,12 @@
     "hint": "想表达「与…对比」时，主动用它"
    },
    {
-    "en": "endangered species",
-    "cn": "濒危物种",
+    "en": "be harmful to",
+    "cn": "对…有害",
     "book": "六级真题核心词组",
     "scene": "cambridge_part3",
     "conf": "mid",
-    "hint": "想表达「濒危物种」时，主动用它"
+    "hint": "想表达「对…有害」时，主动用它"
    },
    {
     "en": "on a large scale",
@@ -549,12 +549,12 @@
     "hint": "想表达「大规模地」时，主动用它"
    },
    {
-    "en": "at tribute sth to sth",
-    "cn": "把…归因于…",
+    "en": "endangered species",
+    "cn": "濒危物种",
     "book": "六级真题核心词组",
     "scene": "cambridge_part3",
     "conf": "mid",
-    "hint": "想表达「把…归因于…」时，主动用它"
+    "hint": "想表达「濒危物种」时，主动用它"
    },
    {
     "en": "ascribe sth to…",
@@ -565,12 +565,12 @@
     "hint": "想表达「把…归因于…」时，主动用它"
    },
    {
-    "en": "debate about sth",
-    "cn": "争论…",
+    "en": "have an influence on",
+    "cn": "对…有影响",
     "book": "六级真题核心词组",
     "scene": "cambridge_part3",
     "conf": "mid",
-    "hint": "想表达「争论…」时，主动用它"
+    "hint": "想表达「对…有影响」时，主动用它"
    },
    {
     "en": "be detrimental to",
@@ -581,12 +581,12 @@
     "hint": "想表达「对…有害」时，主动用它"
    },
    {
-    "en": "a majority of",
-    "cn": "大多数…",
+    "en": "be subject to",
+    "cn": "易受…影响；服从",
     "book": "六级真题核心词组",
     "scene": "cambridge_part3",
-    "conf": "high",
-    "hint": "想表达「大多数…」时，主动用它"
+    "conf": "mid",
+    "hint": "想表达「易受…影响」时，主动用它"
    },
    {
     "en": "coral reefs",
@@ -597,12 +597,12 @@
     "hint": "想表达「珊瑚礁」时，主动用它"
    },
    {
-    "en": "a tendency to do",
-    "cn": "做…的倾向",
+    "en": "at tribute sth to sth",
+    "cn": "把…归因于…",
     "book": "六级真题核心词组",
     "scene": "cambridge_part3",
     "conf": "mid",
-    "hint": "想表达「做…的倾向」时，主动用它"
+    "hint": "想表达「把…归因于…」时，主动用它"
    },
    {
     "en": "chop down",
@@ -613,12 +613,28 @@
     "hint": "想表达「砍倒」时，主动用它"
    },
    {
-    "en": "a trend towards sth",
-    "cn": "向…的趋势",
+    "en": "debate about sth",
+    "cn": "争论…",
+    "book": "六级真题核心词组",
+    "scene": "cambridge_part3",
+    "conf": "mid",
+    "hint": "想表达「争论…」时，主动用它"
+   },
+   {
+    "en": "impinge on",
+    "cn": "影响；侵犯；冲击",
+    "book": "雅思真题拓展词组",
+    "scene": "cambridge_part3",
+    "conf": "mid",
+    "hint": "想表达「影响」时，主动用它"
+   },
+   {
+    "en": "a majority of",
+    "cn": "大多数…",
     "book": "六级真题核心词组",
     "scene": "cambridge_part3",
     "conf": "high",
-    "hint": "想表达「向…的趋势」时，主动用它"
+    "hint": "想表达「大多数…」时，主动用它"
    },
    {
     "en": "be injurious to",
@@ -629,12 +645,12 @@
     "hint": "想表达「对…有害」时，主动用它"
    },
    {
-    "en": "account for sth",
-    "cn": "解释；占（比例）",
+    "en": "a tendency to do",
+    "cn": "做…的倾向",
     "book": "六级真题核心词组",
     "scene": "cambridge_part3",
     "conf": "mid",
-    "hint": "想表达「解释」时，主动用它"
+    "hint": "想表达「做…的倾向」时，主动用它"
    },
    {
     "en": "put sth down to sth",
@@ -643,6 +659,38 @@
     "scene": "cambridge_part3",
     "conf": "mid",
     "hint": "想表达「把…归因于…」时，主动用它"
+   },
+   {
+    "en": "a trend towards sth",
+    "cn": "向…的趋势",
+    "book": "六级真题核心词组",
+    "scene": "cambridge_part3",
+    "conf": "high",
+    "hint": "想表达「向…的趋势」时，主动用它"
+   },
+   {
+    "en": "account for sth",
+    "cn": "解释；占（比例）",
+    "book": "六级真题核心词组",
+    "scene": "cambridge_part3",
+    "conf": "mid",
+    "hint": "想表达「解释」时，主动用它"
+   },
+   {
+    "en": "be free from sth",
+    "cn": "不受…影响；没有…",
+    "book": "六级真题核心词组",
+    "scene": "cambridge_part3",
+    "conf": "mid",
+    "hint": "想表达「不受…影响」时，主动用它"
+   },
+   {
+    "en": "be susceptible to",
+    "cn": "易受…影响",
+    "book": "六级真题核心词组",
+    "scene": "cambridge_part3",
+    "conf": "mid",
+    "hint": "想表达「易受…影响」时，主动用它"
    },
    {
     "en": "by contrast",
@@ -661,20 +709,20 @@
     "hint": "想表达「对…有影响」时，主动用它"
    },
    {
+    "en": "implications for sth",
+    "cn": "对…的影响",
+    "book": "六级真题核心词组",
+    "scene": "cambridge_part3",
+    "conf": "mid",
+    "hint": "想表达「对…的影响」时，主动用它"
+   },
+   {
     "en": "in effect",
     "cn": "实际上；生效",
     "book": "六级真题核心词组",
     "scene": "cambridge_part3",
     "conf": "mid",
     "hint": "想表达「实际上」时，主动用它"
-   },
-   {
-    "en": "in shape",
-    "cn": "健康状况良好；成形",
-    "book": "六级真题核心词组",
-    "scene": "cambridge_part3",
-    "conf": "mid",
-    "hint": "想表达「健康状况良好」时，主动用它"
    },
    {
     "en": "lie behind sth",
@@ -695,68 +743,36 @@
   ],
   "describe": [
    {
-    "en": "make a difference",
-    "cn": "有影响；起作用",
+    "en": "be designed to do",
+    "cn": "旨在做；为…而设计",
     "book": "六级真题核心词组",
     "scene": "describe",
     "conf": "high",
-    "hint": "想表达「有影响」时，主动用它"
+    "hint": "想表达「旨在做」时，主动用它"
    },
    {
-    "en": "catch a glimpse",
-    "cn": "瞥见",
+    "en": "out of character",
+    "cn": "不符合性格；反常",
     "book": "雅思真题拓展词组",
     "scene": "describe",
     "conf": "high",
-    "hint": "想表达「瞥见」时，主动用它"
-   },
-   {
-    "en": "have an influence on",
-    "cn": "对…有影响",
-    "book": "六级真题核心词组",
-    "scene": "describe",
-    "conf": "high",
-    "hint": "想表达「对…有影响」时，主动用它"
-   },
-   {
-    "en": "impinge on",
-    "cn": "影响；侵犯；冲击",
-    "book": "雅思真题拓展词组",
-    "scene": "describe",
-    "conf": "high",
-    "hint": "想表达「影响」时，主动用它"
-   },
-   {
-    "en": "be subject to",
-    "cn": "易受…影响；服从",
-    "book": "六级真题核心词组",
-    "scene": "describe",
-    "conf": "high",
-    "hint": "想表达「易受…影响」时，主动用它"
-   },
-   {
-    "en": "to one's amazement",
-    "cn": "令某人惊讶的是",
-    "book": "雅思真题拓展词组",
-    "scene": "describe",
-    "conf": "high",
-    "hint": "想表达「令某人惊讶的是」时，主动用它"
+    "hint": "想表达「不符合性格」时，主动用它"
    },
    {
     "en": "be characteristic of",
     "cn": "是…的特征",
     "book": "六级真题核心词组",
     "scene": "describe",
-    "conf": "high",
+    "conf": "mid",
     "hint": "想表达「是…的特征」时，主动用它"
    },
    {
-    "en": "by heart",
-    "cn": "凭记忆；熟记",
+    "en": "take shape",
+    "cn": "成形；形成",
     "book": "雅思真题拓展词组",
     "scene": "describe",
     "conf": "mid",
-    "hint": "想表达「凭记忆」时，主动用它"
+    "hint": "想表达「成形」时，主动用它"
    },
    {
     "en": "be characterized by sth",
@@ -767,44 +783,20 @@
     "hint": "想表达「以…为特征」时，主动用它"
    },
    {
-    "en": "wonder at sth",
-    "cn": "对…感到惊讶",
-    "book": "雅思真题拓展词组",
-    "scene": "describe",
-    "conf": "mid",
-    "hint": "想表达「对…感到惊讶」时，主动用它"
-   },
-   {
-    "en": "be free from sth",
-    "cn": "不受…影响；没有…",
-    "book": "六级真题核心词组",
-    "scene": "describe",
-    "conf": "high",
-    "hint": "想表达「不受…影响」时，主动用它"
-   },
-   {
-    "en": "be surprised at/by",
-    "cn": "对…感到惊讶",
+    "en": "give off sth",
+    "cn": "发出（光/热/气味）",
     "book": "六级真题核心词组",
     "scene": "describe",
     "conf": "mid",
-    "hint": "想表达「对…感到惊讶」时，主动用它"
+    "hint": "想表达「发出（光」时，主动用它"
    },
    {
-    "en": "be susceptible to",
-    "cn": "易受…影响",
+    "en": "in shape",
+    "cn": "健康状况良好；成形",
     "book": "六级真题核心词组",
     "scene": "describe",
     "conf": "high",
-    "hint": "想表达「易受…影响」时，主动用它"
-   },
-   {
-    "en": "implications for sth",
-    "cn": "对…的影响",
-    "book": "六级真题核心词组",
-    "scene": "describe",
-    "conf": "high",
-    "hint": "想表达「对…的影响」时，主动用它"
+    "hint": "想表达「健康状况良好」时，主动用它"
    }
   ],
   "general": [
@@ -1569,12 +1561,12 @@
     "hint": "想表达「与…不同」时，主动用它"
    },
    {
-    "en": "out of character",
-    "cn": "不符合性格；反常",
+    "en": "stock up",
+    "cn": "囤积；备货",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「不符合性格」时，主动用它"
+    "hint": "想表达「囤积」时，主动用它"
    },
    {
     "en": "broad question",
@@ -1593,12 +1585,12 @@
     "hint": "想表达「导致某人做某事」时，主动用它"
    },
    {
-    "en": "stock up",
-    "cn": "囤积；备货",
+    "en": "hollow out",
+    "cn": "挖空；掏空",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「囤积」时，主动用它"
+    "hint": "想表达「挖空」时，主动用它"
    },
    {
     "en": "be busy with",
@@ -1617,12 +1609,12 @@
     "hint": "想表达「导致」时，主动用它"
    },
    {
-    "en": "hollow out",
-    "cn": "挖空；掏空",
+    "en": "in excess of sth",
+    "cn": "超过…",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「挖空」时，主动用它"
+    "hint": "想表达「超过…」时，主动用它"
    },
    {
     "en": "be busy in doing",
@@ -1641,12 +1633,12 @@
     "hint": "想表达「随时」时，主动用它"
    },
    {
-    "en": "in excess of sth",
-    "cn": "超过…",
+    "en": "threaten sb with sth",
+    "cn": "用…威胁某人",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「超过…」时，主动用它"
+    "hint": "想表达「用…威胁某人」时，主动用它"
    },
    {
     "en": "call up one's memory of",
@@ -1665,12 +1657,12 @@
     "hint": "想表达「不时」时，主动用它"
    },
    {
-    "en": "threaten sb with sth",
-    "cn": "用…威胁某人",
+    "en": "in force",
+    "cn": "生效；在实行中",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「用…威胁某人」时，主动用它"
+    "hint": "想表达「生效」时，主动用它"
    },
    {
     "en": "on the campus",
@@ -1689,12 +1681,12 @@
     "hint": "想表达「及时」时，主动用它"
    },
    {
-    "en": "in force",
-    "cn": "生效；在实行中",
+    "en": "set sth in motion",
+    "cn": "使…开始运转",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「生效」时，主动用它"
+    "hint": "想表达「使…开始运转」时，主动用它"
    },
    {
     "en": "be careful of rats",
@@ -1713,12 +1705,12 @@
     "hint": "想表达「准时」时，主动用它"
    },
    {
-    "en": "set sth in motion",
-    "cn": "使…开始运转",
+    "en": "an extract from sth",
+    "cn": "摘自…的节选",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「使…开始运转」时，主动用它"
+    "hint": "想表达「摘自…的节选」时，主动用它"
    },
    {
     "en": "be careful with spelling",
@@ -1737,12 +1729,12 @@
     "hint": "想表达「随着时间推移」时，主动用它"
    },
    {
-    "en": "an extract from sth",
-    "cn": "摘自…的节选",
+    "en": "abound with",
+    "cn": "充满；有大量…",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「摘自…的节选」时，主动用它"
+    "hint": "想表达「充满」时，主动用它"
    },
    {
     "en": "just in case",
@@ -1761,12 +1753,12 @@
     "hint": "想表达「有时」时，主动用它"
    },
    {
-    "en": "abound with",
-    "cn": "充满；有大量…",
+    "en": "descend on",
+    "cn": "突然到来；袭击",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「充满」时，主动用它"
+    "hint": "想表达「突然到来」时，主动用它"
    },
    {
     "en": "in any case",
@@ -1785,12 +1777,12 @@
     "hint": "想表达「遭遇」时，主动用它"
    },
    {
-    "en": "descend on",
-    "cn": "突然到来；袭击",
+    "en": "go astray",
+    "cn": "走失；误入歧途",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「突然到来」时，主动用它"
+    "hint": "想表达「走失」时，主动用它"
    },
    {
     "en": "in this/that case",
@@ -1809,12 +1801,12 @@
     "hint": "想表达「与某人会面」时，主动用它"
    },
    {
-    "en": "go astray",
-    "cn": "走失；误入歧途",
+    "en": "in due course",
+    "cn": "在适当的时候；最终",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「走失」时，主动用它"
+    "hint": "想表达「在适当的时候」时，主动用它"
    },
    {
     "en": "be caught on the spot",
@@ -1833,12 +1825,12 @@
     "hint": "想表达「和…一样…」时，主动用它"
    },
    {
-    "en": "in due course",
-    "cn": "在适当的时候；最终",
+    "en": "be dotted with",
+    "cn": "布满；点缀着…",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「在适当的时候」时，主动用它"
+    "hint": "想表达「布满」时，主动用它"
    },
    {
     "en": "catch a cold",
@@ -1857,12 +1849,12 @@
     "hint": "想表达「至于」时，主动用它"
    },
    {
-    "en": "be dotted with",
-    "cn": "布满；点缀着…",
+    "en": "hang on to sth",
+    "cn": "紧紧抓住；保留",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「布满」时，主动用它"
+    "hint": "想表达「紧紧抓住」时，主动用它"
    },
    {
     "en": "catch sb by the arm",
@@ -1881,12 +1873,12 @@
     "hint": "想表达「满足某人的需要」时，主动用它"
    },
    {
-    "en": "hang on to sth",
-    "cn": "紧紧抓住；保留",
+    "en": "pump out",
+    "cn": "抽出；大量生产",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「紧紧抓住」时，主动用它"
+    "hint": "想表达「抽出」时，主动用它"
    },
    {
     "en": "cease doing",
@@ -1905,12 +1897,12 @@
     "hint": "想表达「需要」时，主动用它"
    },
    {
-    "en": "pump out",
-    "cn": "抽出；大量生产",
+    "en": "wash down",
+    "cn": "冲洗；咽下",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「抽出」时，主动用它"
+    "hint": "想表达「冲洗」时，主动用它"
    },
    {
     "en": "for certain",
@@ -1929,12 +1921,12 @@
     "hint": "想表达「摆脱」时，主动用它"
    },
    {
-    "en": "wash down",
-    "cn": "冲洗；咽下",
+    "en": "have a go",
+    "cn": "尝试一下",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「冲洗」时，主动用它"
+    "hint": "想表达「尝试一下」时，主动用它"
    },
    {
     "en": "accept the challenge",
@@ -1953,12 +1945,12 @@
     "hint": "想表达「相反」时，主动用它"
    },
    {
-    "en": "have a go",
-    "cn": "尝试一下",
+    "en": "go around",
+    "cn": "四处走动；传播；足够分配",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「尝试一下」时，主动用它"
+    "hint": "想表达「四处走动」时，主动用它"
    },
    {
     "en": "win a championship",
@@ -1977,12 +1969,12 @@
     "hint": "想表达「避免做某事」时，主动用它"
    },
    {
-    "en": "go around",
-    "cn": "四处走动；传播；足够分配",
+    "en": "by the name of",
+    "cn": "名叫…",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「四处走动」时，主动用它"
+    "hint": "想表达「名叫…」时，主动用它"
    },
    {
     "en": "change for the better",
@@ -2001,12 +1993,12 @@
     "hint": "想表达「设法做成某事」时，主动用它"
    },
    {
-    "en": "by the name of",
-    "cn": "名叫…",
+    "en": "by name",
+    "cn": "凭名字；名叫…",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「名叫…」时，主动用它"
+    "hint": "想表达「凭名字」时，主动用它"
    },
    {
     "en": "change buses/trains for",
@@ -2025,12 +2017,12 @@
     "hint": "想表达「迄今为止」时，主动用它"
    },
    {
-    "en": "by name",
-    "cn": "凭名字；名叫…",
+    "en": "see through",
+    "cn": "看穿；识破",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「凭名字」时，主动用它"
+    "hint": "想表达「看穿」时，主动用它"
    },
    {
     "en": "be in the charge of sb",
@@ -2049,12 +2041,12 @@
     "hint": "想表达「梦想」时，主动用它"
    },
    {
-    "en": "see through",
-    "cn": "看穿；识破",
+    "en": "see about sth",
+    "cn": "处理；考虑…",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「看穿」时，主动用它"
+    "hint": "想表达「处理」时，主动用它"
    },
    {
     "en": "chat with",
@@ -2073,12 +2065,12 @@
     "hint": "想表达「在…开始时」时，主动用它"
    },
    {
-    "en": "see about sth",
-    "cn": "处理；考虑…",
+    "en": "see sth through",
+    "cn": "把…坚持到底",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「处理」时，主动用它"
+    "hint": "想表达「把…坚持到底」时，主动用它"
    },
    {
     "en": "cheer up",
@@ -2097,12 +2089,12 @@
     "hint": "想表达「关闭」时，主动用它"
    },
    {
-    "en": "see sth through",
-    "cn": "把…坚持到底",
+    "en": "blow out",
+    "cn": "吹灭；爆胎",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「把…坚持到底」时，主动用它"
+    "hint": "想表达「吹灭」时，主动用它"
    },
    {
     "en": "at Christmas",
@@ -2121,12 +2113,12 @@
     "hint": "想表达「调低」时，主动用它"
    },
    {
-    "en": "blow out",
-    "cn": "吹灭；爆胎",
+    "en": "in no way",
+    "cn": "绝不；一点也不",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「吹灭」时，主动用它"
+    "hint": "想表达「绝不」时，主动用它"
    },
    {
     "en": "in/under no circumstances",
@@ -2145,12 +2137,12 @@
     "hint": "想表达「把…变成…」时，主动用它"
    },
    {
-    "en": "in no way",
-    "cn": "绝不；一点也不",
+    "en": "pin down",
+    "cn": "确定；使固定；使说出实情",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「绝不」时，主动用它"
+    "hint": "想表达「确定」时，主动用它"
    },
    {
     "en": "civil rights",
@@ -2169,12 +2161,12 @@
     "hint": "想表达「变成…」时，主动用它"
    },
    {
-    "en": "pin down",
-    "cn": "确定；使固定；使说出实情",
+    "en": "get in",
+    "cn": "进入；到达；收割",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「确定」时，主动用它"
+    "hint": "想表达「进入」时，主动用它"
    },
    {
     "en": "civil law/civil duties",
@@ -2193,12 +2185,12 @@
     "hint": "想表达「转向」时，主动用它"
    },
    {
-    "en": "get in",
-    "cn": "进入；到达；收割",
+    "en": "get behind",
+    "cn": "落后；支持",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「进入」时，主动用它"
+    "hint": "想表达「落后」时，主动用它"
    },
    {
     "en": "claim to be",
@@ -2217,12 +2209,12 @@
     "hint": "想表达「转身」时，主动用它"
    },
    {
-    "en": "get behind",
-    "cn": "落后；支持",
+    "en": "get sb down",
+    "cn": "使某人沮丧",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「落后」时，主动用它"
+    "hint": "想表达「使某人沮丧」时，主动用它"
    },
    {
     "en": "be close/next to",
@@ -2241,12 +2233,12 @@
     "hint": "想表达「依次」时，主动用它"
    },
    {
-    "en": "get sb down",
-    "cn": "使某人沮丧",
+    "en": "by degrees",
+    "cn": "逐渐地",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「使某人沮丧」时，主动用它"
+    "hint": "想表达「逐渐地」时，主动用它"
    },
    {
     "en": "a couple of days",
@@ -2265,12 +2257,12 @@
     "hint": "想表达「结果是」时，主动用它"
    },
    {
-    "en": "by degrees",
-    "cn": "逐渐地",
+    "en": "leave out",
+    "cn": "遗漏；不包括",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「逐渐地」时，主动用它"
+    "hint": "想表达「遗漏」时，主动用它"
    },
    {
     "en": "dash for/make for",
@@ -2289,12 +2281,12 @@
     "hint": "想表达「对…的偏见」时，主动用它"
    },
    {
-    "en": "leave out",
-    "cn": "遗漏；不包括",
+    "en": "every inch",
+    "cn": "完全；彻底；每一寸",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「遗漏」时，主动用它"
+    "hint": "想表达「完全」时，主动用它"
    },
    {
     "en": "declare war on",
@@ -2313,12 +2305,12 @@
     "hint": "想表达「代替」时，主动用它"
    },
    {
-    "en": "every inch",
-    "cn": "完全；彻底；每一寸",
+    "en": "fill sb in on sth",
+    "cn": "向某人提供…消息",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「完全」时，主动用它"
+    "hint": "想表达「向某人提供…消息」时，主动用它"
    },
    {
     "en": "decline to answer",
@@ -2337,12 +2329,12 @@
     "hint": "想表达「发生」时，主动用它"
    },
    {
-    "en": "fill sb in on sth",
-    "cn": "向某人提供…消息",
+    "en": "lend sb a hand",
+    "cn": "帮某人一把",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「向某人提供…消息」时，主动用它"
+    "hint": "想表达「帮某人一把」时，主动用它"
    },
    {
     "en": "do a good deed",
@@ -2361,12 +2353,12 @@
     "hint": "想表达「就位」时，主动用它"
    },
    {
-    "en": "lend sb a hand",
-    "cn": "帮某人一把",
+    "en": "hold over",
+    "cn": "延期；继续；使留恋",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「帮某人一把」时，主动用它"
+    "hint": "想表达「延期」时，主动用它"
    },
    {
     "en": "a definite purpose/idea",
@@ -2385,12 +2377,12 @@
     "hint": "想表达「吸收」时，主动用它"
    },
    {
-    "en": "hold over",
-    "cn": "延期；继续；使留恋",
+    "en": "hold together",
+    "cn": "团结；使结合；不散架",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「延期」时，主动用它"
+    "hint": "想表达「团结」时，主动用它"
    },
    {
     "en": "be dependent on",
@@ -2409,12 +2401,12 @@
     "hint": "想表达「接管」时，主动用它"
    },
    {
-    "en": "hold together",
-    "cn": "团结；使结合；不散架",
+    "en": "hold off",
+    "cn": "推迟；阻挡；不接近",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「团结」时，主动用它"
+    "hint": "想表达「推迟」时，主动用它"
    },
    {
     "en": "deposit money",
@@ -2433,12 +2425,12 @@
     "hint": "想表达「呈现」时，主动用它"
    },
    {
-    "en": "hold off",
-    "cn": "推迟；阻挡；不接近",
+    "en": "get hold of sb",
+    "cn": "找到某人；与某人联系",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「推迟」时，主动用它"
+    "hint": "想表达「找到某人」时，主动用它"
    },
    {
     "en": "current deposit",
@@ -2457,12 +2449,12 @@
     "hint": "想表达「开始从事」时，主动用它"
    },
    {
-    "en": "get hold of sb",
-    "cn": "找到某人；与某人联系",
+    "en": "all manner of",
+    "cn": "各种各样的…",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「找到某人」时，主动用它"
+    "hint": "想表达「各种各样的…」时，主动用它"
    },
    {
     "en": "in depression",
@@ -2481,12 +2473,12 @@
     "hint": "想表达「起飞」时，主动用它"
    },
    {
-    "en": "all manner of",
-    "cn": "各种各样的…",
+    "en": "as it turned out",
+    "cn": "结果是；正如所证明的",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「各种各样的…」时，主动用它"
+    "hint": "想表达「结果是」时，主动用它"
    },
    {
     "en": "be in despair",
@@ -2505,12 +2497,12 @@
     "hint": "想表达「越…越…」时，主动用它"
    },
    {
-    "en": "as it turned out",
-    "cn": "结果是；正如所证明的",
+    "en": "set down",
+    "cn": "放下；写下；制定",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「结果是」时，主动用它"
+    "hint": "想表达「放下」时，主动用它"
    },
    {
     "en": "cry in despair",
@@ -2529,12 +2521,12 @@
     "hint": "想表达「或多或少」时，主动用它"
    },
    {
-    "en": "set down",
-    "cn": "放下；写下；制定",
+    "en": "from the bottom up",
+    "cn": "自下而上；彻底地",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「放下」时，主动用它"
+    "hint": "想表达「自下而上」时，主动用它"
    },
    {
     "en": "desire to do",
@@ -2553,12 +2545,12 @@
     "hint": "想表达「应受责备」时，主动用它"
    },
    {
-    "en": "from the bottom up",
-    "cn": "自下而上；彻底地",
+    "en": "come between",
+    "cn": "离间；干预；介于…之间",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「自下而上」时，主动用它"
+    "hint": "想表达「离间」时，主动用它"
    },
    {
     "en": "develop a film",
@@ -2577,12 +2569,12 @@
     "hint": "想表达「由…引起」时，主动用它"
    },
    {
-    "en": "come between",
-    "cn": "离间；干预；介于…之间",
+    "en": "come upon",
+    "cn": "偶遇；突然想到；袭击",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「离间」时，主动用它"
+    "hint": "想表达「偶遇」时，主动用它"
    },
    {
     "en": "be distinguished for",
@@ -2601,12 +2593,12 @@
     "hint": "想表达「导致…」时，主动用它"
    },
    {
-    "en": "come upon",
-    "cn": "偶遇；突然想到；袭击",
+    "en": "lay aside",
+    "cn": "搁置；把…放在一边；储存",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「偶遇」时，主动用它"
+    "hint": "想表达「搁置」时，主动用它"
    },
    {
     "en": "dozens of",
@@ -2625,12 +2617,12 @@
     "hint": "想表达「照顾」时，主动用它"
    },
    {
-    "en": "lay aside",
-    "cn": "搁置；把…放在一边；储存",
+    "en": "lay on",
+    "cn": "安排；提供；征收",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「搁置」时，主动用它"
+    "hint": "想表达「安排」时，主动用它"
    },
    {
     "en": "on earth",
@@ -2649,12 +2641,12 @@
     "hint": "想表达「面对…」时，主动用它"
    },
    {
-    "en": "lay on",
-    "cn": "安排；提供；征收",
+    "en": "drink up",
+    "cn": "喝光",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「安排」时，主动用它"
+    "hint": "想表达「喝光」时，主动用它"
    },
    {
     "en": "with ease",
@@ -2673,12 +2665,12 @@
     "hint": "想表达「面临…」时，主动用它"
    },
    {
-    "en": "drink up",
-    "cn": "喝光",
+    "en": "and all that",
+    "cn": "诸如此类；等等",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「喝光」时，主动用它"
+    "hint": "想表达「诸如此类」时，主动用它"
    },
    {
     "en": "go by either road",
@@ -2697,12 +2689,12 @@
     "hint": "想表达「依靠」时，主动用它"
    },
    {
-    "en": "and all that",
-    "cn": "诸如此类；等等",
+    "en": "from side to side",
+    "cn": "左右；来回",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「诸如此类」时，主动用它"
+    "hint": "想表达「左右」时，主动用它"
    },
    {
     "en": "or else",
@@ -2721,12 +2713,12 @@
     "hint": "想表达「处理」时，主动用它"
    },
    {
-    "en": "from side to side",
-    "cn": "左右；来回",
+    "en": "start on sth",
+    "cn": "开始做…",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「左右」时，主动用它"
+    "hint": "想表达「开始做…」时，主动用它"
    },
    {
     "en": "be engaged to sb",
@@ -2745,12 +2737,12 @@
     "hint": "想表达「碰巧做某事」时，主动用它"
    },
    {
-    "en": "start on sth",
-    "cn": "开始做…",
+    "en": "retreat from",
+    "cn": "从…撤退；退出",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「开始做…」时，主动用它"
+    "hint": "想表达「从…撤退」时，主动用它"
    },
    {
     "en": "be equipped with",
@@ -2769,12 +2761,12 @@
     "hint": "想表达「在某人看来」时，主动用它"
    },
    {
-    "en": "retreat from",
-    "cn": "从…撤退；退出",
+    "en": "reconcile sth with sth",
+    "cn": "使…与…一致；调和",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「从…撤退」时，主动用它"
+    "hint": "想表达「使…与…一致」时，主动用它"
    },
    {
     "en": "escape doing",
@@ -2793,12 +2785,12 @@
     "hint": "想表达「加起来」时，主动用它"
    },
    {
-    "en": "reconcile sth with sth",
-    "cn": "使…与…一致；调和",
+    "en": "key in",
+    "cn": "键入；输入",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「使…与…一致」时，主动用它"
+    "hint": "想表达「键入」时，主动用它"
    },
    {
     "en": "an escaped prisoner",
@@ -2817,12 +2809,12 @@
     "hint": "想表达「把…加到…」时，主动用它"
    },
    {
-    "en": "key in",
-    "cn": "键入；输入",
+    "en": "none too",
+    "cn": "一点也不；不太",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「键入」时，主动用它"
+    "hint": "想表达「一点也不」时，主动用它"
    },
    {
     "en": "it is estimated that",
@@ -2841,12 +2833,12 @@
     "hint": "想表达「加入」时，主动用它"
    },
    {
-    "en": "none too",
-    "cn": "一点也不；不太",
+    "en": "behind one's back",
+    "cn": "背地里；背着某人",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「一点也不」时，主动用它"
+    "hint": "想表达「背地里」时，主动用它"
    },
    {
     "en": "on New Year's Eve",
@@ -2865,12 +2857,12 @@
     "hint": "想表达「首先」时，主动用它"
    },
    {
-    "en": "behind one's back",
-    "cn": "背地里；背着某人",
+    "en": "turn one's back on",
+    "cn": "不理睬；背弃",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「背地里」时，主动用它"
+    "hint": "想表达「不理睬」时，主动用它"
    },
    {
     "en": "be filled with",
@@ -2889,12 +2881,12 @@
     "hint": "想表达「发财」时，主动用它"
    },
    {
-    "en": "turn one's back on",
-    "cn": "不理睬；背弃",
+    "en": "shut out",
+    "cn": "把…关在外面；排除",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「不理睬」时，主动用它"
+    "hint": "想表达「把…关在外面」时，主动用它"
    },
    {
     "en": "be free of charge",
@@ -2913,12 +2905,12 @@
     "hint": "想表达「报名」时，主动用它"
    },
    {
-    "en": "shut out",
-    "cn": "把…关在外面；排除",
+    "en": "at peace",
+    "cn": "处于和平状态；平静",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「把…关在外面」时，主动用它"
+    "hint": "想表达「处于和平状态」时，主动用它"
    },
    {
     "en": "add up to",
@@ -2937,12 +2929,12 @@
     "hint": "想表达「大量」时，主动用它"
    },
    {
-    "en": "at peace",
-    "cn": "处于和平状态；平静",
+    "en": "out of doors",
+    "cn": "在户外",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「处于和平状态」时，主动用它"
+    "hint": "想表达「在户外」时，主动用它"
    },
    {
     "en": "for fun",
@@ -2961,12 +2953,12 @@
     "hint": "想表达「处理」时，主动用它"
    },
    {
-    "en": "out of doors",
-    "cn": "在户外",
+    "en": "get off the ground",
+    "cn": "开始；起飞；取得进展",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「在户外」时，主动用它"
+    "hint": "想表达「开始」时，主动用它"
    },
    {
     "en": "in future",
@@ -2985,12 +2977,12 @@
     "hint": "想表达「多达」时，主动用它"
    },
    {
-    "en": "get off the ground",
-    "cn": "开始；起飞；取得进展",
+    "en": "freeze over",
+    "cn": "结冰；冻住",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「开始」时，主动用它"
+    "hint": "想表达「结冰」时，主动用它"
    },
    {
     "en": "in general",
@@ -3009,12 +3001,12 @@
     "hint": "想表达「若干」时，主动用它"
    },
    {
-    "en": "freeze over",
-    "cn": "结冰；冻住",
+    "en": "report back",
+    "cn": "汇报；反馈",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「结冰」时，主动用它"
+    "hint": "想表达「汇报」时，主动用它"
    },
    {
     "en": "go down",
@@ -3033,12 +3025,12 @@
     "hint": "想表达「起初」时，主动用它"
    },
    {
-    "en": "report back",
-    "cn": "汇报；反馈",
+    "en": "take root",
+    "cn": "生根；深入人心",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「汇报」时，主动用它"
+    "hint": "想表达「生根」时，主动用它"
    },
    {
     "en": "do good to",
@@ -3057,12 +3049,12 @@
     "hint": "想表达「首先」时，主动用它"
    },
    {
-    "en": "take root",
-    "cn": "生根；深入人心",
+    "en": "catch a glimpse",
+    "cn": "瞥见",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「生根」时，主动用它"
+    "hint": "想表达「瞥见」时，主动用它"
    },
    {
     "en": "be guilty of",
@@ -3609,12 +3601,12 @@
     "hint": "想表达「上升」时，主动用它"
    },
    {
-    "en": "for that matter",
-    "cn": "说到这个；至于那一点",
+    "en": "to one's amazement",
+    "cn": "令某人惊讶的是",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「说到这个」时，主动用它"
+    "hint": "想表达「令某人惊讶的是」时，主动用它"
    },
    {
     "en": "for instance",
@@ -3633,12 +3625,12 @@
     "hint": "想表达「外卖的」时，主动用它"
    },
    {
-    "en": "react against",
-    "cn": "反抗；反对",
+    "en": "for that matter",
+    "cn": "说到这个；至于那一点",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「反抗」时，主动用它"
+    "hint": "想表达「说到这个」时，主动用它"
    },
    {
     "en": "invest in",
@@ -3657,12 +3649,12 @@
     "hint": "想表达「继续」时，主动用它"
    },
    {
-    "en": "wear off",
-    "cn": "逐渐消失；磨损",
+    "en": "react against",
+    "cn": "反抗；反对",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「逐渐消失」时，主动用它"
+    "hint": "想表达「反抗」时，主动用它"
    },
    {
     "en": "high jump",
@@ -3681,12 +3673,12 @@
     "hint": "想表达「经历」时，主动用它"
    },
    {
-    "en": "wear away",
-    "cn": "磨损；消磨",
+    "en": "wear off",
+    "cn": "逐渐消失；磨损",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「磨损」时，主动用它"
+    "hint": "想表达「逐渐消失」时，主动用它"
    },
    {
     "en": "be junior to",
@@ -3705,12 +3697,12 @@
     "hint": "想表达「填写（表格）」时，主动用它"
    },
    {
-    "en": "seize on sth",
-    "cn": "抓住；利用…",
+    "en": "wear away",
+    "cn": "磨损；消磨",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「抓住」时，主动用它"
+    "hint": "想表达「磨损」时，主动用它"
    },
    {
     "en": "keep to",
@@ -3729,12 +3721,12 @@
     "hint": "想表达「填写」时，主动用它"
    },
    {
-    "en": "break off",
-    "cn": "中断；折断；断绝",
+    "en": "seize on sth",
+    "cn": "抓住；利用…",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「中断」时，主动用它"
+    "hint": "想表达「抓住」时，主动用它"
    },
    {
     "en": "keep up with",
@@ -3753,12 +3745,12 @@
     "hint": "想表达「取得进步」时，主动用它"
    },
    {
-    "en": "pore over sth",
-    "cn": "仔细研读；凝视",
+    "en": "break off",
+    "cn": "中断；折断；断绝",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「仔细研读」时，主动用它"
+    "hint": "想表达「中断」时，主动用它"
    },
    {
     "en": "at large",
@@ -3777,12 +3769,12 @@
     "hint": "想表达「削减」时，主动用它"
    },
    {
-    "en": "safe and sound",
-    "cn": "安然无恙",
+    "en": "pore over sth",
+    "cn": "仔细研读；凝视",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「安然无恙」时，主动用它"
+    "hint": "想表达「仔细研读」时，主动用它"
    },
    {
     "en": "be in the lead",
@@ -3801,12 +3793,12 @@
     "hint": "想表达「砍倒」时，主动用它"
    },
    {
-    "en": "on the safe side",
-    "cn": "稳妥起见；保险起见",
+    "en": "safe and sound",
+    "cn": "安然无恙",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「稳妥起见」时，主动用它"
+    "hint": "想表达「安然无恙」时，主动用它"
    },
    {
     "en": "make for",
@@ -3825,12 +3817,12 @@
     "hint": "想表达「对…的研究」时，主动用它"
    },
    {
-    "en": "give sth over to sth",
-    "cn": "把…交给…；把…专用于…",
+    "en": "on the safe side",
+    "cn": "稳妥起见；保险起见",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「把…交给…」时，主动用它"
+    "hint": "想表达「稳妥起见」时，主动用它"
    },
    {
     "en": "make off",
@@ -3849,12 +3841,12 @@
     "hint": "想表达「一批」时，主动用它"
    },
    {
-    "en": "in earnest",
-    "cn": "认真地；郑重地",
+    "en": "give sth over to sth",
+    "cn": "把…交给…；把…专用于…",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「认真地」时，主动用它"
+    "hint": "想表达「把…交给…」时，主动用它"
    },
    {
     "en": "by mistake",
@@ -3873,12 +3865,12 @@
     "hint": "想表达「与…一致」时，主动用它"
    },
    {
-    "en": "talk sth over",
-    "cn": "商量；讨论…",
+    "en": "in earnest",
+    "cn": "认真地；郑重地",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「商量」时，主动用它"
+    "hint": "想表达「认真地」时，主动用它"
    },
    {
     "en": "be moved to tears",
@@ -3897,12 +3889,12 @@
     "hint": "想表达「把…与…联系起来」时，主动用它"
    },
    {
-    "en": "talk back",
-    "cn": "顶嘴；反驳",
+    "en": "talk sth over",
+    "cn": "商量；讨论…",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「顶嘴」时，主动用它"
+    "hint": "想表达「商量」时，主动用它"
    },
    {
     "en": "at present",
@@ -3921,12 +3913,12 @@
     "hint": "想表达「对…上瘾」时，主动用它"
    },
    {
-    "en": "not by any means",
-    "cn": "绝不；一点也不",
+    "en": "talk back",
+    "cn": "顶嘴；反驳",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「绝不」时，主动用它"
+    "hint": "想表达「顶嘴」时，主动用它"
    },
    {
     "en": "spring up",
@@ -3945,12 +3937,12 @@
     "hint": "想表达「使…暴露于…」时，主动用它"
    },
    {
-    "en": "top up",
-    "cn": "补足；加满；充值",
+    "en": "not by any means",
+    "cn": "绝不；一点也不",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「补足」时，主动用它"
+    "hint": "想表达「绝不」时，主动用它"
    },
    {
     "en": "in the sun",
@@ -3969,12 +3961,12 @@
     "hint": "想表达「敢于做」时，主动用它"
    },
    {
-    "en": "of the moment",
-    "cn": "目前的；当红",
+    "en": "top up",
+    "cn": "补足；加满；充值",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「目前的」时，主动用它"
+    "hint": "想表达「补足」时，主动用它"
    },
    {
     "en": "at sunset",
@@ -3993,12 +3985,12 @@
     "hint": "想表达「吸引某人到…」时，主动用它"
    },
    {
-    "en": "store sth away/up",
-    "cn": "把…储存起来",
+    "en": "of the moment",
+    "cn": "目前的；当红",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「把…储存起来」时，主动用它"
+    "hint": "想表达「目前的」时，主动用它"
    },
    {
     "en": "supply and demand",
@@ -4017,12 +4009,12 @@
     "hint": "想表达「从…中汲取…」时，主动用它"
    },
    {
-    "en": "in store",
-    "cn": "储备着；即将发生",
+    "en": "store sth away/up",
+    "cn": "把…储存起来",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「储备着」时，主动用它"
+    "hint": "想表达「把…储存起来」时，主动用它"
    },
    {
     "en": "go surfing",
@@ -4041,12 +4033,12 @@
     "hint": "想表达「为了…的缘故」时，主动用它"
    },
    {
-    "en": "out of the question",
-    "cn": "不可能；不值得考虑",
+    "en": "in store",
+    "cn": "储备着；即将发生",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「不可能」时，主动用它"
+    "hint": "想表达「储备着」时，主动用它"
    },
    {
     "en": "so far",
@@ -4057,12 +4049,12 @@
     "hint": "想表达「到目前为止」时，主动用它"
    },
    {
-    "en": "eke out",
-    "cn": "勉强维持；努力取得",
+    "en": "out of the question",
+    "cn": "不可能；不值得考虑",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「勉强维持」时，主动用它"
+    "hint": "想表达「不可能」时，主动用它"
    },
    {
     "en": "as far as",
@@ -4073,12 +4065,12 @@
     "hint": "想表达「就…而言」时，主动用它"
    },
    {
-    "en": "be synonymous with",
-    "cn": "与…同义；等同于",
+    "en": "eke out",
+    "cn": "勉强维持；努力取得",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「与…同义」时，主动用它"
+    "hint": "想表达「勉强维持」时，主动用它"
    },
    {
     "en": "around the corner",
@@ -4089,12 +4081,12 @@
     "hint": "想表达「即将来临」时，主动用它"
    },
    {
-    "en": "tie in with",
-    "cn": "与…相符；与…有关联",
+    "en": "be synonymous with",
+    "cn": "与…同义；等同于",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「与…相符」时，主动用它"
+    "hint": "想表达「与…同义」时，主动用它"
    },
    {
     "en": "a period of",
@@ -4105,12 +4097,12 @@
     "hint": "想表达「一段…时期」时，主动用它"
    },
    {
-    "en": "hit back",
-    "cn": "回击；反击",
+    "en": "tie in with",
+    "cn": "与…相符；与…有关联",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「回击」时，主动用它"
+    "hint": "想表达「与…相符」时，主动用它"
    },
    {
     "en": "be close to",
@@ -4121,12 +4113,12 @@
     "hint": "想表达「接近」时，主动用它"
    },
    {
-    "en": "at the mercy of",
-    "cn": "任凭…摆布",
+    "en": "hit back",
+    "cn": "回击；反击",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「任凭…摆布」时，主动用它"
+    "hint": "想表达「回击」时，主动用它"
    },
    {
     "en": "consider… as sth",
@@ -4137,12 +4129,12 @@
     "hint": "想表达「把…看作…」时，主动用它"
    },
    {
-    "en": "in the flesh",
-    "cn": "亲自；本人",
+    "en": "at the mercy of",
+    "cn": "任凭…摆布",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「亲自」时，主动用它"
+    "hint": "想表达「任凭…摆布」时，主动用它"
    },
    {
     "en": "participate in sth",
@@ -4153,12 +4145,12 @@
     "hint": "想表达「参与…」时，主动用它"
    },
    {
-    "en": "break even",
-    "cn": "收支平衡；不赔不赚",
+    "en": "in the flesh",
+    "cn": "亲自；本人",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「收支平衡」时，主动用它"
+    "hint": "想表达「亲自」时，主动用它"
    },
    {
     "en": "be indispensable to",
@@ -4169,12 +4161,12 @@
     "hint": "想表达「对…不可或缺」时，主动用它"
    },
    {
-    "en": "put sb off…",
-    "cn": "使某人反感；劝阻；使分心",
+    "en": "break even",
+    "cn": "收支平衡；不赔不赚",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「使某人反感」时，主动用它"
+    "hint": "想表达「收支平衡」时，主动用它"
    },
    {
     "en": "come up with sth",
@@ -4185,12 +4177,12 @@
     "hint": "想表达「想出」时，主动用它"
    },
    {
-    "en": "to put it another way",
-    "cn": "换句话说",
+    "en": "put sb off…",
+    "cn": "使某人反感；劝阻；使分心",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「换句话说」时，主动用它"
+    "hint": "想表达「使某人反感」时，主动用它"
    },
    {
     "en": "come to",
@@ -4201,12 +4193,12 @@
     "hint": "想表达「来到」时，主动用它"
    },
    {
-    "en": "put back",
-    "cn": "放回；推迟；拨回",
+    "en": "to put it another way",
+    "cn": "换句话说",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「放回」时，主动用它"
+    "hint": "想表达「换句话说」时，主动用它"
    },
    {
     "en": "come under sth",
@@ -4217,12 +4209,12 @@
     "hint": "想表达「归入」时，主动用它"
    },
    {
-    "en": "break the ice",
-    "cn": "打破僵局",
+    "en": "put back",
+    "cn": "放回；推迟；拨回",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「打破僵局」时，主动用它"
+    "hint": "想表达「放回」时，主动用它"
    },
    {
     "en": "when it comes to",
@@ -4233,12 +4225,12 @@
     "hint": "想表达「当涉及…时」时，主动用它"
    },
    {
-    "en": "burn out",
-    "cn": "烧坏；精疲力竭；燃尽",
+    "en": "break the ice",
+    "cn": "打破僵局",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「烧坏」时，主动用它"
+    "hint": "想表达「打破僵局」时，主动用它"
    },
    {
     "en": "come across",
@@ -4249,12 +4241,12 @@
     "hint": "想表达「偶遇」时，主动用它"
    },
    {
-    "en": "come into play",
-    "cn": "开始起作用；投入运行",
+    "en": "burn out",
+    "cn": "烧坏；精疲力竭；燃尽",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「开始起作用」时，主动用它"
+    "hint": "想表达「烧坏」时，主动用它"
    },
    {
     "en": "over the years",
@@ -4265,12 +4257,12 @@
     "hint": "想表达「多年来」时，主动用它"
    },
    {
-    "en": "come into one's own",
-    "cn": "发挥所长；得到认可",
+    "en": "come into play",
+    "cn": "开始起作用；投入运行",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「发挥所长」时，主动用它"
+    "hint": "想表达「开始起作用」时，主动用它"
    },
    {
     "en": "make for sth",
@@ -4281,12 +4273,12 @@
     "hint": "想表达「有助于」时，主动用它"
    },
    {
-    "en": "pick at sth",
-    "cn": "挑着吃；挑剔",
+    "en": "come into one's own",
+    "cn": "发挥所长；得到认可",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「挑着吃」时，主动用它"
+    "hint": "想表达「发挥所长」时，主动用它"
    },
    {
     "en": "make up",
@@ -4297,12 +4289,12 @@
     "hint": "想表达「组成」时，主动用它"
    },
    {
-    "en": "bear up",
-    "cn": "振作；支撑住",
+    "en": "pick at sth",
+    "cn": "挑着吃；挑剔",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「振作」时，主动用它"
+    "hint": "想表达「挑着吃」时，主动用它"
    },
    {
     "en": "wear out",
@@ -4313,12 +4305,12 @@
     "hint": "想表达「磨损」时，主动用它"
    },
    {
-    "en": "jot down",
-    "cn": "匆匆记下",
+    "en": "bear up",
+    "cn": "振作；支撑住",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「匆匆记下」时，主动用它"
+    "hint": "想表达「振作」时，主动用它"
    },
    {
     "en": "wear sb out",
@@ -4329,12 +4321,12 @@
     "hint": "想表达「使某人精疲力竭」时，主动用它"
    },
    {
-    "en": "as regards",
-    "cn": "关于；至于",
+    "en": "jot down",
+    "cn": "匆匆记下",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「关于」时，主动用它"
+    "hint": "想表达「匆匆记下」时，主动用它"
    },
    {
     "en": "threaten to do",
@@ -4345,12 +4337,12 @@
     "hint": "想表达「威胁要做」时，主动用它"
    },
    {
-    "en": "glow with",
-    "cn": "因…而发亮；容光焕发",
+    "en": "as regards",
+    "cn": "关于；至于",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「因…而发亮」时，主动用它"
+    "hint": "想表达「关于」时，主动用它"
    },
    {
     "en": "compensate for sth",
@@ -4361,12 +4353,12 @@
     "hint": "想表达「弥补…」时，主动用它"
    },
    {
-    "en": "give sb notice",
-    "cn": "通知某人；解雇预告",
+    "en": "glow with",
+    "cn": "因…而发亮；容光焕发",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「通知某人」时，主动用它"
+    "hint": "想表达「因…而发亮」时，主动用它"
    },
    {
     "en": "compensate sb for sth",
@@ -4377,12 +4369,12 @@
     "hint": "想表达「赔偿某人…」时，主动用它"
    },
    {
-    "en": "at short notice",
-    "cn": "临时；仓促",
+    "en": "give sb notice",
+    "cn": "通知某人；解雇预告",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「临时」时，主动用它"
+    "hint": "想表达「通知某人」时，主动用它"
    },
    {
     "en": "mortality rate",
@@ -4393,12 +4385,12 @@
     "hint": "想表达「死亡率」时，主动用它"
    },
    {
-    "en": "choke off",
-    "cn": "抑制；扼杀；使窒息",
+    "en": "at short notice",
+    "cn": "临时；仓促",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「抑制」时，主动用它"
+    "hint": "想表达「临时」时，主动用它"
    },
    {
     "en": "be critical of",
@@ -4409,12 +4401,12 @@
     "hint": "想表达「对…持批评态度」时，主动用它"
    },
    {
-    "en": "within reach",
-    "cn": "在伸手可及之处；可获得",
+    "en": "choke off",
+    "cn": "抑制；扼杀；使窒息",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「在伸手可及之处」时，主动用它"
+    "hint": "想表达「抑制」时，主动用它"
    },
    {
     "en": "but then",
@@ -4425,12 +4417,12 @@
     "hint": "想表达「不过」时，主动用它"
    },
    {
-    "en": "year after year",
-    "cn": "年复一年",
+    "en": "within reach",
+    "cn": "在伸手可及之处；可获得",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「年复一年」时，主动用它"
+    "hint": "想表达「在伸手可及之处」时，主动用它"
    },
    {
     "en": "be hostile to",
@@ -4441,12 +4433,12 @@
     "hint": "想表达「对…怀有敌意」时，主动用它"
    },
    {
-    "en": "pay out",
-    "cn": "付出；支付；回报",
+    "en": "year after year",
+    "cn": "年复一年",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「付出」时，主动用它"
+    "hint": "想表达「年复一年」时，主动用它"
    },
    {
     "en": "according to",
@@ -4457,12 +4449,12 @@
     "hint": "想表达「根据」时，主动用它"
    },
    {
-    "en": "take a day off",
-    "cn": "请一天假；休一天",
+    "en": "pay out",
+    "cn": "付出；支付；回报",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「请一天假」时，主动用它"
+    "hint": "想表达「付出」时，主动用它"
    },
    {
     "en": "decide on sth",
@@ -4473,12 +4465,12 @@
     "hint": "想表达「决定选择…」时，主动用它"
    },
    {
-    "en": "wade through sth",
-    "cn": "艰难地完成；费力阅读…",
+    "en": "take a day off",
+    "cn": "请一天假；休一天",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「艰难地完成」时，主动用它"
+    "hint": "想表达「请一天假」时，主动用它"
    },
    {
     "en": "interact with",
@@ -4489,12 +4481,12 @@
     "hint": "想表达「与…互动」时，主动用它"
    },
    {
-    "en": "make the grade",
-    "cn": "达到标准；成功",
+    "en": "wade through sth",
+    "cn": "艰难地完成；费力阅读…",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「达到标准」时，主动用它"
+    "hint": "想表达「艰难地完成」时，主动用它"
    },
    {
     "en": "no less than",
@@ -4505,12 +4497,12 @@
     "hint": "想表达「不少于」时，主动用它"
    },
    {
-    "en": "agitate for",
-    "cn": "鼓动；为…而鼓动",
+    "en": "make the grade",
+    "cn": "达到标准；成功",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「鼓动」时，主动用它"
+    "hint": "想表达「达到标准」时，主动用它"
    },
    {
     "en": "may well",
@@ -4521,12 +4513,12 @@
     "hint": "想表达「很可能」时，主动用它"
    },
    {
-    "en": "let sth out to sb",
-    "cn": "把…出租给某人；向某人泄露…",
+    "en": "agitate for",
+    "cn": "鼓动；为…而鼓动",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「把…出租给某人」时，主动用它"
+    "hint": "想表达「鼓动」时，主动用它"
    },
    {
     "en": "play a role in sth",
@@ -4537,12 +4529,12 @@
     "hint": "想表达「在…中起作用」时，主动用它"
    },
    {
-    "en": "work against",
-    "cn": "对…不利",
+    "en": "let sth out to sb",
+    "cn": "把…出租给某人；向某人泄露…",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「对…不利」时，主动用它"
+    "hint": "想表达「把…出租给某人」时，主动用它"
    },
    {
     "en": "traffic jam",
@@ -4553,12 +4545,12 @@
     "hint": "想表达「交通堵塞」时，主动用它"
    },
    {
-    "en": "work up",
-    "cn": "逐步建立；激起；使出汗",
+    "en": "work against",
+    "cn": "对…不利",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「逐步建立」时，主动用它"
+    "hint": "想表达「对…不利」时，主动用它"
    },
    {
     "en": "no doubt",
@@ -4569,12 +4561,12 @@
     "hint": "想表达「无疑」时，主动用它"
    },
    {
-    "en": "dry up",
-    "cn": "干涸；枯竭；擦干",
+    "en": "work up",
+    "cn": "逐步建立；激起；使出汗",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「干涸」时，主动用它"
+    "hint": "想表达「逐步建立」时，主动用它"
    },
    {
     "en": "take steps",
@@ -4585,12 +4577,12 @@
     "hint": "想表达「采取措施」时，主动用它"
    },
    {
-    "en": "send for sth",
-    "cn": "派人去请；订购",
+    "en": "dry up",
+    "cn": "干涸；枯竭；擦干",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「派人去请」时，主动用它"
+    "hint": "想表达「干涸」时，主动用它"
    },
    {
     "en": "be better off",
@@ -4601,12 +4593,12 @@
     "hint": "想表达「境况更好」时，主动用它"
    },
    {
-    "en": "sit in on sth",
-    "cn": "旁听；参加（会议）",
+    "en": "send for sth",
+    "cn": "派人去请；订购",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「旁听」时，主动用它"
+    "hint": "想表达「派人去请」时，主动用它"
    },
    {
     "en": "help sb with sth",
@@ -4617,12 +4609,12 @@
     "hint": "想表达「帮助某人做某事」时，主动用它"
    },
    {
-    "en": "fix sb up with sth",
-    "cn": "为某人安排…；向某人提供…",
+    "en": "sit in on sth",
+    "cn": "旁听；参加（会议）",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「为某人安排…」时，主动用它"
+    "hint": "想表达「旁听」时，主动用它"
    },
    {
     "en": "with the help of",
@@ -4633,12 +4625,12 @@
     "hint": "想表达「在…的帮助下」时，主动用它"
    },
    {
-    "en": "bombard… with sth",
-    "cn": "用…轰击；连珠炮似地提问",
+    "en": "fix sb up with sth",
+    "cn": "为某人安排…；向某人提供…",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「用…轰击」时，主动用它"
+    "hint": "想表达「为某人安排…」时，主动用它"
    },
    {
     "en": "access to sth",
@@ -4649,12 +4641,12 @@
     "hint": "想表达「使用…的权利」时，主动用它"
    },
    {
-    "en": "listen in",
-    "cn": "收听；偷听",
+    "en": "bombard… with sth",
+    "cn": "用…轰击；连珠炮似地提问",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「收听」时，主动用它"
+    "hint": "想表达「用…轰击」时，主动用它"
    },
    {
     "en": "and the like",
@@ -4665,12 +4657,12 @@
     "hint": "想表达「诸如此类」时，主动用它"
    },
    {
-    "en": "mark down",
-    "cn": "降价；记下；评分",
+    "en": "listen in",
+    "cn": "收听；偷听",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「降价」时，主动用它"
+    "hint": "想表达「收听」时，主动用它"
    },
    {
     "en": "be inclined to do",
@@ -4681,12 +4673,12 @@
     "hint": "想表达「倾向于做」时，主动用它"
    },
    {
-    "en": "in vogue",
-    "cn": "流行；时髦",
+    "en": "mark down",
+    "cn": "降价；记下；评分",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「流行」时，主动用它"
+    "hint": "想表达「降价」时，主动用它"
    },
    {
     "en": "in that",
@@ -4697,12 +4689,12 @@
     "hint": "想表达「因为」时，主动用它"
    },
    {
-    "en": "a train of thought",
-    "cn": "一连串的想法；思路",
+    "en": "in vogue",
+    "cn": "流行；时髦",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「一连串的想法」时，主动用它"
+    "hint": "想表达「流行」时，主动用它"
    },
    {
     "en": "slow down",
@@ -4713,12 +4705,12 @@
     "hint": "想表达「放慢」时，主动用它"
    },
    {
-    "en": "badly off",
-    "cn": "贫困；境况不佳",
+    "en": "a train of thought",
+    "cn": "一连串的想法；思路",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「贫困」时，主动用它"
+    "hint": "想表达「一连串的想法」时，主动用它"
    },
    {
     "en": "rob sb of sth",
@@ -4729,12 +4721,12 @@
     "hint": "想表达「抢走某人某物」时，主动用它"
    },
    {
-    "en": "beyond one’s capabilities",
-    "cn": "超出某人的能力",
+    "en": "badly off",
+    "cn": "贫困；境况不佳",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「超出某人的能力」时，主动用它"
+    "hint": "想表达「贫困」时，主动用它"
    },
    {
     "en": "be likely to do",
@@ -4745,12 +4737,12 @@
     "hint": "想表达「可能做」时，主动用它"
    },
    {
-    "en": "Milky Way",
-    "cn": "银河",
+    "en": "beyond one’s capabilities",
+    "cn": "超出某人的能力",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「银河」时，主动用它"
+    "hint": "想表达「超出某人的能力」时，主动用它"
    },
    {
     "en": "in business",
@@ -4761,12 +4753,12 @@
     "hint": "想表达「在商界」时，主动用它"
    },
    {
-    "en": "gain ground",
-    "cn": "取得进展；变得普及",
+    "en": "Milky Way",
+    "cn": "银河",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「取得进展」时，主动用它"
+    "hint": "想表达「银河」时，主动用它"
    },
    {
     "en": "do business with",
@@ -4777,12 +4769,12 @@
     "hint": "想表达「与…做生意」时，主动用它"
    },
    {
-    "en": "size up",
-    "cn": "估计；估量",
+    "en": "gain ground",
+    "cn": "取得进展；变得普及",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「估计」时，主动用它"
+    "hint": "想表达「取得进展」时，主动用它"
    },
    {
     "en": "range from A to B",
@@ -4793,12 +4785,12 @@
     "hint": "想表达「从A到B不等」时，主动用它"
    },
    {
-    "en": "for all the world",
-    "cn": "完全；无论如何",
+    "en": "size up",
+    "cn": "估计；估量",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「完全」时，主动用它"
+    "hint": "想表达「估计」时，主动用它"
    },
    {
     "en": "show up",
@@ -4809,12 +4801,12 @@
     "hint": "想表达「出现」时，主动用它"
    },
    {
-    "en": "on the hour",
-    "cn": "在整点",
+    "en": "for all the world",
+    "cn": "完全；无论如何",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「在整点」时，主动用它"
+    "hint": "想表达「完全」时，主动用它"
    },
    {
     "en": "bring up",
@@ -4825,12 +4817,12 @@
     "hint": "想表达「抚养」时，主动用它"
    },
    {
-    "en": "act as if",
-    "cn": "表现得好像",
+    "en": "on the hour",
+    "cn": "在整点",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「表现得好像」时，主动用它"
+    "hint": "想表达「在整点」时，主动用它"
    },
    {
     "en": "bring in",
@@ -4841,12 +4833,12 @@
     "hint": "想表达「引进」时，主动用它"
    },
    {
-    "en": "in capable of",
-    "cn": "不能；无力做…",
+    "en": "act as if",
+    "cn": "表现得好像",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「不能」时，主动用它"
+    "hint": "想表达「表现得好像」时，主动用它"
    },
    {
     "en": "bring about",
@@ -4857,12 +4849,12 @@
     "hint": "想表达「引起」时，主动用它"
    },
    {
-    "en": "touch on sth",
-    "cn": "触及；提到…",
+    "en": "in capable of",
+    "cn": "不能；无力做…",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「触及」时，主动用它"
+    "hint": "想表达「不能」时，主动用它"
    },
    {
     "en": "search for",
@@ -4873,12 +4865,12 @@
     "hint": "想表达「寻找」时，主动用它"
    },
    {
-    "en": "take shape",
-    "cn": "成形；形成",
+    "en": "touch on sth",
+    "cn": "触及；提到…",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「成形」时，主动用它"
+    "hint": "想表达「触及」时，主动用它"
    },
    {
     "en": "in search of",
@@ -4921,12 +4913,12 @@
     "hint": "想表达「房地产」时，主动用它"
    },
    {
-    "en": "to and fro",
-    "cn": "来来回回",
+    "en": "by heart",
+    "cn": "凭记忆；熟记",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「来来回回」时，主动用它"
+    "hint": "想表达「凭记忆」时，主动用它"
    },
    {
     "en": "do good",
@@ -4937,12 +4929,12 @@
     "hint": "想表达「有好处」时，主动用它"
    },
    {
-    "en": "stray from",
-    "cn": "偏离；偏离正题",
+    "en": "to and fro",
+    "cn": "来来回回",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「偏离」时，主动用它"
+    "hint": "想表达「来来回回」时，主动用它"
    },
    {
     "en": "be good for",
@@ -4953,12 +4945,12 @@
     "hint": "想表达「对…有益」时，主动用它"
    },
    {
-    "en": "lose out",
-    "cn": "失败；受损；未获利益",
+    "en": "stray from",
+    "cn": "偏离；偏离正题",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「失败」时，主动用它"
+    "hint": "想表达「偏离」时，主动用它"
    },
    {
     "en": "be familiar with sth",
@@ -4969,12 +4961,12 @@
     "hint": "想表达「熟悉…」时，主动用它"
    },
    {
-    "en": "make ready",
-    "cn": "准备；做好准备",
+    "en": "lose out",
+    "cn": "失败；受损；未获利益",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「准备」时，主动用它"
+    "hint": "想表达「失败」时，主动用它"
    },
    {
     "en": "crash into sth",
@@ -4985,12 +4977,12 @@
     "hint": "想表达「撞上…」时，主动用它"
    },
    {
-    "en": "sign in",
-    "cn": "签到；注册",
+    "en": "make ready",
+    "cn": "准备；做好准备",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「签到」时，主动用它"
+    "hint": "想表达「准备」时，主动用它"
    },
    {
     "en": "cover up",
@@ -5001,12 +4993,12 @@
     "hint": "想表达「掩盖」时，主动用它"
    },
    {
-    "en": "click on sth",
-    "cn": "点击…",
+    "en": "sign in",
+    "cn": "签到；注册",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「点击…」时，主动用它"
+    "hint": "想表达「签到」时，主动用它"
    },
    {
     "en": "cover sth with sth",
@@ -5017,12 +5009,12 @@
     "hint": "想表达「用…覆盖…」时，主动用它"
    },
    {
-    "en": "in the air",
-    "cn": "在空气中；悬而未决；流传",
+    "en": "click on sth",
+    "cn": "点击…",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「在空气中」时，主动用它"
+    "hint": "想表达「点击…」时，主动用它"
    },
    {
     "en": "in fer sth from sth",
@@ -5033,12 +5025,12 @@
     "hint": "想表达「从…推断…」时，主动用它"
    },
    {
-    "en": "in awe of",
-    "cn": "敬畏；对…惊叹",
+    "en": "in the air",
+    "cn": "在空气中；悬而未决；流传",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「敬畏」时，主动用它"
+    "hint": "想表达「在空气中」时，主动用它"
    },
    {
     "en": "a pay raise/rise",
@@ -5049,12 +5041,12 @@
     "hint": "想表达「加薪」时，主动用它"
    },
    {
-    "en": "be in keeping with sth",
-    "cn": "与…一致；符合…",
+    "en": "in awe of",
+    "cn": "敬畏；对…惊叹",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「与…一致」时，主动用它"
+    "hint": "想表达「敬畏」时，主动用它"
    },
    {
     "en": "pay off",
@@ -5065,12 +5057,12 @@
     "hint": "想表达「还清」时，主动用它"
    },
    {
-    "en": "add on",
-    "cn": "加上；附加",
+    "en": "be in keeping with sth",
+    "cn": "与…一致；符合…",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「加上」时，主动用它"
+    "hint": "想表达「与…一致」时，主动用它"
    },
    {
     "en": "in fact",
@@ -5081,12 +5073,12 @@
     "hint": "想表达「事实上」时，主动用它"
    },
    {
-    "en": "in the short run",
-    "cn": "从短期看",
+    "en": "add on",
+    "cn": "加上；附加",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「从短期看」时，主动用它"
+    "hint": "想表达「加上」时，主动用它"
    },
    {
     "en": "treat… with sth",
@@ -5097,12 +5089,12 @@
     "hint": "想表达「用…对待」时，主动用它"
    },
    {
-    "en": "buy up",
-    "cn": "全部买下；囤购",
+    "en": "in the short run",
+    "cn": "从短期看",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「全部买下」时，主动用它"
+    "hint": "想表达「从短期看」时，主动用它"
    },
    {
     "en": "treat… as sth",
@@ -5113,12 +5105,12 @@
     "hint": "想表达「把…当作…」时，主动用它"
    },
    {
-    "en": "a safe bet",
-    "cn": "十拿九稳的事；稳妥的赌注",
+    "en": "buy up",
+    "cn": "全部买下；囤购",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「十拿九稳的事」时，主动用它"
+    "hint": "想表达「全部买下」时，主动用它"
    },
    {
     "en": "keep track of",
@@ -5129,12 +5121,12 @@
     "hint": "想表达「记录」时，主动用它"
    },
    {
-    "en": "a stretch of sth",
-    "cn": "一段…（时间或距离）",
+    "en": "a safe bet",
+    "cn": "十拿九稳的事；稳妥的赌注",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「一段…（时间或距离）」时，主动用它"
+    "hint": "想表达「十拿九稳的事」时，主动用它"
    },
    {
     "en": "track down",
@@ -5145,12 +5137,12 @@
     "hint": "想表达「追查到」时，主动用它"
    },
    {
-    "en": "abide by sth",
-    "cn": "遵守；坚持…",
+    "en": "a stretch of sth",
+    "cn": "一段…（时间或距离）",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「遵守」时，主动用它"
+    "hint": "想表达「一段…（时间或距离）」时，主动用它"
    },
    {
     "en": "on one's own",
@@ -5161,12 +5153,12 @@
     "hint": "想表达「独自」时，主动用它"
    },
    {
-    "en": "be adept at sth",
-    "cn": "擅长…",
+    "en": "abide by sth",
+    "cn": "遵守；坚持…",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「擅长…」时，主动用它"
+    "hint": "想表达「遵守」时，主动用它"
    },
    {
     "en": "interpersonal relationship",
@@ -5177,12 +5169,12 @@
     "hint": "想表达「人际关系」时，主动用它"
    },
    {
-    "en": "be afflicted with sth",
-    "cn": "受…折磨；患有…",
+    "en": "be adept at sth",
+    "cn": "擅长…",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「受…折磨」时，主动用它"
+    "hint": "想表达「擅长…」时，主动用它"
    },
    {
     "en": "hunt for sth",
@@ -5193,12 +5185,12 @@
     "hint": "想表达「寻找…」时，主动用它"
    },
    {
-    "en": "be on edge",
-    "cn": "紧张；急躁",
+    "en": "be afflicted with sth",
+    "cn": "受…折磨；患有…",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「紧张」时，主动用它"
+    "hint": "想表达「受…折磨」时，主动用它"
    },
    {
     "en": "appeal to sb",
@@ -5209,12 +5201,12 @@
     "hint": "想表达「吸引某人」时，主动用它"
    },
    {
-    "en": "previous to sth",
-    "cn": "在…之前",
+    "en": "be on edge",
+    "cn": "紧张；急躁",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「在…之前」时，主动用它"
+    "hint": "想表达「紧张」时，主动用它"
    },
    {
     "en": "point of view",
@@ -5225,12 +5217,12 @@
     "hint": "想表达「观点」时，主动用它"
    },
    {
-    "en": "be second only to",
-    "cn": "仅次于…",
+    "en": "previous to sth",
+    "cn": "在…之前",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「仅次于…」时，主动用它"
+    "hint": "想表达「在…之前」时，主动用它"
    },
    {
     "en": "entitle sb to do",
@@ -5241,12 +5233,12 @@
     "hint": "想表达「使某人有权做」时，主动用它"
    },
    {
-    "en": "blend in",
-    "cn": "融入；混合",
+    "en": "be second only to",
+    "cn": "仅次于…",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「融入」时，主动用它"
+    "hint": "想表达「仅次于…」时，主动用它"
    },
    {
     "en": "entitle sb to sth",
@@ -5257,12 +5249,12 @@
     "hint": "想表达「使某人有权享有…」时，主动用它"
    },
    {
-    "en": "call sth into question",
-    "cn": "对…提出质疑",
+    "en": "blend in",
+    "cn": "融入；混合",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「对…提出质疑」时，主动用它"
+    "hint": "想表达「融入」时，主动用它"
    },
    {
     "en": "learn sth from",
@@ -5273,12 +5265,12 @@
     "hint": "想表达「从…中学到…」时，主动用它"
    },
    {
-    "en": "cast doubt on sth",
-    "cn": "使人对…产生怀疑",
+    "en": "call sth into question",
+    "cn": "对…提出质疑",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「使人对…产生怀疑」时，主动用它"
+    "hint": "想表达「对…提出质疑」时，主动用它"
    },
    {
     "en": "encourage sb to do",
@@ -5289,12 +5281,12 @@
     "hint": "想表达「鼓励某人做」时，主动用它"
    },
    {
-    "en": "confer sth on sb",
-    "cn": "授予某人…",
+    "en": "cast doubt on sth",
+    "cn": "使人对…产生怀疑",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「授予某人…」时，主动用它"
+    "hint": "想表达「使人对…产生怀疑」时，主动用它"
    },
    {
     "en": "make sense",
@@ -5305,12 +5297,12 @@
     "hint": "想表达「讲得通」时，主动用它"
    },
    {
-    "en": "depict… as…",
-    "cn": "把…描绘成…",
+    "en": "confer sth on sb",
+    "cn": "授予某人…",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「把…描绘成…」时，主动用它"
+    "hint": "想表达「授予某人…」时，主动用它"
    },
    {
     "en": "equip… with sth",
@@ -5321,12 +5313,12 @@
     "hint": "想表达「用…装备…」时，主动用它"
    },
    {
-    "en": "deter sb from sth",
-    "cn": "阻止某人做…",
+    "en": "depict… as…",
+    "cn": "把…描绘成…",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「阻止某人做…」时，主动用它"
+    "hint": "想表达「把…描绘成…」时，主动用它"
    },
    {
     "en": "in charge of",
@@ -5337,12 +5329,12 @@
     "hint": "想表达「负责」时，主动用它"
    },
    {
-    "en": "differentiate between A and B",
-    "cn": "区分A和B",
+    "en": "deter sb from sth",
+    "cn": "阻止某人做…",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「区分A和B」时，主动用它"
+    "hint": "想表达「阻止某人做…」时，主动用它"
    },
    {
     "en": "at a rate of sth",
@@ -5353,12 +5345,12 @@
     "hint": "想表达「以…的速度」时，主动用它"
    },
    {
-    "en": "draw a blank",
-    "cn": "一无所获；想不起来",
+    "en": "differentiate between A and B",
+    "cn": "区分A和B",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「一无所获」时，主动用它"
+    "hint": "想表达「区分A和B」时，主动用它"
    },
    {
     "en": "not to mention",
@@ -5369,12 +5361,12 @@
     "hint": "想表达「更不必说」时，主动用它"
    },
    {
-    "en": "enter into sth",
-    "cn": "开始；参与；进入",
+    "en": "draw a blank",
+    "cn": "一无所获；想不起来",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「开始」时，主动用它"
+    "hint": "想表达「一无所获」时，主动用它"
    },
    {
     "en": "comment on sth",
@@ -5385,12 +5377,12 @@
     "hint": "想表达「评论…」时，主动用它"
    },
    {
-    "en": "get sth wrong",
-    "cn": "弄错；搞错…",
+    "en": "enter into sth",
+    "cn": "开始；参与；进入",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「弄错」时，主动用它"
+    "hint": "想表达「开始」时，主动用它"
    },
    {
     "en": "attract sb to…",
@@ -5401,12 +5393,12 @@
     "hint": "想表达「把某人吸引到…」时，主动用它"
    },
    {
-    "en": "have a say in sth",
-    "cn": "对…有发言权",
+    "en": "get sth wrong",
+    "cn": "弄错；搞错…",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「对…有发言权」时，主动用它"
+    "hint": "想表达「弄错」时，主动用它"
    },
    {
     "en": "in favor of",
@@ -5417,12 +5409,12 @@
     "hint": "想表达「赞成」时，主动用它"
    },
    {
-    "en": "in recognition of sth",
-    "cn": "为表彰…；为承认…",
+    "en": "have a say in sth",
+    "cn": "对…有发言权",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「为表彰…」时，主动用它"
+    "hint": "想表达「对…有发言权」时，主动用它"
    },
    {
     "en": "focus on",
@@ -5433,12 +5425,12 @@
     "hint": "想表达「集中于」时，主动用它"
    },
    {
-    "en": "in the vicinity of sth",
-    "cn": "在…附近",
+    "en": "in recognition of sth",
+    "cn": "为表彰…；为承认…",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「在…附近」时，主动用它"
+    "hint": "想表达「为表彰…」时，主动用它"
    },
    {
     "en": "on the part of sb",
@@ -5449,12 +5441,12 @@
     "hint": "想表达「就某人而言」时，主动用它"
    },
    {
-    "en": "make do with sth",
-    "cn": "将就；用…凑合",
+    "en": "in the vicinity of sth",
+    "cn": "在…附近",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「将就」时，主动用它"
+    "hint": "想表达「在…附近」时，主动用它"
    },
    {
     "en": "in part",
@@ -5465,12 +5457,12 @@
     "hint": "想表达「部分地」时，主动用它"
    },
    {
-    "en": "make headlines",
-    "cn": "成为头条新闻",
+    "en": "make do with sth",
+    "cn": "将就；用…凑合",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「成为头条新闻」时，主动用它"
+    "hint": "想表达「将就」时，主动用它"
    },
    {
     "en": "isolate… from…",
@@ -5481,12 +5473,12 @@
     "hint": "想表达「把…与…隔离」时，主动用它"
    },
    {
-    "en": "match… against…",
-    "cn": "使…与…较量；使…与…匹配",
+    "en": "make headlines",
+    "cn": "成为头条新闻",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「使…与…较量」时，主动用它"
+    "hint": "想表达「成为头条新闻」时，主动用它"
    },
    {
     "en": "be related to",
@@ -5497,12 +5489,12 @@
     "hint": "想表达「与…有关」时，主动用它"
    },
    {
-    "en": "on the strength of sth",
-    "cn": "凭借；由于…",
+    "en": "match… against…",
+    "cn": "使…与…较量；使…与…匹配",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「凭借」时，主动用它"
+    "hint": "想表达「使…与…较量」时，主动用它"
    },
    {
     "en": "up to date",
@@ -5513,12 +5505,12 @@
     "hint": "想表达「最新的」时，主动用它"
    },
    {
-    "en": "pull up stakes",
-    "cn": "拔营；搬走；离开",
+    "en": "on the strength of sth",
+    "cn": "凭借；由于…",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「拔营」时，主动用它"
+    "hint": "想表达「凭借」时，主动用它"
    },
    {
     "en": "change one's mind",
@@ -5529,12 +5521,12 @@
     "hint": "想表达「改变主意」时，主动用它"
    },
    {
-    "en": "put paid to sth",
-    "cn": "结束；毁掉；使…破灭",
+    "en": "pull up stakes",
+    "cn": "拔营；搬走；离开",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「结束」时，主动用它"
+    "hint": "想表达「拔营」时，主动用它"
    },
    {
     "en": "change into",
@@ -5545,12 +5537,12 @@
     "hint": "想表达「变成」时，主动用它"
    },
    {
-    "en": "set the stage for sth",
-    "cn": "为…创造条件；为…铺垫",
+    "en": "put paid to sth",
+    "cn": "结束；毁掉；使…破灭",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「为…创造条件」时，主动用它"
+    "hint": "想表达「结束」时，主动用它"
    },
    {
     "en": "as much as",
@@ -5561,12 +5553,12 @@
     "hint": "想表达「多达」时，主动用它"
    },
    {
-    "en": "take note of sth",
-    "cn": "注意；记下…",
+    "en": "set the stage for sth",
+    "cn": "为…创造条件；为…铺垫",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「注意」时，主动用它"
+    "hint": "想表达「为…创造条件」时，主动用它"
    },
    {
     "en": "build up",
@@ -5577,12 +5569,12 @@
     "hint": "想表达「建立」时，主动用它"
    },
    {
-    "en": "the South Pole",
-    "cn": "南极",
+    "en": "take note of sth",
+    "cn": "注意；记下…",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「南极」时，主动用它"
+    "hint": "想表达「注意」时，主动用它"
    },
    {
     "en": "build sth in sth",
@@ -5593,12 +5585,12 @@
     "hint": "想表达「把…建在…里」时，主动用它"
    },
    {
-    "en": "with a view to sth",
-    "cn": "为了；以…为目的",
+    "en": "the South Pole",
+    "cn": "南极",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「为了」时，主动用它"
+    "hint": "想表达「南极」时，主动用它"
    },
    {
     "en": "build on sth",
@@ -5609,12 +5601,12 @@
     "hint": "想表达「以…为基础」时，主动用它"
    },
    {
-    "en": "be oriented towards",
-    "cn": "面向；以…为导向",
+    "en": "with a view to sth",
+    "cn": "为了；以…为目的",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「面向」时，主动用它"
+    "hint": "想表达「为了」时，主动用它"
    },
    {
     "en": "regret doing sth",
@@ -5625,12 +5617,12 @@
     "hint": "想表达「后悔做过某事」时，主动用它"
    },
    {
-    "en": "beyond the reach of",
-    "cn": "超出…的范围",
+    "en": "be oriented towards",
+    "cn": "面向；以…为导向",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「超出…的范围」时，主动用它"
+    "hint": "想表达「面向」时，主动用它"
    },
    {
     "en": "on a diet",
@@ -5641,12 +5633,12 @@
     "hint": "想表达「节食」时，主动用它"
    },
    {
-    "en": "drain away/off",
-    "cn": "流失；排走；耗尽",
+    "en": "beyond the reach of",
+    "cn": "超出…的范围",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「流失」时，主动用它"
+    "hint": "想表达「超出…的范围」时，主动用它"
    },
    {
     "en": "be eager to do",
@@ -5657,12 +5649,12 @@
     "hint": "想表达「渴望做」时，主动用它"
    },
    {
-    "en": "enter for sth",
-    "cn": "报名参加…",
+    "en": "drain away/off",
+    "cn": "流失；排走；耗尽",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「报名参加…」时，主动用它"
+    "hint": "想表达「流失」时，主动用它"
    },
    {
     "en": "suffer from sth",
@@ -5673,12 +5665,12 @@
     "hint": "想表达「患（病）」时，主动用它"
    },
    {
-    "en": "get/go nowhere",
-    "cn": "一无所获；毫无进展",
+    "en": "enter for sth",
+    "cn": "报名参加…",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「一无所获」时，主动用它"
+    "hint": "想表达「报名参加…」时，主动用它"
    },
    {
     "en": "recover from sth",
@@ -5689,12 +5681,12 @@
     "hint": "想表达「从…中恢复」时，主动用它"
    },
    {
-    "en": "in/under the circumstances",
-    "cn": "在这种情况下；鉴于情况",
+    "en": "get/go nowhere",
+    "cn": "一无所获；毫无进展",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「在这种情况下」时，主动用它"
+    "hint": "想表达「一无所获」时，主动用它"
    },
    {
     "en": "take advantage of",
@@ -5705,12 +5697,12 @@
     "hint": "想表达「利用」时，主动用它"
    },
    {
-    "en": "scare off/away",
-    "cn": "吓跑；把…吓走",
+    "en": "in/under the circumstances",
+    "cn": "在这种情况下；鉴于情况",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「吓跑」时，主动用它"
+    "hint": "想表达「在这种情况下」时，主动用它"
    },
    {
     "en": "afford to do",
@@ -5721,12 +5713,12 @@
     "hint": "想表达「负担得起做」时，主动用它"
    },
    {
-    "en": "trial and error",
-    "cn": "反复试验；试错",
+    "en": "scare off/away",
+    "cn": "吓跑；把…吓走",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「反复试验」时，主动用它"
+    "hint": "想表达「吓跑」时，主动用它"
    },
    {
     "en": "break in",
@@ -5737,12 +5729,12 @@
     "hint": "想表达「闯入」时，主动用它"
    },
    {
-    "en": "wear down",
-    "cn": "磨损；使疲惫；削弱",
+    "en": "trial and error",
+    "cn": "反复试验；试错",
     "book": "雅思真题拓展词组",
     "scene": "general",
     "conf": "general",
-    "hint": "想表达「磨损」时，主动用它"
+    "hint": "想表达「反复试验」时，主动用它"
    },
    {
     "en": "break down",
@@ -5753,12 +5745,28 @@
     "hint": "想表达「出故障」时，主动用它"
    },
    {
+    "en": "wear down",
+    "cn": "磨损；使疲惫；削弱",
+    "book": "雅思真题拓展词组",
+    "scene": "general",
+    "conf": "general",
+    "hint": "想表达「磨损」时，主动用它"
+   },
+   {
     "en": "break up",
     "cn": "分手；解散；打碎",
     "book": "六级真题核心词组",
     "scene": "general",
     "conf": "general",
     "hint": "想表达「分手」时，主动用它"
+   },
+   {
+    "en": "wonder at sth",
+    "cn": "对…感到惊讶",
+    "book": "雅思真题拓展词组",
+    "scene": "general",
+    "conf": "general",
+    "hint": "想表达「对…感到惊讶」时，主动用它"
    },
    {
     "en": "break into sth",
@@ -6799,14 +6807,6 @@
     "scene": "general",
     "conf": "general",
     "hint": "想表达「退学」时，主动用它"
-   },
-   {
-    "en": "be designed to do",
-    "cn": "旨在做；为…而设计",
-    "book": "六级真题核心词组",
-    "scene": "general",
-    "conf": "general",
-    "hint": "想表达「旨在做」时，主动用它"
    },
    {
     "en": "in particular",
@@ -7921,6 +7921,14 @@
     "hint": "想表达「对…怀疑」时，主动用它"
    },
    {
+    "en": "be surprised at/by",
+    "cn": "对…感到惊讶",
+    "book": "六级真题核心词组",
+    "scene": "general",
+    "conf": "general",
+    "hint": "想表达「对…感到惊讶」时，主动用它"
+   },
+   {
     "en": "be tolerant of",
     "cn": "容忍…",
     "book": "六级真题核心词组",
@@ -8591,14 +8599,6 @@
     "scene": "general",
     "conf": "general",
     "hint": "想表达「进入」时，主动用它"
-   },
-   {
-    "en": "give off sth",
-    "cn": "发出（光/热/气味）",
-    "book": "六级真题核心词组",
-    "scene": "general",
-    "conf": "general",
-    "hint": "想表达「发出（光」时，主动用它"
    },
    {
     "en": "give priority to",

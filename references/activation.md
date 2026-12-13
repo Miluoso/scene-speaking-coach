@@ -8,10 +8,10 @@
 
 ## 卡库与检索
 
-- 卡库：`references/activation_deck.json`，由 `scripts/build_activation_deck.py` 从作品一四本笔记编译。每张卡字段：`en`（英文表达）、`cn`（中文）、`book`（来源本）、`scene`（场景标签）、`hint`（触发时机提示）。
-- **卡库含三本笔记，合计 1220 张独立表达**（去重后）：英语重点短语 149、六级真题核心词组 798、雅思真题拓展词组 273。雅思真题表达（`to be fair`、`catch a glimpse`、`be detrimental to` 等）是正式激活来源，不是附录。场景桶按三本**轮转排列**，每个桶前段都能抽到雅思表达，不会被重点短语压在尾部。
-- 场景标签是关键词规则打的（`mid`/`high` 可信度），`general` 是通用表达（`in advance`、`after all` 这类任何话题都能用），不是低质量，是主要埋点来源。雅思 Part 3 / Part 2 场景刻意收录了 `to be fair`、`in summary`、`catch a glimpse`、`impinge on` 等真题表达，优先在这些场景埋。
-- 对话中需要候选卡时，用 `scripts/retrieve_cards.py --scene <场景> --n 5 [--topic 关键词]` 取卡，返回结果三本混排。要**定向激活雅思表达**时加 `--book 雅思真题拓展词组`（如 `--scene cambridge_part3 --n 3 --book 雅思真题拓展词组`）。skill 环境能跑脚本就跑；跑不了就按 `hint` 与当前话题自己从卡库里挑，规则相同——记得三本都要挑，别只挑重点短语。
+- 卡库：`references/activation_deck_full.json` 是检索用的全量卡库（基础卡库 + Word Atlas 搭配合并，去重后 6694 张），按 `scene` 分桶。每张卡字段：`en`、`cn`、`book`（来源本）、`scene`、`hint`；Word Atlas 卡另带 `topic`（19 个大类）。
+- 两份源卡库：`activation_deck.json`（作品一三本笔记，1220 张）与 `activation_deck_atlas.json`（Word Atlas 搭配，5474 张，CC BY 4.0）。分别由 `scripts/build_activation_deck.py` 与 `scripts/merge_atlas.py` 生成，再用 `scripts/build_full_deck.py` 合成全量卡库。**跑不了脚本时读全量卡库那一份**；只读 `activation_deck.json` 会让场景桶从数千张掉到十几张。
+- 场景卡量（全量卡库）：cambridge_part3 2970 / daily 1796 / interview 364 / travel 292 / describe 143 / general 1129。`describe` 由 Word Atlas 的外观、材质、气味、性格类搭配供给，基础卡库在该场景只有 7 张。
+- 对话中需要候选卡时，用 `scripts/retrieve_cards.py --scene <场景> --n 5` 取卡，返回多本混排。定向雅思表达加 `--book 雅思真题拓展词组`；按话题取搭配加 `--atlas-topic <19 个大类之一>`（结构化字段精确过滤）；`--topic` 是文本子串匹配，常不命中，配 `--strict-topic` 会告警。
 - 归类错了（把 `be characteristic of` 打成 travel）不要紧，用户纠正后按正确场景使用即可，不写回卡库。
 
 ## 激活四步（嵌在对话里，不打断表达欲）
@@ -57,7 +57,7 @@
 
 - 每轮复盘在原来的三件事（错误 / 升级 / 待激活短语）之外，增加**激活进度**：本轮埋了哪几张卡、成功提取几张、哪几张需要下次复现。格式见下。
 - 用户说"整理成复习清单"时，激活进度一并写进 CSV：`outcome` 字段里，成功提取记 1、给答案才说出或未提取记 0，`category` 对固定表达用 `collocation`，对中式迁移用 `transfer`。字段定义见 `note-activation.md`。
-- 状态在对话内由教练维护（哪张卡 hits 几次、跨了哪些场景）。本 Skill 不持久化用户状态，跨会话请用户导出 CSV 或口头说明进度，避免臆测。
+- 状态维护：会话内由教练记（哪张卡 hits 几次、跨了哪些场景）。要跨会话累计，用 `scripts/record_activation.py --state activate_state.json --en "<表达>" --scene <场景>` 写入状态文件；有状态文件时 `retrieve_cards.py --state` 会把待复现的卡排到最前，已激活的默认不再抽。用户不给状态文件，就只在本次会话内判定，不要凭记忆断言用户以前激活过什么。
 
 ## 对话中绝不做的三件事
 

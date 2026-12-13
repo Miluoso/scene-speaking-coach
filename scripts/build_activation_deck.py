@@ -54,10 +54,18 @@ SCENE_RULES = {
                "先决条件", "比例", "有害", "大规模", "对比", "归因", "证据", "因素", "多数", "显著", "总之", "公平"],
     },
     "describe": {
+        # 只收"描述一个人/一件物"的语义：外貌、性格、材质、形状、用途。
+        # 不能用 influence / characteristic / 影响 这类抽象词——它们会把"影响类"表达错归到描述场景，
+        # 而这类表达属于 Part 3 思辨（见 cambridge_part3 的关键词表）。
         "label": "雅思 Part 2·人/物描述",
-        "kw": ["characteristic", "feature", "influence", "admire", "respect", "memorable",
-               "impression", "glimpse", "amazement", "vivid", "describe", "appearance",
-               "描述", "特点", "影响", "敬佩", "印象", "特征", "记忆", "瞥见", "惊讶", "外貌"],
+        "kw": ["appearance", "look like", "personality", "character", "temper", "diligent",
+               "generous", "patient", "outgoing", "easy-going", "humorous",
+               "material", "made of", "shape", "colour", "color", "texture", "flavour", "flavor",
+               "smell", "taste", "design", "pattern", "brand", "portable",
+               "durable", "multi-functional",
+               "外貌", "长相", "性格", "脾气", "材质", "形状", "颜色", "质地", "味道",
+               "气味", "设计", "款式", "品牌", "便携", "耐用", "多功能",
+               "勤快", "大方", "耐心", "外向", "幽默"],
     },
 }
 GENERAL = "general"
