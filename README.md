@@ -136,7 +136,7 @@ dist/scene-speaking-coach.zip         与仓库文件逐字节一致的打包
 ## 校验
 
 ```bash
-python3 -m unittest discover -s tests -t tests -v    # 44 个断言组
+python3 -m unittest discover -s tests -t tests -v    # 45 个测试
 python3 scripts/package_skill.py --check             # dist 与仓库一致性
 ```
 
