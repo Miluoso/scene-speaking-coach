@@ -65,7 +65,7 @@ git clone https://github.com/Miluoso/scene-speaking-coach.git ~/.codebuddy/skill
 npx skills add Miluoso/scene-speaking-coach --skill scene-speaking-coach
 ```
 
-`dist/scene-speaking-coach.zip` 与仓库当前文件逐字节一致（`python3 scripts/package_skill.py --check` 可校验），解压到 skills 目录效果相同。
+`dist/scene-speaking-coach.zip` 与仓库当前文件内容逐字节一致（`python3 scripts/package_skill.py --check` 可校验），解压到 skills 目录效果相同。
 
 装好后说"练雅思口语""我要练机场值机场景""练 Part 3""纠正我这句"即触发。
 

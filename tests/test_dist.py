@@ -26,11 +26,23 @@ class DistTest(unittest.TestCase):
         self.assertIn("references/activation_deck.json", names)
         self.assertFalse(any(n.startswith(("tests/", ".github/", "dist/")) for n in names))
 
-    def test_zip_is_reproducible(self):
-        """同样内容重复打包，SHA256 不变。"""
-        before = ps.digest(ps.DIST)
-        ps.build(ps.DIST)
-        self.assertEqual(before, ps.digest(ps.DIST))
+    def test_rebuild_is_content_stable(self):
+        """同样内容重复打包，条目顺序与各条目内容不变（zip 字节流随 zlib 版本变化，只比内容）。"""
+        import tempfile
+        from pathlib import Path
+
+        def snapshot(path):
+            with zipfile.ZipFile(path) as z:
+                return [(i.filename, z.read(i.filename)) for i in z.infolist()]
+
+        before = snapshot(ps.DIST)
+        with tempfile.TemporaryDirectory() as tmp:
+            other = Path(tmp) / "rebuild.zip"
+            ps.build(other)
+            after = snapshot(other)
+        self.assertEqual([n for n, _ in before], [n for n, _ in after])
+        for (n1, b1), (n2, b2) in zip(before, after):
+            self.assertEqual(b1, b2, n1)
 
 
 if __name__ == "__main__":
