@@ -69,13 +69,6 @@ npx skills add Miluoso/scene-speaking-coach --skill scene-speaking-coach
 
 装好后说"练雅思口语""我要练机场值机场景""练 Part 3""纠正我这句"即触发。
 
-## 元宝
-
-元宝不支持直接导入本地 `SKILL.md` 文件夹，两条路径：
-
-1. **指令版（未实测）**：把 `assets/yuanbao-agent-prompt.md` 粘进元宝"专属智能体"的设定描述。本仓库只提供文本，未在元宝客户端做过验证，脚本与卡库用不上。
-2. **Skill 包上架**：走元宝开放平台，需企业资质认证。仓库结构可直接作为上传包，入口为 `SKILL.md`。
-
 ## 与作品一的关系
 
 两个独立作品，不共享代码、不互相引用界面，仅以 CSV 单向对接，且导入导出需人工触发：
@@ -127,10 +120,7 @@ scene-speaking-coach/
 │   └── package_skill.py              打包 dist 并做一致性校验
 ├── tests/                            unittest：卡库、抽卡、CSV、题库、dist 一致性
 ├── .github/workflows/tests.yml       CI：Python 3.9 / 3.11 / 3.12
-└── assets/
-    └── yuanbao-agent-prompt.md       元宝专属智能体设定文本
-
-dist/scene-speaking-coach.zip         与仓库文件逐字节一致的打包
+└── dist/scene-speaking-coach.zip     与仓库文件内容逐字节一致的打包
 ```
 
 ## 校验
@@ -151,13 +141,13 @@ CI 在三个 Python 版本上跑同一套测试，并冒烟全部脚本命令。
 - 不做零基础启蒙，不替代真人，不做考试分数认证。
 - 1 / 3 / 7 天延时复现依赖宿主定时任务，Skill 自身不能主动推送。
 - `describe` 场景只有 14 张卡，词库不覆盖该话题，激活靠话题而非数量。
-- 元宝指令版未在客户端实测，仅提供文本。
 
 ## 版本记录
 
+- **v1.3.1**：删除不属于 Skill 形态的附属指令文本与相关渠道说明，`references/research.md` 同步去掉对应条目；dist 重打包，文件数 25 → 24。
 - **v1.3.0**：卡库扩容与 Part 3 观点层。新增 Word Atlas 场景卡库（5474 张，CC BY 4.0，场景标签覆盖率 7.5% → 83.1%）；新增 Part 3 题库与话题索引（1351 题 / 233 话题，按提问形式分 part3 / part1 / unsure 三层，默认只抽 part3）、原创观点角度框架、`draw_part3.py`；`build_activation_deck.py` 默认源路径由写死的 v8 绝对路径改为 v9 相对定位并给出缺失提示；`retrieve_cards.py` 增加场景校验、`--n` 上限、`--no-atlas`、`--list-scenes`；`export_reviewlog.py` 对未知类别告警并自动创建输出目录；新增 40 项 unittest 与 CI。
 - **v1.2.1**：新增 `references/speaking-elements.md`，把 78 条市面元素中属口语陪练范畴的部分逐条落到现状与处置。`SKILL.md` 必读表、本文件结构树各增加一行指向该文件，工作流逻辑不变。
-- **v1.2.0**：雅思真题表达纳入正式激活来源。每个场景桶按三本笔记轮转排列，扩充雅思 Part 2 / Part 3 场景关键词；`retrieve_cards.py` 增加 `--book 雅思真题拓展词组` 定向抽取；元宝埋点词表改为雅思优先。当前雅思书目中已打场景标签 32 张（旅行 7 / 面试 3 / 日常 4 / Part 3 13 / Part 2 5）。
+- **v1.2.0**：雅思真题表达纳入正式激活来源。每个场景桶按三本笔记轮转排列，扩充雅思 Part 2 / Part 3 场景关键词；`retrieve_cards.py` 增加 `--book 雅思真题拓展词组` 定向抽取。当前雅思书目中已打场景标签 32 张（旅行 7 / 面试 3 / 日常 4 / Part 3 13 / Part 2 5）。
 - **v1.1.0**：加入固定表达主动激活闭环（`activation.md` + 卡库 + 建库与抽卡脚本）。
 - **v1.0.0**：场景开局、对话内纠错、表达升级、听不懂救援、复习日志导出五项主干。
 

@@ -18,7 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist" / "scene-speaking-coach.zip"
 INCLUDE_FILES = ["SKILL.md", "README.md", "LICENSE", "THIRD_PARTY_NOTICES.md"]
-INCLUDE_DIRS = ["references", "scripts", "assets"]
+INCLUDE_DIRS = ["references", "scripts"]
 EXCLUDE_NAMES = {"__pycache__", ".DS_Store", "Thumbs.db"}
 EXCLUDE_SUFFIX = {".pyc", ".pyo"}
 FIXED_TIME = (2026, 1, 1, 0, 0, 0)
