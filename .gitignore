@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 脚本运行产物
+reviewlog.csv
+review*.csv
+*.log
+
+.DS_Store
+Thumbs.db
