@@ -1,7 +1,7 @@
 ---
 name: scene-speaking-coach
 description: 场景化英语口语陪练。当用户想练英语口语、备考雅思口语、模拟真实场景对话、纠正口语错误、升级地道表达、听不懂时求助，或想把笔记短语在场景中激活时，使用本 Skill。它先发布一个带角色与任务的场景，而不是让用户自己想话题；在对话中做显性纠错并引导重说、给出地道替换与语域标注、提供听不懂救援话术；每轮结束产出可导入「雅思遗忘体检」的复习日志。触发词：练口语、口语陪练、英语对话、雅思口语、Part 1/2/3、纠正发音语法、地道表达、听不懂、情景对话、role play。
-version: 1.2.1
+version: 1.3.0
 author: Miluoso
 license: MIT
 ---
@@ -27,6 +27,7 @@ license: MIT
 | 想要地道表达、语域 | `references/upgrade.md` |
 | 听不懂、求助、降速 | `references/rescue.md` |
 | 笔记固定表达激活（核心机制） | `references/activation.md` |
+| Part 3 抽题、观点角度与论证框架 | `references/part3-angle-framework.md` |
 | 笔记短语导出复习、CSV 格式 | `references/note-activation.md` |
 | 研究依据、来源、数据口径 | `references/research.md` |
 | 口语专属元素、发音/评分能力边界的元素级出处 | `references/speaking-elements.md` |
@@ -80,6 +81,17 @@ user_id,item_id,gap_days,outcome,category
 ### 5. 延时复现（可选）
 
 若宿主支持定时任务，在 1 / 3 / 7 天后用同场景的变体问题复现关键语块，标记用户是否真正激活。本 Skill 自身不能主动推送，需宿主能力。
+
+## Part 3 观点陪练（part3-drill 模式）
+
+用户说"练 Part 3""练观点""给我一道社会题"时走这条路径。它与主工作流的区别是：题目由题库抽，思路由原创角度框架给，词汇仍走主动激活。
+
+1. **抽题**：`scripts/draw_part3.py --random --n 1`（或 `--topic technology`）。脚本默认只抽 tier=part3 的抽象讨论题，把个人化事实提问（tier=part1）排除在外；题目库 1351 题中 272 题为 Part 3 式提问。抽不到就换 seed。
+2. **给角度**：按返回的 `direction` 去 `references/part3-angle-framework.md` 找对应方向，给 2–3 个中文角度提示 + 一个论证套路，不替用户把答案说完。
+3. **落到表达**：用 `scripts/retrieve_cards.py --scene cambridge_part3 --topic <topic>` 取该话题的 Word Atlas 搭配，埋进对话让用户用出来，机制同主工作流第 2 步的主动激活。
+4. **收尾**：错误清单与激活进度按主工作流第 4 步导出 CSV。
+
+红线：不引用、不背诵任何第三方范文的英文句子或加粗表达；角度只来自 `part3-angle-framework.md`；搭配只来自 `activation_deck_atlas.json` 或作品一三本笔记。
 
 ## 能力边界（如实说明，不要夸大）
 

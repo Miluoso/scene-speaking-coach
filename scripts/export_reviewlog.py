@@ -19,6 +19,7 @@ import argparse
 import csv
 import json
 import sys
+from pathlib import Path
 
 FIELDS = ["user_id", "item_id", "gap_days", "outcome", "category"]
 VALID_CATS = {
@@ -47,6 +48,7 @@ def load(path):
 def normalize(rows, user_id):
     out = []
     seen = set()
+    unknown = []
     for i, r in enumerate(rows):
         item_id = int(r.get("item_id", i))
         if item_id in seen:
@@ -54,7 +56,8 @@ def normalize(rows, user_id):
         seen.add(item_id)
         cat = str(r.get("category", "transfer")).strip()
         if cat not in VALID_CATS:
-            # 未知类别统一归 transfer，避免作品一导入时出错
+            # 未知类别统一归 transfer，避免作品一导入时出错；但要点名，不静默吞掉
+            unknown.append((item_id, cat))
             cat = "transfer"
         outcome = 1 if int(r.get("outcome", 0)) else 0
         out.append({
@@ -64,11 +67,19 @@ def normalize(rows, user_id):
             "outcome": outcome,
             "category": cat,
         })
+    if unknown:
+        detail = "、".join(f"item {i}: {c}" for i, c in unknown[:10])
+        more = f"（另有 {len(unknown) - 10} 条）" if len(unknown) > 10 else ""
+        print(f"[warn] 未识别的 category 已按 transfer 导出：{detail}{more}", file=sys.stderr)
+        print(f"[warn] 可选类别：{', '.join(sorted(VALID_CATS))}", file=sys.stderr)
     return out
 
 
 def write_csv(rows, path):
-    with open(path, "w", newline="", encoding="utf-8") as f:
+    p = Path(path)
+    if p.parent and not p.parent.exists():
+        p.parent.mkdir(parents=True, exist_ok=True)
+    with open(p, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=FIELDS)
         w.writeheader()
         w.writerows(rows)

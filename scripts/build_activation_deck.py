@@ -5,8 +5,11 @@
 属于「认得但用不出来」的被动词汇。本脚本给每条补一层「触发语境壳」：
 场景标签 + 一句中文触发提示，让它变成对话里可被主动弹出的提取练习入口。
 
-输入：作品一 assets/app_v8_source.html 里的 BANK / PHRASES / CET6 / IELTSX 数组
+输入：作品一 assets/app_v9_source.html 里的 BANK / PHRASES / CET6 / IELTSX 数组
+     （v9 起四个数组才齐全；v8 只有 BANK，用它建库会直接报「未找到数组 PHRASES」）
 输出：references/activation_deck.json（按场景分组，供对话时按当前场景抽卡）
+
+源文件不在本仓库内，需用 --source 指定，或放在与本仓库同级的 ielts-forgetting-kt 目录下。
 
 不接额外小模型：场景归类用关键词规则，低置信度进 general，标出来由用户在对话里纠正。
 方向单向：读作品一的数据快照，不写回。作品一代码与界面零改动。
@@ -182,15 +185,52 @@ def build(source_html: str):
     return {"meta": meta, "deck": deck}
 
 
+def resolve_source(explicit: str) -> Path:
+    """定位作品一的 v9 源文件。
+
+    不写死绝对路径：先看 --source，再按同级仓库约定找，最后报错并给出解决办法。
+    """
+    if explicit:
+        p = Path(explicit).expanduser()
+        if not p.is_file():
+            raise SystemExit(f"--source 指向的文件不存在: {p}")
+        return p
+
+    here = Path(__file__).resolve().parent.parent
+    candidates = [
+        here.parent / "ielts-forgetting-kt" / "assets" / "app_v9_source.html",
+        here / "assets" / "app_v9_source.html",
+    ]
+    for c in candidates:
+        if c.is_file():
+            return c
+    raise SystemExit(
+        "找不到作品一源文件 app_v9_source.html。请从 "
+        "https://github.com/Miluoso/ielts-forgetting-kt 取 assets/app_v9_source.html，"
+        "用 --source 指定路径，或把该仓库放在本仓库同级目录。\n已尝试：\n  "
+        + "\n  ".join(str(c) for c in candidates)
+    )
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--source", default="/workspace/ielts-forgetting-kt/assets/app_v8_source.html")
-    ap.add_argument("--out", default="/workspace/scene-speaking-coach/references/activation_deck.json")
+    ap.add_argument("--source", default="", help="作品一 assets/app_v9_source.html 路径")
+    ap.add_argument(
+        "--out",
+        default=str(Path(__file__).resolve().parent.parent / "references" / "activation_deck.json"),
+        help="输出卡库路径，默认写到本仓库 references/activation_deck.json",
+    )
     a = ap.parse_args()
-    html = Path(a.source).read_text(encoding="utf-8")
+    src = resolve_source(a.source)
+    html = src.read_text(encoding="utf-8")
     data = build(html)
-    Path(a.out).write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
-    print("卡库已生成:", a.out)
+    out = Path(a.out)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    # newline="\n"：固定换行符，避免在 Windows 上重建出 CRLF 版本导致 git 全量 diff
+    with open(out, "w", encoding="utf-8", newline="\n") as f:
+        f.write(json.dumps(data, ensure_ascii=False, indent=1))
+    print("源文件:", src)
+    print("卡库已生成:", out)
     print(json.dumps(data["meta"]["stats"], ensure_ascii=False, indent=2))
 
 

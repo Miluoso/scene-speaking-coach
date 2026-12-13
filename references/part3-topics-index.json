@@ -1,0 +1,934 @@
+{
+ "furniture": {
+  "scene": "cambridge_part3",
+  "n": 4
+ },
+ "shopping": {
+  "scene": "cambridge_part3",
+  "n": 3
+ },
+ "picnic": {
+  "scene": "cambridge_part3",
+  "n": 4
+ },
+ "recycling": {
+  "scene": "cambridge_part3",
+  "n": 4
+ },
+ "sports": {
+  "scene": "cambridge_part3",
+  "n": 4
+ },
+ "texting": {
+  "scene": "cambridge_part3",
+  "n": 4
+ },
+ "weekends": {
+  "scene": "cambridge_part3",
+  "n": 4
+ },
+ "hurrying-&-rushing": {
+  "scene": "cambridge_part3",
+  "n": 4
+ },
+ "behavior": {
+  "scene": "cambridge_part3",
+  "n": 4
+ },
+ "decision": {
+  "scene": "cambridge_part3",
+  "n": 4
+ },
+ "music": {
+  "scene": "cambridge_part3",
+  "n": 4
+ },
+ "songs-&-memorising": {
+  "scene": "cambridge_part3",
+  "n": 4
+ },
+ "memory": {
+  "scene": "cambridge_part3",
+  "n": 4
+ },
+ "weather": {
+  "scene": "cambridge_part3",
+  "n": 5
+ },
+ "jokes-&-comedy": {
+  "scene": "cambridge_part3",
+  "n": 4
+ },
+ "going-abroad": {
+  "scene": "cambridge_part3",
+  "n": 4
+ },
+ "jobs": {
+  "scene": "interview",
+  "n": 4
+ },
+ "prizes-&-awards": {
+  "scene": "cambridge_part3",
+  "n": 4
+ },
+ "parenting": {
+  "scene": "cambridge_part3",
+  "n": 4
+ },
+ "languages": {
+  "scene": "cambridge_part3",
+  "n": 4
+ },
+ "money-&-expensive-things": {
+  "scene": "cambridge_part3",
+  "n": 4
+ },
+ "feeling-&-emotion": {
+  "scene": "cambridge_part3",
+  "n": 4
+ },
+ "conversation": {
+  "scene": "cambridge_part3",
+  "n": 4
+ },
+ "intelligence": {
+  "scene": "cambridge_part3",
+  "n": 4
+ },
+ "science": {
+  "scene": "cambridge_part3",
+  "n": 4
+ },
+ "reading-&-books": {
+  "scene": "cambridge_part3",
+  "n": 4
+ },
+ "news": {
+  "scene": "cambridge_part3",
+  "n": 4
+ },
+ "relationship": {
+  "scene": "cambridge_part3",
+  "n": 2
+ },
+ "technology": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "environment": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "food": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "animals": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "films": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "television": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "photography": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "neighbours": {
+  "scene": "describe",
+  "n": 6
+ },
+ "public-transport": {
+  "scene": "travel",
+  "n": 6
+ },
+ "daily-routine": {
+  "scene": "cambridge_part3",
+  "n": 7
+ },
+ "hometown": {
+  "scene": "travel",
+  "n": 7
+ },
+ "accommodation": {
+  "scene": "cambridge_part3",
+  "n": 7
+ },
+ "birthdays": {
+  "scene": "cambridge_part3",
+  "n": 7
+ },
+ "advertising": {
+  "scene": "cambridge_part3",
+  "n": 7
+ },
+ "clothes": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "cooking": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "walking": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "singing": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "swimming": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "cycling": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "handwriting": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "mirrors": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "dreams": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "rain": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "stars": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "trees": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "tea-&-coffee": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "watches": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "jewellery": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "bags": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "snacks": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "noise": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "flowers": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "museums": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "staying-up-late": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "concentration": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "colours": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "names": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "borrowing-things": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "public-holidays": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "maps": {
+  "scene": "travel",
+  "n": 6
+ },
+ "fixing-things": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "shoes": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "mornings": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "evenings": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "library": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "hats": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "history": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "happiness": {
+  "scene": "describe",
+  "n": 6
+ },
+ "relaxation": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "plans": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "geography": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "insects": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "birds": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "sharing": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "clouds": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "magazines": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "pens-&-pencils": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "art": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "seaside": {
+  "scene": "travel",
+  "n": 6
+ },
+ "scenery": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "gifts": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "hobby": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "plants": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "rules": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "buildings": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "crowded-places": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "cars": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "websites": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "parks": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "tidiness": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "teachers": {
+  "scene": "describe",
+  "n": 6
+ },
+ "social-media": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "headphones": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "sports-programs": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "sport-team": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "childhood-activities": {
+  "scene": "cambridge_part3",
+  "n": 12
+ },
+ "life-stages": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "spare-time": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "the-area-you-live-in": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "the-city-you-live-in": {
+  "scene": "travel",
+  "n": 6
+ },
+ "views": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "dream-and-ambition": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "going-out": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "typing": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "public-places": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "older-people": {
+  "scene": "describe",
+  "n": 6
+ },
+ "doing-something-well": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "growing-vegetables-&-fruits": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "taking-a-break": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "chatting": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "friends": {
+  "scene": "describe",
+  "n": 6
+ },
+ "days-off": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "keys": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "mobile-phone": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "old-buildings": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "happy-things": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "cash": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "apps": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "health": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "politeness": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "education": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "sugar": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "nature": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "numbers": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "confidence": {
+  "scene": "describe",
+  "n": 6
+ },
+ "dictionaries": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "online-learning": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "broken-promises": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "computers": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "challenges": {
+  "scene": "interview",
+  "n": 6
+ },
+ "carrying-things": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "noisy-and-quiet-places": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "small-businesses": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "wallets": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "ice-cream": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "study-and-work": {
+  "scene": "interview",
+  "n": 6
+ },
+ "losing-things": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "travel-and-holidays": {
+  "scene": "travel",
+  "n": 6
+ },
+ "staying-with-friends": {
+  "scene": "describe",
+  "n": 6
+ },
+ "pets": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "family": {
+  "scene": "describe",
+  "n": 6
+ },
+ "festivals": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "exercise": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "learning-new-skills": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "teamwork": {
+  "scene": "interview",
+  "n": 6
+ },
+ "concerts": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "internet": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "seasons": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "sleep": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "hair": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "restaurants": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "collecting-things": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "patience": {
+  "scene": "describe",
+  "n": 6
+ },
+ "dancing": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "flying": {
+  "scene": "travel",
+  "n": 6
+ },
+ "punctuality": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "theatre": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "stress": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "smiling": {
+  "scene": "describe",
+  "n": 6
+ },
+ "video-games": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "gardening": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "volunteering": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "breakfast": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "podcasts": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "exams": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "fast-food": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "chocolate": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "camping": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "hotels": {
+  "scene": "travel",
+  "n": 6
+ },
+ "traffic": {
+  "scene": "travel",
+  "n": 6
+ },
+ "homework": {
+  "scene": "interview",
+  "n": 6
+ },
+ "coffee-shops": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "celebrities": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "supermarkets": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "emails-and-letters": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "parties": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "radio": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "school-subjects": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "souvenirs": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "markets": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "baking": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "competition": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "weddings": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "diet": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "yoga": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "alcohol": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "perfume": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "public-speaking": {
+  "scene": "interview",
+  "n": 6
+ },
+ "procrastination": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "running": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "loneliness": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "personality": {
+  "scene": "describe",
+  "n": 6
+ },
+ "drawing": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "board-games": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "countryside": {
+  "scene": "travel",
+  "n": 6
+ },
+ "motivation": {
+  "scene": "interview",
+  "n": 6
+ },
+ "luck": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "sky": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "water": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "mountains": {
+  "scene": "travel",
+  "n": 6
+ },
+ "sunglasses": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "umbrellas": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "fishing": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "toys": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "housework": {
+  "scene": "interview",
+  "n": 6
+ },
+ "snow": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "writing": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "honesty": {
+  "scene": "describe",
+  "n": 6
+ },
+ "robots": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "hiking": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "fashion": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "brands": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "change": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "helping": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "newspapers": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "lunch": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "dinner": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "river": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "island": {
+  "scene": "travel",
+  "n": 6
+ },
+ "moon": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "sunrise": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "age": {
+  "scene": "cambridge_part3",
+  "n": 6
+ },
+ "respect": {
+  "scene": "describe",
+  "n": 6
+ },
+ "kindness": {
+  "scene": "describe",
+  "n": 6
+ }
+}

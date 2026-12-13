@@ -1,0 +1,31 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  unittest:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.9", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: 卡库与题库数据校验（含脚本冒烟）
+        run: python -m unittest discover -s tests -t tests -v
+      - name: 脚本命令冒烟
+        run: |
+          python scripts/retrieve_cards.py --list-scenes
+          python scripts/retrieve_cards.py --scene travel --n 3
+          python scripts/draw_part3.py --random --n 1 --seed 1
+          python scripts/export_reviewlog.py --demo --out /tmp/reviewlog.csv
+          python scripts/build_activation_deck.py --help > /dev/null
+          python scripts/merge_atlas.py --help > /dev/null
