@@ -1,4 +1,4 @@
-﻿# 场景化英语口语陪练 Skill
+# 场景化英语口语陪练 Skill
 
 标准 Agent Skill：把文件夹装进支持 `SKILL.md` 的客户端，AI 按场景开场、在对话内纠错、给地道表达替换、听不懂时降级救援，并把笔记里的固定表达与 Word Atlas 话题搭配在对话中逼出来用；需要练雅思 Part 3 时另有抽题 + 观点角度的一条路径。与「雅思遗忘体检」相互独立，仅以一份 CSV 数据格式对接。
 
@@ -109,6 +109,8 @@ scene-speaking-coach/
 ├── SKILL.md                          主入口：触发条件、工作流、part3-drill、能力边界
 ├── README.md                         本文件
 ├── LICENSE                           MIT
+├── PRIVACY.md                        数据流向、落盘文件、分享前处理、完整性校验
+├── SHA256SUMS                        发布文件哈希清单（make_checksums.py 生成）
 ├── THIRD_PARTY_NOTICES.md            第三方素材来源、许可与改动记录
 ├── references/
 │   ├── scenes.md                     场景库（五场景 + 难度分级 + 自建场景）
@@ -143,11 +145,19 @@ scene-speaking-coach/
 ## 校验
 
 ```bash
-python3 -m unittest discover -s tests -t tests -v    # 68 个测试
-python3 scripts/package_skill.py --check             # dist 与仓库一致性
+python3 -m unittest discover -s tests -t tests -v    # 80 个测试
+python3 scripts/build_full_deck.py --check           # 全量卡库与源卡库一致
+python3 scripts/package_skill.py --check             # dist 与仓库一致
+python3 scripts/make_checksums.py --check            # SHA256SUMS 与发布文件一致
 ```
 
 CI 在三个 Python 版本上跑同一套测试，并冒烟全部脚本命令。
+
+## 隐私
+
+纯本地运行：脚本不发网络请求、不写浏览器存储、不含 telemetry（`tests/test_privacy.py` 对 `scripts/` 做 AST 检查，出现 socket / urllib / requests / http 等模块即失败）。导出的 `reviewlog.csv` 只有 `user_id,item_id,gap_days,outcome,category` 五列，`export_reviewlog.py` 的 `normalize()` 会丢掉 `origin` / `correct` 等你说的原句；`user_id` 默认数字 0，不采集身份信息。
+
+`review.json` 本身含口语原文，分享或上传前请按 [`PRIVACY.md`](PRIVACY.md) 处理。发布文件的哈希见 `SHA256SUMS`，可用 `sha256sum -c SHA256SUMS` 核对。
 
 ## 能力边界
 
@@ -163,6 +173,7 @@ CI 在三个 Python 版本上跑同一套测试，并冒烟全部脚本命令。
 
 ## 版本记录
 
+- **v1.4.1**：隐私条款成文并加测试守护。新增 `PRIVACY.md`（数据流向、三类落盘文件、分享前处理、完整性校验）；`tests/test_privacy.py` 断言导出 CSV 表头恒为五列元数据、样例口语原文不出现在导出文件、多余原文字段被丢弃，并对 `scripts/` 做 AST 检查确保无网络模块；新增 `scripts/make_checksums.py` 与 `SHA256SUMS`（覆盖发布文件与 dist 包哈希，CI 校验同步）；测试 68 → 80 项。
 - **v1.4.0**：修复标签与检索链路。`describe` 桶原来 14 张全是"影响/惊讶/特征"类抽象表达，现改为只按外貌、材质、气味、性格关键词打标（笔记侧 7 张），并由 Word Atlas 补 136 张搭配，`describe` 合计 143 张；`draw_part3.py` 改为输出 `atlas_topic` 并用 `--atlas-topic` 精确过滤（原 `--topic` 文本匹配在 233 个话题中仅 39.9% 命中）；新增 `build_full_deck.py` 固化全量卡库，纯文本宿主回退路径的卡量从十几张升到与脚本路径一致；新增可选激活状态文件（`record_activation.py` + `retrieve_cards.py --state`）；`retrieve_cards.py` 增 `--strict-topic` 告警与 `--atlas-topic`；README 补各场景卡数与来源明细、Part 3 题库口径、客户端模型依赖说明；测试 45 → 68 项。
 - **v1.3.1**：删除不属于 Skill 形态的附属指令文本与相关渠道说明，`references/research.md` 同步去掉对应条目；dist 重打包，文件数 25 → 24。
 - **v1.3.0**：卡库扩容与 Part 3 观点层。新增 Word Atlas 场景卡库（5474 张，CC BY 4.0，场景标签覆盖率 7.5% → 83.1%）；新增 Part 3 题库与话题索引（1351 题 / 233 话题，按提问形式分 part3 / part1 / unsure 三层，默认只抽 part3）、原创观点角度框架、`draw_part3.py`；`build_activation_deck.py` 默认源路径由写死的 v8 绝对路径改为 v9 相对定位并给出缺失提示；`retrieve_cards.py` 增加场景校验、`--n` 上限、`--no-atlas`、`--list-scenes`；`export_reviewlog.py` 对未知类别告警并自动创建输出目录；新增 40 项 unittest 与 CI。
