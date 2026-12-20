@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""把作品一「雅思遗忘体检」的四本笔记编译成口语激活卡库。
+"""把作品一「雅思遗忘体检」的三本笔记编译成口语激活卡库。
 
 背景：作品一里 PHRASES/CET6/IELTSX 三本只有英文短语+中文释义，没有语境，
 属于「认得但用不出来」的被动词汇。本脚本给每条补一层「触发语境壳」：
 场景标签 + 一句中文触发提示，让它变成对话里可被主动弹出的提取练习入口。
 
-输入：作品一 assets/app_v9_source.html 里的 BANK / PHRASES / CET6 / IELTSX 数组
-     （v9 起四个数组才齐全；v8 只有 BANK，用它建库会直接报「未找到数组 PHRASES」）
+输入：作品一 assets/app_v9_source.html 里的 PHRASES / CET6 / IELTSX 三个数组
+     （v9 起齐全；v8 只有 BANK，用它建库会直接报「未找到数组 PHRASES」）
 输出：references/activation_deck.json（按场景分组，供对话时按当前场景抽卡）
 
 源文件不在本仓库内，需用 --source 指定，或放在与本仓库同级的 ielts-forgetting-kt 目录下。

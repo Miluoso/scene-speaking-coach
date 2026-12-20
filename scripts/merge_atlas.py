@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """把 Word Atlas 词库（CC BY 4.0）编译成带场景标签的激活卡，与作品一的卡库并存。
 
-背景：作品一的三本笔记只有英文 + 中文释义，1128/1220 张卡没有场景标签，落进 general 桶，
-场景化覆盖率只有 7.5%。Word Atlas 自带 19 个话题分类与 CEFR 分级，能直接补场景标签。
+背景：作品一的三本笔记只有英文 + 中文释义，1129/1220 张卡没有场景标签，落进 general 桶，
+场景化覆盖率只有 7.5%（91/1220）。Word Atlas 自带 19 个话题分类与 CEFR 分级，能直接补场景标签。
 
-做法：只取 B1–C2 且带搭配（col）的词条，按话题映射到本 Skill 的四个场景，
-每词取 N 个搭配转成一张卡（en = 搭配英文，cn = 搭配中文），与现有卡库按 en 去重。
-describe（人物/物品描述）在 Word Atlas 话题体系里没有对应分类，保持原有卡片不扩容。
+做法：只取 B1–C2 且带搭配（col）的词条，按话题映射到本 Skill 的四个场景
+（travel / interview / daily / cambridge_part3），每词取 N 个搭配转成一张卡
+（en = 搭配英文，cn = 搭配中文），与现有卡库按 en 去重。
+describe（人物/物品描述）在 Word Atlas 话题体系里没有对应分类，改由 DESCRIBE_PATTERNS
+按外观、材质、气味、性格等关键词从搭配里挑选（上限 describe_cap=150），本次得到 136 张。
 
 输入：Word Atlas data/word-atlas.json（https://github.com/designfuchen/word-atlas）
 输出：references/activation_deck_atlas.json（不覆盖 activation_deck.json）
@@ -19,7 +21,7 @@ import json
 import re
 from pathlib import Path
 
-# Word Atlas 的 19 个话题 → 本 Skill 的场景。describe 无对应话题，保持不扩容。
+# Word Atlas 的 19 个话题 → 本 Skill 的四个场景。describe 无对应话题，按下方关键词规则单独挑选。
 TOPIC_SCENE = {
     "travel": "travel",
     "city": "travel",
@@ -158,7 +160,8 @@ def build(atlas: list, base_deck: dict, per_word: int, levels=LEVELS, describe_c
 
     meta = {
         "note": "场景标签来自 Word Atlas 的 topic 字段（非关键词规则），conf 固定为 topic。"
-                "describe 场景无对应话题，沿用 activation_deck.json 的原卡。",
+                "describe 场景无对应话题，按外观、材质、气味、性格等关键词从搭配里挑出，"
+                f"上限 {describe_cap}，本次 {stats['describe_from_atlas']} 张。",
         "scenes": SCENE_LABEL,
         "source": SOURCE_NOTE,
         "params": {"per_word": per_word, "levels": list(levels), "book": BOOK},

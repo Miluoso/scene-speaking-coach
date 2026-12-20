@@ -7,7 +7,7 @@
 通用 AI 能陪聊，但开场无锚点、说错不纠或只纠文字、给不出更地道的说法；付费口语 App 体系完整，年费数百至上千元（二手参考，未做一手比价，依据见 `references/research.md`）。本 Skill 覆盖中间这一段：
 
 - **场景开局**：开场发布场景名与领域、双方角色、一句 Can-Do 目标、3 个关键语块，不以"今天想聊什么"开场。
-- **固定表达主动激活**（核心机制）：卡库 6694 张，其中 5566 张带场景标签（83.1%），对话走到卡的触发时机时主动铺情境，用户先提取、说不出再逐级提示，同一表达跨两个话题都用对才算激活。
+- **固定表达主动激活**（核心机制）：卡库 6694 张，其中 5565 张带场景标签（83.1%），对话走到卡的触发时机时主动铺情境，用户先提取、说不出再逐级提示，同一表达跨两个话题都用对才算激活。
 - **Part 3 观点陪练**：从 1351 题的题库抽抽象讨论题，用原创角度框架给论证方向，再用命中话题的搭配落到英文表达。
 - **对话内纠错**：给正确说法 + 一句理由 + 引导重说，只纠影响理解的错误。
 - **表达升级**：给地道语块替换 + 语域标注（正式 / 中性 / 随意）+ 例句。
@@ -22,8 +22,8 @@
 
 | 来源 | 张数 | 场景标签 | 说明 |
 |---|---|---|---|
-| 作品一三本笔记（`activation_deck.json`） | 1220 | 98（8.0%） | 英语重点短语 149 / 六级真题核心词组 798 / 雅思真题拓展词组 273，其余落 general 桶 |
-| Word Atlas 搭配（`activation_deck_atlas.json`） | 5474 | 5474（100%） | CC BY 4.0，CEFR B1–C2 且带搭配的词条，按 19 个话题归入五个场景 |
+| 作品一三本笔记（`activation_deck.json`） | 1220 | 91（7.5%） | 英语重点短语 149 / 六级真题核心词组 798 / 雅思真题拓展词组 273，其余落 general 桶 |
+| Word Atlas 搭配（`activation_deck_atlas.json`） | 5474 | 5474（100%） | CC BY 4.0，CEFR B1–C2 且带搭配的词条；按 19 个话题归入 4 个场景（travel / interview / daily / cambridge_part3），另按外观、材质、气味、性格关键词挑出 136 张归入 describe |
 | 合计（`activation_deck_full.json`） | 6694 | 5565（83.1%） | 按 en 去重，两份卡库零重复 |
 
 合并后按场景的卡量与来源：
@@ -34,7 +34,7 @@
 | daily | 1796 | Word Atlas 1781 + 笔记 15 | 充足 |
 | interview | 364 | Word Atlas 353 + 笔记 11 | 够用 |
 | travel | 292 | Word Atlas 277 + 笔记 15 | 够用 |
-| describe | 143 | Word Atlas 136 + 笔记 7 | 偏薄：Word Atlas 没有"人物/物品描述"分类，按外观、材质、气味、性格关键词挑出 136 张搭配补入，取卡不足 14 张时由 general 兜底 |
+| describe | 143 | Word Atlas 136 + 笔记 7 | 偏薄：Word Atlas 没有"人物/物品描述"分类，按外观、材质、气味、性格关键词挑出 136 张搭配补入；请求张数超过本桶卡量时由 general 兜底 |
 | general | 1129 | 全部来自笔记 | 无场景标签的通用表达，各场景兜底 |
 
 场景标签覆盖率 83.1% 是"打标率"，不等于每个场景都均衡：`describe` 与 `travel` 的实际可用卡量明显少于 `cambridge_part3`，上表按场景列出真实数字。
@@ -136,8 +136,9 @@ scene-speaking-coach/
 │   ├── prepare_part3.py              第三方题库 → 带 tier 与 atlas_topic 的题面数据
 │   ├── draw_part3.py                 按话题抽 Part 3 题
 │   ├── export_reviewlog.py           导出作品一可导入 CSV
-│   └── package_skill.py              打包 dist 并做一致性校验
-├── tests/                            unittest：卡库、抽卡、CSV、题库、dist 一致性
+│   ├── package_skill.py              打包 dist 并做一致性校验
+│   └── make_checksums.py             生成并校验 SHA256SUMS
+├── tests/                            unittest：卡库、抽卡、状态机、CSV、题库、dist、隐私、哈希清单、文档口径
 ├── .github/workflows/tests.yml       CI：Python 3.9 / 3.11 / 3.12
 └── dist/scene-speaking-coach.zip     与仓库文件内容逐字节一致的打包
 ```
@@ -145,7 +146,7 @@ scene-speaking-coach/
 ## 校验
 
 ```bash
-python3 -m unittest discover -s tests -t tests -v    # 80 个测试
+python3 -m unittest discover -s tests -t tests -v    # 87 个测试
 python3 scripts/build_full_deck.py --check           # 全量卡库与源卡库一致
 python3 scripts/package_skill.py --check             # dist 与仓库一致
 python3 scripts/make_checksums.py --check            # SHA256SUMS 与发布文件一致
@@ -173,6 +174,7 @@ CI 在三个 Python 版本上跑同一套测试，并冒烟全部脚本命令。
 
 ## 版本记录
 
+- **v1.4.2**：全仓口径核对。README 修正笔记侧场景标签数与全量场景标签数（91 张 / 7.5%、5565 张 / 83.1%）；`SKILL.md` 与 `part3-angle-framework.md` 的取卡示例由 `--topic` 改为 `--atlas-topic`（配抽题返回的 `atlas_scene`）；`merge_atlas.py` 文档与 `activation_deck_atlas.json` 的 `meta.note` 更新为 describe 由关键词挑出 136 张；`PRIVACY.md` 补状态文件字段，`THIRD_PARTY_NOTICES.md` 补 describe 来源；`references/scenes.md` 新增五场景与卡库 scene id 对照表，`references/activation.md` 补卡字段 `conf` 并标明 1235 条去重后为 1220 张卡；`package_skill.py` 将 `PRIVACY.md` 打入 dist（29 个文件）；新增 `tests/test_docs.py` 锁定文档数字与卡库/题库统计一致；测试 80 → 87 项。
 - **v1.4.1**：隐私条款成文并加测试守护。新增 `PRIVACY.md`（数据流向、三类落盘文件、分享前处理、完整性校验）；`tests/test_privacy.py` 断言导出 CSV 表头恒为五列元数据、样例口语原文不出现在导出文件、多余原文字段被丢弃，并对 `scripts/` 做 AST 检查确保无网络模块；新增 `scripts/make_checksums.py` 与 `SHA256SUMS`（覆盖发布文件与 dist 包哈希，CI 校验同步）；测试 68 → 80 项。
 - **v1.4.0**：修复标签与检索链路。`describe` 桶原来 14 张全是"影响/惊讶/特征"类抽象表达，现改为只按外貌、材质、气味、性格关键词打标（笔记侧 7 张），并由 Word Atlas 补 136 张搭配，`describe` 合计 143 张；`draw_part3.py` 改为输出 `atlas_topic` 并用 `--atlas-topic` 精确过滤（原 `--topic` 文本匹配在 233 个话题中仅 39.9% 命中）；新增 `build_full_deck.py` 固化全量卡库，纯文本宿主回退路径的卡量从十几张升到与脚本路径一致；新增可选激活状态文件（`record_activation.py` + `retrieve_cards.py --state`）；`retrieve_cards.py` 增 `--strict-topic` 告警与 `--atlas-topic`；README 补各场景卡数与来源明细、Part 3 题库口径、客户端模型依赖说明；测试 45 → 68 项。
 - **v1.3.1**：删除不属于 Skill 形态的附属指令文本与相关渠道说明，`references/research.md` 同步去掉对应条目；dist 重打包，文件数 25 → 24。

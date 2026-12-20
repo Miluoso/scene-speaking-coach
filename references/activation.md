@@ -1,6 +1,6 @@
 # 场景内主动激活（笔记固定表达 → 主动词汇）
 
-这是本 Skill 区别于普通陪聊的核心机制，也是立项书模块⑤「笔记→主动词汇闭环」的落地。要解决的问题：作品一笔记里有 1235 条固定表达（`in advance`、`be characteristic of`…），用户"认得但说不出来"。原因不是记得不牢，是**从来没有在场景里被要求主动提取过**。仅靠重复接触不会把被动词汇变主动，必须加入提取练习、间隔重复、语境化（见 `research.md` 的 Roediger & Karpicke 2006 等）。
+这是本 Skill 区别于普通陪聊的核心机制，也是立项书模块⑤「笔记→主动词汇闭环」的落地。要解决的问题：作品一笔记里有 1235 条固定表达（去重后 1220 张卡，如 `in advance`、`be characteristic of`…），用户"认得但说不出来"。原因不是记得不牢，是**从来没有在场景里被要求主动提取过**。仅靠重复接触不会把被动词汇变主动，必须加入提取练习、间隔重复、语境化（见 `research.md` 的 Roediger & Karpicke 2006 等）。
 
 ## 一句话原则
 
@@ -8,7 +8,7 @@
 
 ## 卡库与检索
 
-- 卡库：`references/activation_deck_full.json` 是检索用的全量卡库（基础卡库 + Word Atlas 搭配合并，去重后 6694 张），按 `scene` 分桶。每张卡字段：`en`、`cn`、`book`（来源本）、`scene`、`hint`；Word Atlas 卡另带 `topic`（19 个大类）。
+- 卡库：`references/activation_deck_full.json` 是检索用的全量卡库（基础卡库 + Word Atlas 搭配合并，去重后 6694 张），按 `scene` 分桶。每张卡字段：`en`、`cn`、`book`（来源本）、`scene`、`conf`（场景标签置信度：high / mid / topic）、`hint`；Word Atlas 卡另带 `topic`（19 个大类）。
 - 两份源卡库：`activation_deck.json`（作品一三本笔记，1220 张）与 `activation_deck_atlas.json`（Word Atlas 搭配，5474 张，CC BY 4.0）。分别由 `scripts/build_activation_deck.py` 与 `scripts/merge_atlas.py` 生成，再用 `scripts/build_full_deck.py` 合成全量卡库。**跑不了脚本时读全量卡库那一份**；只读 `activation_deck.json` 会让场景桶从数千张掉到十几张。
 - 场景卡量（全量卡库）：cambridge_part3 2970 / daily 1796 / interview 364 / travel 292 / describe 143 / general 1129。`describe` 由 Word Atlas 的外观、材质、气味、性格类搭配供给，基础卡库在该场景只有 7 张。
 - 对话中需要候选卡时，用 `scripts/retrieve_cards.py --scene <场景> --n 5` 取卡，返回多本混排。定向雅思表达加 `--book 雅思真题拓展词组`；按话题取搭配加 `--atlas-topic <19 个大类之一>`（结构化字段精确过滤）；`--topic` 是文本子串匹配，常不命中，配 `--strict-topic` 会告警。

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "note": "场景标签来自 Word Atlas 的 topic 字段（非关键词规则），conf 固定为 topic。describe 场景无对应话题，沿用 activation_deck.json 的原卡。",
+  "note": "场景标签来自 Word Atlas 的 topic 字段（非关键词规则），conf 固定为 topic。describe 场景无对应话题，按外观、材质、气味、性格等关键词从搭配里挑出，上限 150，本次 136 张。",
   "scenes": {
    "travel": "旅行·机场·问路",
    "interview": "面试·职场",

@@ -49,7 +49,7 @@ class RetrieveTest(unittest.TestCase):
         self.assertEqual(len(cards), 5)
 
     def test_general_fallback(self):
-        """describe 只有 14 张，取 14 张不应报错，多取则用 general 兜底。"""
+        """基础卡库 describe 只有 7 张，取 20 张不应报错，超出部分用 general 兜底。"""
         cards = rc.retrieve(DECK, "describe", 20, include_atlas=False)
         self.assertEqual(len(cards), 20)
         self.assertTrue(any(c["scene"] == "general" for c in cards))

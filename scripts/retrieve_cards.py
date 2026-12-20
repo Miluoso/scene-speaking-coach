@@ -3,7 +3,7 @@
 
 用法：
   python3 retrieve_cards.py --scene travel --n 5
-  python3 retrieve_cards.py --scene cambridge_part3 --n 3 --topic society
+  python3 retrieve_cards.py --scene cambridge_part3 --n 3 --atlas-topic society
   python3 retrieve_cards.py --scene cambridge_part3 --n 3 --book 雅思真题拓展词组
   python3 retrieve_cards.py --scene travel --n 3 --state activate_state.json
   python3 retrieve_cards.py --list-scenes

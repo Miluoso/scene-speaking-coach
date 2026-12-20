@@ -22,7 +22,7 @@
 |---|---|---|---|
 | `review.json` | 教练/用户手写 | 错句原文、正确说法、错误类别 | **是** |
 | `reviewlog.csv` | `export_reviewlog.py` | `user_id,item_id,gap_days,outcome,category` 五列 | 否 |
-| `activate_state.json` | `record_activation.py` | 表达文本、hits、出现过场景、最后日期 | 否（只有目标表达，不含你说错的句子） |
+| `activate_state.json` | `record_activation.py` | 表达文本（`en`）、`hits`、出现过场景（`scenes`）、最后日期（`last`）、`activated` | 否（只有目标表达，不含你说错的句子） |
 
 导出的 CSV 字段由 `export_reviewlog.py` 的 `FIELDS` 白名单强制限定，`normalize()` 会丢弃输入里的 `origin` / `correct` 等原文字段。`tests/test_privacy.py::ExportMinimalismTest` 断言：表头恒等于这五列、样例原文不会出现在导出文件里、多传的原文字段会被丢弃。要新增字段必须同时改代码、测试与本文件。
 

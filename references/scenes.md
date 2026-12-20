@@ -4,6 +4,18 @@
 
 首发五场景按调研的高频需求定（依据见 `research.md`）：雅思 Part 1 快问快答、雅思 Part 2 人物卡、雅思 Part 2 抽象物品卡、雅思 Part 3 思辨、生活应急。难度默认 B1–B2。
 
+## 场景与卡库 scene id
+
+`scripts/retrieve_cards.py --scene <id>` 使用下表 id。`general` 是无场景标签的通用兜底池（1129 张），不属于五个首发场景。
+
+| scenes.md 场景 | 卡库 scene id | 说明 |
+|---|---|---|
+| 场景 1 雅思 Part 1 快问快答 | `daily` | 日常、偏好与生活类话题 |
+| 场景 2 雅思 Part 2 人物卡 | `describe` | 人物描述；与抽象物品卡共用 describe 桶（143 张） |
+| 场景 3 雅思 Part 2 抽象物品卡 | `describe` | 物品描述，同上 |
+| 场景 4 雅思 Part 3 思辨 | `cambridge_part3` | 社会思辨；可加 `--atlas-topic` 按 19 个大类取卡 |
+| 场景 5 生活应急 | `travel` / `interview` | 旅行 · 机场 · 问路用 `travel`，面试 · 职场用 `interview`；其余子场景（餐厅 / 购物等）不足时由 `general` 兜底 |
+
 ## 难度分级
 
 | 级别 | 表现 | 教练做法 |

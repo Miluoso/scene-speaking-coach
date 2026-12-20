@@ -1,13 +1,13 @@
 # 第三方素材声明
 
-本仓库分三层使用外部数据，逐层记录来源、许可与实际改动。核对日期：2026-12-13。
+本仓库分三层使用外部数据，逐层记录来源、许可与实际改动。核对日期：2026-12-14。
 
 ## 1. Word Atlas 词库（`references/activation_deck_atlas.json`）
 
 - 来源：<https://github.com/designfuchen/word-atlas>，文件 `data/word-atlas.json`
 - 许可：词库内容 **CC BY 4.0**（代码 MIT），见该仓库 `CONTENT_LICENSE.md`
 - 署名：`Word Atlas contributors — CC BY 4.0`，授权全文 <https://creativecommons.org/licenses/by/4.0/>
-- 本仓库的修改：只保留 CEFR B1–C2 且带 `col` 搭配的词条（5474 条），按 `topic` 字段归入四个场景，每个词条取 1 个搭配拆为 `en` / `cn` 两字段，并与作品一卡库按 `en` 去重，生成 5474 张卡。
+- 本仓库的修改：只保留 CEFR B1–C2 且带 `col` 搭配的词条（5474 条），按 `topic` 字段归入四个场景（travel / interview / daily / cambridge_part3），另按外观、材质、气味、性格等关键词从搭配中挑出 136 条归入 describe；每个词条取 1 个搭配拆为 `en` / `cn` 两字段，并与作品一卡库按 `en` 去重，生成 5474 张卡。
 - 未使用：该仓库的插画、录音、例句与释义原文均未打包进本仓库。
 
 重新生成：

@@ -6,7 +6,7 @@
 
 1. 抽到题后先判定论证方向（利弊 / 成因 / 影响 / 责任 / 对比 / 趋势 / 立场 / 经历），`scripts/draw_part3.py` 输出的 `direction` 与 `angle_section` 字段可直接对上本章节。
 2. 从对应方向取 2–3 个角度作思路提示（中文，供快速组织）。
-3. 用命中话题的 Word Atlas 搭配把中文角度落到英文：`scripts/retrieve_cards.py --scene cambridge_part3 --topic <topic>`。
+3. 用命中话题的 Word Atlas 搭配把中文角度落到英文：`scripts/retrieve_cards.py --scene <atlas_scene> --atlas-topic <atlas_topic>`（两个值由 `draw_part3.py` 的输出给出，对应 Word Atlas 的 19 个大类）。
 4. 全程不引用、不背诵任何第三方范文句子。
 
 ## 一、按论证方向的角度库

@@ -3,10 +3,11 @@
 
 用法：python3 scripts/package_skill.py [--check]
 
-包含：SKILL.md、README.md、LICENSE、THIRD_PARTY_NOTICES.md、references/、scripts/、assets/
-不包含：tests/、.github/、dist/ 自身、__pycache__
+包含：SKILL.md、README.md、LICENSE、PRIVACY.md、THIRD_PARTY_NOTICES.md、references/、scripts/
+不包含：tests/、.github/、dist/ 自身、SHA256SUMS、__pycache__
 
-时间戳与顺序固定，内容不变时 zip 的 SHA256 不变，便于在测试里做一致性断言。
+条目顺序与时间戳固定；同一 zlib 环境下内容不变时 zip 字节可复现，跨版本压缩字节可能不同，
+因此一致性校验一律按条目内容逐字节比对，不比 zip 整体哈希（zip 的 SHA256 另记在 SHA256SUMS）。
 --check 只比较现有 zip 与当前文件，不写盘，不一致时退出码 1。
 """
 import argparse
@@ -17,7 +18,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist" / "scene-speaking-coach.zip"
-INCLUDE_FILES = ["SKILL.md", "README.md", "LICENSE", "THIRD_PARTY_NOTICES.md"]
+INCLUDE_FILES = ["SKILL.md", "README.md", "LICENSE", "PRIVACY.md", "THIRD_PARTY_NOTICES.md"]
 INCLUDE_DIRS = ["references", "scripts"]
 EXCLUDE_NAMES = {"__pycache__", ".DS_Store", "Thumbs.db"}
 EXCLUDE_SUFFIX = {".pyc", ".pyo"}
