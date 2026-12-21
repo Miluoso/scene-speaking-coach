@@ -1,6 +1,6 @@
 # 隐私与数据处理
 
-本仓库是一个纯本地 Skill：所有脚本只读写本地文件，**不发起任何网络请求，不写 localStorage / 浏览器存储，不含任何 telemetry / 埋点**。测试 `tests/test_privacy.py::NoNetworkTest` 会对 `scripts/` 下所有 Python 文件做 AST 检查，出现 socket / urllib / requests / http 等网络模块即失败。
+本仓库默认纯本地：脚本只读写本地文件，**不发起任何网络请求，不写 localStorage / 浏览器存储，不含任何 telemetry / 埋点**。唯一例外是可选的导入桥 `scripts/push_reviewlog.py`：只有显式调用时才把 `reviewlog.csv` 的五列元数据 POST 到本机 `127.0.0.1:8765` 的 `/api/emit`；它默认只接受回环地址（`127.0.0.1` / `localhost` / `::1`），传外网地址会被拒绝，并显式绕开系统代理。测试 `tests/test_privacy.py` 对 `scripts/` 下所有 Python 文件做 AST 检查，除 `push_reviewlog.py` 外出现 socket / urllib / requests / http 等网络模块即失败，并断言该脚本的回环限制与默认地址。
 
 ## 数据流向
 
@@ -11,7 +11,9 @@
     │                 │
     │                 └─ export_reviewlog.py → reviewlog.csv（只有 5 个元数据字段）
     │                                              │
-    │                                              └─ 手动导入「雅思遗忘体检」
+    │                                              ├─ 手动导入「雅思遗忘体检」（离线可用）
+    │                                              └─ push_reviewlog.py → POST 127.0.0.1:8765/api/emit
+    │                                                                    （payload 仅 category(G/V/S) + score，后端在线时）
     │
     └─ record_activation.py → activate_state.json（只有表达文本 + 命中次数 + 场景名）
 ```
@@ -23,6 +25,7 @@
 | `review.json` | 教练/用户手写 | 错句原文、正确说法、错误类别 | **是** |
 | `reviewlog.csv` | `export_reviewlog.py` | `user_id,item_id,gap_days,outcome,category` 五列 | 否 |
 | `activate_state.json` | `record_activation.py` | 表达文本（`en`）、`hits`、出现过场景（`scenes`）、最后日期（`last`）、`activated` | 否（只有目标表达，不含你说错的句子） |
+| 作品一事件库 | `push_reviewlog.py` → `/api/emit` | 本机 127.0.0.1 上作品一的 `evidence.sqlite3`，写入由 CSV 派生的 Event | 否（payload 只有 `category`（G/V/S）与 `score`；`event_key` 为 CSV 哈希前缀 + 行号） |
 
 导出的 CSV 字段由 `export_reviewlog.py` 的 `FIELDS` 白名单强制限定，`normalize()` 会丢弃输入里的 `origin` / `correct` 等原文字段。`tests/test_privacy.py::ExportMinimalismTest` 断言：表头恒等于这五列、样例原文不会出现在导出文件里、多传的原文字段会被丢弃。要新增字段必须同时改代码、测试与本文件。
 
@@ -41,8 +44,8 @@
 ## 数据主权
 
 - 不建账号、不上传、不做云端同步；换机器时数据不会跟着走，需要你自己拷。
-- 卸载或删除仓库目录即删除全部运行数据（脚本不会往仓库外写文件，除非你用 `--out` / `--state` 指向别处）。
-- 与「雅思遗忘体检」之间只有 CSV 一种对接方式，方向单向，由你手动导入。
+- 卸载或删除仓库目录即删除全部运行数据（脚本不会往仓库外写文件，除非你用 `--out` / `--state` 指向别处；`push_reviewlog.py` 只向本机作品一后端写事件，不落本地文件）。
+- 与「雅思遗忘体检」之间只有 CSV / Event 一种对接方式，方向单向，由你手动触发；一键导入只把五列元数据发给本机 127.0.0.1，不经过外网。
 
 ## 完整性校验
 

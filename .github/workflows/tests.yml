@@ -28,11 +28,12 @@ jobs:
           python-version: ${{ matrix.python-version }}
       - name: 卡库、题库与状态机校验
         run: python -m unittest discover -s tests -t tests -v
-      - name: 数据一致性（全量卡库 / dist 包 / 哈希清单）
+      - name: 数据一致性（全量卡库 / dist 包 / 哈希清单 / 纠错评测报告）
         run: |
           python scripts/build_full_deck.py --check
           python scripts/package_skill.py --check
           python scripts/make_checksums.py --check
+          python scripts/eval_correction.py --check
       - name: 脚本命令冒烟
         run: |
           python scripts/retrieve_cards.py --list-scenes
@@ -42,9 +43,13 @@ jobs:
           python scripts/record_activation.py --state /tmp/state.json --en "to be fair" --scene daily
           python scripts/record_activation.py --state /tmp/state.json --report
           python scripts/export_reviewlog.py --demo --out /tmp/reviewlog.csv
+          python scripts/push_reviewlog.py --csv /tmp/reviewlog.csv --dry-run
+          python scripts/eval_correction.py --json
           python scripts/build_activation_deck.py --help > /dev/null
           python scripts/merge_atlas.py --help > /dev/null
           python scripts/build_full_deck.py --help > /dev/null
           python scripts/prepare_part3.py --help > /dev/null
           python scripts/package_skill.py --help > /dev/null
           python scripts/make_checksums.py --help > /dev/null
+          python scripts/push_reviewlog.py --help > /dev/null
+          python scripts/eval_correction.py --help > /dev/null

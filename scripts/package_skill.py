@@ -3,7 +3,7 @@
 
 用法：python3 scripts/package_skill.py [--check]
 
-包含：SKILL.md、README.md、LICENSE、PRIVACY.md、THIRD_PARTY_NOTICES.md、references/、scripts/
+包含：SKILL.md、README.md、LICENSE、PRIVACY.md、THIRD_PARTY_NOTICES.md、references/、scripts/、eval/
 不包含：tests/、.github/、dist/ 自身、SHA256SUMS、__pycache__
 
 条目顺序与时间戳固定；同一 zlib 环境下内容不变时 zip 字节可复现，跨版本压缩字节可能不同，
@@ -19,7 +19,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist" / "scene-speaking-coach.zip"
 INCLUDE_FILES = ["SKILL.md", "README.md", "LICENSE", "PRIVACY.md", "THIRD_PARTY_NOTICES.md"]
-INCLUDE_DIRS = ["references", "scripts"]
+INCLUDE_DIRS = ["references", "scripts", "eval"]
 EXCLUDE_NAMES = {"__pycache__", ".DS_Store", "Thumbs.db"}
 EXCLUDE_SUFFIX = {".pyc", ".pyo"}
 FIXED_TIME = (2026, 1, 1, 0, 0, 0)

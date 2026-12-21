@@ -1,0 +1,135 @@
+{
+ "dataset": {
+  "file": "eval/correction_gold.json",
+  "items": 100,
+  "gold_correct": 60,
+  "gold_ignore": 40,
+  "contexts": {
+   "casual": 96,
+   "formal": 4
+  },
+  "categories": {
+   "determiner": 8,
+   "noun": 7,
+   "preposition": 8,
+   "word_order": 6,
+   "verb_agreement": 7,
+   "tense": 8,
+   "collocation": 7,
+   "register": 4,
+   "transfer": 5
+  }
+ },
+ "confusion": {
+  "tp": 56,
+  "fp": 0,
+  "fn": 4,
+  "tn": 40
+ },
+ "metrics": {
+  "precision": 1.0,
+  "recall": 0.9333,
+  "f1": 0.9655,
+  "accuracy": 0.96,
+  "precision_ci95": [
+   0.9358,
+   1.0
+  ],
+  "recall_ci95": [
+   0.8407,
+   0.9738
+  ]
+ },
+ "by_category": {
+  "determiner": {
+   "gold": 8,
+   "flagged": 7,
+   "recall": 0.875,
+   "category_correct": 7
+  },
+  "noun": {
+   "gold": 7,
+   "flagged": 7,
+   "recall": 1.0,
+   "category_correct": 7
+  },
+  "preposition": {
+   "gold": 8,
+   "flagged": 7,
+   "recall": 0.875,
+   "category_correct": 7
+  },
+  "word_order": {
+   "gold": 6,
+   "flagged": 6,
+   "recall": 1.0,
+   "category_correct": 6
+  },
+  "verb_agreement": {
+   "gold": 7,
+   "flagged": 7,
+   "recall": 1.0,
+   "category_correct": 7
+  },
+  "tense": {
+   "gold": 8,
+   "flagged": 7,
+   "recall": 0.875,
+   "category_correct": 7
+  },
+  "collocation": {
+   "gold": 7,
+   "flagged": 6,
+   "recall": 0.8571,
+   "category_correct": 6
+  },
+  "register": {
+   "gold": 4,
+   "flagged": 4,
+   "recall": 1.0,
+   "category_correct": 4
+  },
+  "transfer": {
+   "gold": 5,
+   "flagged": 5,
+   "recall": 1.0,
+   "category_correct": 5
+  }
+ },
+ "baselines": {
+  "always_correct": {
+   "precision": 0.6,
+   "recall": 1.0,
+   "f1": 0.75
+  },
+  "always_ignore": {
+   "precision": null,
+   "recall": 0.0,
+   "f1": 0.0
+  }
+ },
+ "false_negatives": [
+  {
+   "id": "D08",
+   "utterance": "I always sit near window in the classroom.",
+   "gold_category": "determiner"
+  },
+  {
+   "id": "P07",
+   "utterance": "I prefer tea than coffee.",
+   "gold_category": "preposition"
+  },
+  {
+   "id": "T08",
+   "utterance": "When I arrive home, my mother was cooking.",
+   "gold_category": "tense"
+  },
+  {
+   "id": "C07",
+   "utterance": "I am very boring in this class.",
+   "gold_category": "collocation"
+  }
+ ],
+ "false_positives": [],
+ "category_mismatches": []
+}

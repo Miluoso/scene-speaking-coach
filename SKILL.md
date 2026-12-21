@@ -1,7 +1,7 @@
-﻿---
+---
 name: scene-speaking-coach
 description: 场景化英语口语陪练。当用户想练英语口语、备考雅思口语、模拟真实场景对话、纠正口语错误、升级地道表达、听不懂时求助，或想把笔记短语在场景中激活时，使用本 Skill。它先发布一个带角色与任务的场景，而不是让用户自己想话题；在对话中做显性纠错并引导重说、给出地道替换与语域标注、提供听不懂救援话术；每轮结束产出可导入「雅思遗忘体检」的复习日志。触发词：练口语、口语陪练、英语对话、雅思口语、Part 1/2/3、纠正语法用词、地道表达、听不懂、情景对话、role play。
-version: 1.4.2
+version: 1.5.0
 author: Miluoso
 license: MIT
 ---
@@ -76,7 +76,7 @@ user_id,item_id,gap_days,outcome,category
 0,0,0,0,determiner
 ```
 
-字段含义见 `references/note-activation.md`。这样口语里暴露的弱点会进入 FSRS-5 间隔复习，而不是聊完就忘。导出前先问用户是否要导入，不要擅自写文件。
+字段含义见 `references/note-activation.md`。这样口语里暴露的弱点会进入 FSRS-5 间隔复习，而不是聊完就忘。导出前先问用户是否要导入，不要擅自写文件；用户想导入且作品一后端在线时，用 `scripts/push_reviewlog.py --csv <路径>` 一键写入 `/api/emit`（只发五列元数据、仅限本机回环地址），否则请用户手动导入 CSV。
 
 ### 5. 延时复现（可选）
 
@@ -101,6 +101,7 @@ user_id,item_id,gap_days,outcome,category
 - **实时性**：首字延迟、端到端延迟由宿主语音通道决定，本 Skill 不承诺指标。
 - **小模型分类**：本 Skill 的笔记归类用大模型按 `references/note-activation.md` 的标签树完成，不额外接小模型；作品一里的分类模型是独立实现，两者不混用。
 - **记忆持久化**：复习日志导出为 CSV 交给作品一，本 Skill 不自建记忆库。
+- **纠错评测口径**：纠错「该不该纠」的判断由宿主模型执行；仓库里的 `correction_gate.py` 是规则参考基线，在 100 条金标集上 precision 100.0%、recall 93.3%（详见 `eval/correction_report.md`），不代表具体模型在你的场景里的表现。
 - **目标用户**：预算敏感的学生、备考者（四六级 / 雅思托福）、职场新人。不做零基础启蒙，不替代真人，不做分数认证。
 
 ## 与作品一的关系

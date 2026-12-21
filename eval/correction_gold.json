@@ -1,0 +1,902 @@
+[
+ {
+  "id": "D01",
+  "context": "casual",
+  "utterance": "I eat a apple every morning.",
+  "gold_decision": "correct",
+  "gold_category": "determiner",
+  "gold_corrected": "I eat an apple every morning.",
+  "note": "a + 元音音素用 an"
+ },
+ {
+  "id": "D02",
+  "context": "casual",
+  "utterance": "I want to be an university student.",
+  "gold_decision": "correct",
+  "gold_category": "determiner",
+  "gold_corrected": "I want to be a university student.",
+  "note": "university 以辅音音素 /j/ 开头，用 a"
+ },
+ {
+  "id": "D03",
+  "context": "casual",
+  "utterance": "I am student in this school.",
+  "gold_decision": "correct",
+  "gold_category": "determiner",
+  "gold_corrected": "I am a student in this school.",
+  "note": "单数可数名词前缺不定冠词"
+ },
+ {
+  "id": "D04",
+  "context": "casual",
+  "utterance": "She is engineer in a big company.",
+  "gold_decision": "correct",
+  "gold_category": "determiner",
+  "gold_corrected": "She is an engineer in a big company.",
+  "note": "单数可数名词前缺不定冠词"
+ },
+ {
+  "id": "D05",
+  "context": "casual",
+  "utterance": "He is tallest boy in our class.",
+  "gold_decision": "correct",
+  "gold_category": "determiner",
+  "gold_corrected": "He is the tallest boy in our class.",
+  "note": "形容词最高级前缺 the"
+ },
+ {
+  "id": "D06",
+  "context": "casual",
+  "utterance": "This is useful book for beginners.",
+  "gold_decision": "correct",
+  "gold_category": "determiner",
+  "gold_corrected": "This is a useful book for beginners.",
+  "note": "单数可数名词前缺不定冠词"
+ },
+ {
+  "id": "D07",
+  "context": "casual",
+  "utterance": "I have dog and two cats.",
+  "gold_decision": "correct",
+  "gold_category": "determiner",
+  "gold_corrected": "I have a dog and two cats.",
+  "note": "单数可数名词前缺不定冠词"
+ },
+ {
+  "id": "D08",
+  "context": "casual",
+  "utterance": "I always sit near window in the classroom.",
+  "gold_decision": "correct",
+  "gold_category": "determiner",
+  "gold_corrected": "I always sit near the window in the classroom.",
+  "note": "特指教室的窗户，缺定冠词（规则基线不易命中）"
+ },
+ {
+  "id": "N01",
+  "context": "casual",
+  "utterance": "I need two information from you.",
+  "gold_decision": "correct",
+  "gold_category": "noun",
+  "gold_corrected": "I need two pieces of information from you.",
+  "note": "information 不可数"
+ },
+ {
+  "id": "N02",
+  "context": "casual",
+  "utterance": "There are many book in the library.",
+  "gold_decision": "correct",
+  "gold_category": "noun",
+  "gold_corrected": "There are many books in the library.",
+  "note": "many 后接复数"
+ },
+ {
+  "id": "N03",
+  "context": "casual",
+  "utterance": "She gave me some advices.",
+  "gold_decision": "correct",
+  "gold_category": "noun",
+  "gold_corrected": "She gave me some advice.",
+  "note": "advice 不可数"
+ },
+ {
+  "id": "N04",
+  "context": "casual",
+  "utterance": "I saw three childs playing in the park.",
+  "gold_decision": "correct",
+  "gold_category": "noun",
+  "gold_corrected": "I saw three children playing in the park.",
+  "note": "不规则复数 children"
+ },
+ {
+  "id": "N05",
+  "context": "casual",
+  "utterance": "We have a lot of homeworks today.",
+  "gold_decision": "correct",
+  "gold_category": "noun",
+  "gold_corrected": "We have a lot of homework today.",
+  "note": "homework 不可数"
+ },
+ {
+  "id": "N06",
+  "context": "casual",
+  "utterance": "The room has two furnitures.",
+  "gold_decision": "correct",
+  "gold_category": "noun",
+  "gold_corrected": "The room has two pieces of furniture.",
+  "note": "furniture 不可数"
+ },
+ {
+  "id": "N07",
+  "context": "casual",
+  "utterance": "Many peoples like to travel.",
+  "gold_decision": "correct",
+  "gold_category": "noun",
+  "gold_corrected": "Many people like to travel.",
+  "note": "people 复数不加 s"
+ },
+ {
+  "id": "P01",
+  "context": "casual",
+  "utterance": "It depends of the weather.",
+  "gold_decision": "correct",
+  "gold_category": "preposition",
+  "gold_corrected": "It depends on the weather.",
+  "note": "depend on"
+ },
+ {
+  "id": "P02",
+  "context": "casual",
+  "utterance": "I will see you in Sunday.",
+  "gold_decision": "correct",
+  "gold_category": "preposition",
+  "gold_corrected": "I will see you on Sunday.",
+  "note": "星期前用 on"
+ },
+ {
+  "id": "P03",
+  "context": "casual",
+  "utterance": "I like to listen music at night.",
+  "gold_decision": "correct",
+  "gold_category": "preposition",
+  "gold_corrected": "I like to listen to music at night.",
+  "note": "listen to"
+ },
+ {
+  "id": "P04",
+  "context": "casual",
+  "utterance": "She is married with a doctor.",
+  "gold_decision": "correct",
+  "gold_category": "preposition",
+  "gold_corrected": "She is married to a doctor.",
+  "note": "married to"
+ },
+ {
+  "id": "P05",
+  "context": "casual",
+  "utterance": "We arrived to the airport late.",
+  "gold_decision": "correct",
+  "gold_category": "preposition",
+  "gold_corrected": "We arrived at the airport late.",
+  "note": "arrive at/in"
+ },
+ {
+  "id": "P06",
+  "context": "casual",
+  "utterance": "He is good in playing basketball.",
+  "gold_decision": "correct",
+  "gold_category": "preposition",
+  "gold_corrected": "He is good at playing basketball.",
+  "note": "good at"
+ },
+ {
+  "id": "P07",
+  "context": "casual",
+  "utterance": "I prefer tea than coffee.",
+  "gold_decision": "correct",
+  "gold_category": "preposition",
+  "gold_corrected": "I prefer tea to coffee.",
+  "note": "prefer A to B（规则基线不易命中）"
+ },
+ {
+  "id": "P08",
+  "context": "casual",
+  "utterance": "She was born in 5 May.",
+  "gold_decision": "correct",
+  "gold_category": "preposition",
+  "gold_corrected": "She was born on 5 May.",
+  "note": "具体日期前用 on"
+ },
+ {
+  "id": "W01",
+  "context": "casual",
+  "utterance": "I very like this song.",
+  "gold_decision": "correct",
+  "gold_category": "word_order",
+  "gold_corrected": "I like this song very much.",
+  "note": "very 不能修饰动词"
+ },
+ {
+  "id": "W02",
+  "context": "casual",
+  "utterance": "Where you are going?",
+  "gold_decision": "correct",
+  "gold_category": "word_order",
+  "gold_corrected": "Where are you going?",
+  "note": "特殊疑问句需倒装"
+ },
+ {
+  "id": "W03",
+  "context": "casual",
+  "utterance": "Can you tell me where is the station?",
+  "gold_decision": "correct",
+  "gold_category": "word_order",
+  "gold_corrected": "Can you tell me where the station is?",
+  "note": "间接疑问句不倒装"
+ },
+ {
+  "id": "W04",
+  "context": "casual",
+  "utterance": "I like very much this song.",
+  "gold_decision": "correct",
+  "gold_category": "word_order",
+  "gold_corrected": "I like this song very much.",
+  "note": "very much 位置在宾语后"
+ },
+ {
+  "id": "W05",
+  "context": "casual",
+  "utterance": "He speaks very well English.",
+  "gold_decision": "correct",
+  "gold_category": "word_order",
+  "gold_corrected": "He speaks English very well.",
+  "note": "方式状语在宾语后"
+ },
+ {
+  "id": "W06",
+  "context": "casual",
+  "utterance": "I want to know what time is it.",
+  "gold_decision": "correct",
+  "gold_category": "word_order",
+  "gold_corrected": "I want to know what time it is.",
+  "note": "间接疑问句不倒装"
+ },
+ {
+  "id": "V01",
+  "context": "casual",
+  "utterance": "He go to school by bike every day.",
+  "gold_decision": "correct",
+  "gold_category": "verb_agreement",
+  "gold_corrected": "He goes to school by bike every day.",
+  "note": "第三人称单数 -s"
+ },
+ {
+  "id": "V02",
+  "context": "casual",
+  "utterance": "She don't like spicy food.",
+  "gold_decision": "correct",
+  "gold_category": "verb_agreement",
+  "gold_corrected": "She doesn't like spicy food.",
+  "note": "第三人称单数用 doesn't"
+ },
+ {
+  "id": "V03",
+  "context": "casual",
+  "utterance": "People is very friendly in this city.",
+  "gold_decision": "correct",
+  "gold_category": "verb_agreement",
+  "gold_corrected": "People are very friendly in this city.",
+  "note": "people 作复数"
+ },
+ {
+  "id": "V04",
+  "context": "casual",
+  "utterance": "The number of students are increasing.",
+  "gold_decision": "correct",
+  "gold_category": "verb_agreement",
+  "gold_corrected": "The number of students is increasing.",
+  "note": "the number of 作单数"
+ },
+ {
+  "id": "V05",
+  "context": "casual",
+  "utterance": "Everyone are here now.",
+  "gold_decision": "correct",
+  "gold_category": "verb_agreement",
+  "gold_corrected": "Everyone is here now.",
+  "note": "everyone 作单数"
+ },
+ {
+  "id": "V06",
+  "context": "casual",
+  "utterance": "My parents is doctors.",
+  "gold_decision": "correct",
+  "gold_category": "verb_agreement",
+  "gold_corrected": "My parents are doctors.",
+  "note": "parents 作复数"
+ },
+ {
+  "id": "V07",
+  "context": "casual",
+  "utterance": "It have a big garden.",
+  "gold_decision": "correct",
+  "gold_category": "verb_agreement",
+  "gold_corrected": "It has a big garden.",
+  "note": "第三人称单数 has"
+ },
+ {
+  "id": "T01",
+  "context": "casual",
+  "utterance": "Yesterday I go to the park with my friend.",
+  "gold_decision": "correct",
+  "gold_category": "tense",
+  "gold_corrected": "Yesterday I went to the park with my friend.",
+  "note": "过去时间用过去式"
+ },
+ {
+  "id": "T02",
+  "context": "casual",
+  "utterance": "I have went to Beijing three times.",
+  "gold_decision": "correct",
+  "gold_category": "tense",
+  "gold_corrected": "I have been to Beijing three times.",
+  "note": "现在完成用过去分词"
+ },
+ {
+  "id": "T03",
+  "context": "casual",
+  "utterance": "I have live here for five years.",
+  "gold_decision": "correct",
+  "gold_category": "tense",
+  "gold_corrected": "I have lived here for five years.",
+  "note": "现在完成用过去分词"
+ },
+ {
+  "id": "T04",
+  "context": "casual",
+  "utterance": "I didn't went to school yesterday.",
+  "gold_decision": "correct",
+  "gold_category": "tense",
+  "gold_corrected": "I didn't go to school yesterday.",
+  "note": "did 后接动词原形"
+ },
+ {
+  "id": "T05",
+  "context": "casual",
+  "utterance": "He has went home already.",
+  "gold_decision": "correct",
+  "gold_category": "tense",
+  "gold_corrected": "He has gone home already.",
+  "note": "现在完成用过去分词"
+ },
+ {
+  "id": "T06",
+  "context": "casual",
+  "utterance": "I am living here since 2020.",
+  "gold_decision": "correct",
+  "gold_category": "tense",
+  "gold_corrected": "I have lived here since 2020.",
+  "note": "since 用现在完成"
+ },
+ {
+  "id": "T07",
+  "context": "casual",
+  "utterance": "When I was young, I go to the river every summer.",
+  "gold_decision": "correct",
+  "gold_category": "tense",
+  "gold_corrected": "When I was young, I went to the river every summer.",
+  "note": "过去时间背景用过去式"
+ },
+ {
+  "id": "T08",
+  "context": "casual",
+  "utterance": "When I arrive home, my mother was cooking.",
+  "gold_decision": "correct",
+  "gold_category": "tense",
+  "gold_corrected": "When I arrived home, my mother was cooking.",
+  "note": "过去时间点用过去式（规则基线不易命中）"
+ },
+ {
+  "id": "C01",
+  "context": "casual",
+  "utterance": "I want to learn knowledge about history.",
+  "gold_decision": "correct",
+  "gold_category": "collocation",
+  "gold_corrected": "I want to gain knowledge about history.",
+  "note": "gain/acquire knowledge"
+ },
+ {
+  "id": "C02",
+  "context": "casual",
+  "utterance": "I did a mistake in the exam.",
+  "gold_decision": "correct",
+  "gold_category": "collocation",
+  "gold_corrected": "I made a mistake in the exam.",
+  "note": "make a mistake"
+ },
+ {
+  "id": "C03",
+  "context": "casual",
+  "utterance": "Can you make a photo for me?",
+  "gold_decision": "correct",
+  "gold_category": "collocation",
+  "gold_corrected": "Can you take a photo for me?",
+  "note": "take a photo"
+ },
+ {
+  "id": "C04",
+  "context": "casual",
+  "utterance": "He said the truth at last.",
+  "gold_decision": "correct",
+  "gold_category": "collocation",
+  "gold_corrected": "He told the truth at last.",
+  "note": "tell the truth"
+ },
+ {
+  "id": "C05",
+  "context": "casual",
+  "utterance": "I need to write an exam tomorrow.",
+  "gold_decision": "correct",
+  "gold_category": "collocation",
+  "gold_corrected": "I need to take an exam tomorrow.",
+  "note": "take an exam"
+ },
+ {
+  "id": "C06",
+  "context": "casual",
+  "utterance": "We should do progress every day.",
+  "gold_decision": "correct",
+  "gold_category": "collocation",
+  "gold_corrected": "We should make progress every day.",
+  "note": "make progress"
+ },
+ {
+  "id": "C07",
+  "context": "casual",
+  "utterance": "I am very boring in this class.",
+  "gold_decision": "correct",
+  "gold_category": "collocation",
+  "gold_corrected": "I am very bored in this class.",
+  "note": "-ed/-ing 形容词混淆（规则基线不易命中）"
+ },
+ {
+  "id": "R01",
+  "context": "formal",
+  "utterance": "I wanna apply for the position.",
+  "gold_decision": "correct",
+  "gold_category": "register",
+  "gold_corrected": "I want to apply for the position.",
+  "note": "正式场合不用 wanna"
+ },
+ {
+  "id": "R02",
+  "context": "formal",
+  "utterance": "I'm gonna send you the report tomorrow.",
+  "gold_decision": "correct",
+  "gold_category": "register",
+  "gold_corrected": "I'm going to send you the report tomorrow.",
+  "note": "正式场合不用 gonna"
+ },
+ {
+  "id": "R03",
+  "context": "formal",
+  "utterance": "BTW, I have attached the file.",
+  "gold_decision": "correct",
+  "gold_category": "register",
+  "gold_corrected": "By the way, I have attached the file.",
+  "note": "正式邮件不用缩写俚语"
+ },
+ {
+  "id": "R04",
+  "context": "formal",
+  "utterance": "The plan is kinda risky for the company.",
+  "gold_decision": "correct",
+  "gold_category": "register",
+  "gold_corrected": "The plan is kind of risky for the company.",
+  "note": "正式场合不用 kinda"
+ },
+ {
+  "id": "X01",
+  "context": "casual",
+  "utterance": "Please open the light.",
+  "gold_decision": "correct",
+  "gold_category": "transfer",
+  "gold_corrected": "Please turn on the light.",
+  "note": "中式直译 open the light"
+ },
+ {
+  "id": "X02",
+  "context": "casual",
+  "utterance": "I am agree with you.",
+  "gold_decision": "correct",
+  "gold_category": "transfer",
+  "gold_corrected": "I agree with you.",
+  "note": "agree 作动词"
+ },
+ {
+  "id": "X03",
+  "context": "casual",
+  "utterance": "Can you borrow me your pen?",
+  "gold_decision": "correct",
+  "gold_category": "transfer",
+  "gold_corrected": "Can you lend me your pen?",
+  "note": "borrow/lend 混用"
+ },
+ {
+  "id": "X04",
+  "context": "casual",
+  "utterance": "The price of this bag is very expensive.",
+  "gold_decision": "correct",
+  "gold_category": "transfer",
+  "gold_corrected": "The bag is very expensive.",
+  "note": "price 用 high/low"
+ },
+ {
+  "id": "X05",
+  "context": "casual",
+  "utterance": "I will go to home after work.",
+  "gold_decision": "correct",
+  "gold_category": "transfer",
+  "gold_corrected": "I will go home after work.",
+  "note": "go home 不加 to"
+ },
+ {
+  "id": "I01",
+  "context": "casual",
+  "utterance": "I usually take the bus to work.",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "语法正确"
+ },
+ {
+  "id": "I02",
+  "context": "casual",
+  "utterance": "She has been working here for three years.",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "现在完成进行时正确"
+ },
+ {
+  "id": "I03",
+  "context": "casual",
+  "utterance": "If I had more time, I would learn another language.",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "虚拟语气正确"
+ },
+ {
+  "id": "I04",
+  "context": "casual",
+  "utterance": "The book that you lent me was really interesting.",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "定语从句正确"
+ },
+ {
+  "id": "I05",
+  "context": "casual",
+  "utterance": "I'm looking forward to meeting you next week.",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "look forward to + doing 正确"
+ },
+ {
+  "id": "I06",
+  "context": "casual",
+  "utterance": "We decided to stay at home because it was raining.",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "语法正确"
+ },
+ {
+  "id": "I07",
+  "context": "casual",
+  "utterance": "He told me that he would call me later.",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "宾语从句时态呼应正确"
+ },
+ {
+  "id": "I08",
+  "context": "casual",
+  "utterance": "Could you tell me how to get to the train station?",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "疑问词 + to do 正确"
+ },
+ {
+  "id": "I09",
+  "context": "casual",
+  "utterance": "I enjoy listening to podcasts while I cook.",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "enjoy doing 正确"
+ },
+ {
+  "id": "I10",
+  "context": "casual",
+  "utterance": "This restaurant is known for its fresh seafood.",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "be known for 正确"
+ },
+ {
+  "id": "I11",
+  "context": "casual",
+  "utterance": "They have lived in the same house since 2010.",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "现在完成时正确"
+ },
+ {
+  "id": "I12",
+  "context": "casual",
+  "utterance": "My brother is taller than me.",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "口语中用 than me 可接受"
+ },
+ {
+  "id": "I13",
+  "context": "casual",
+  "utterance": "Would you mind opening the window?",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "mind doing 正确"
+ },
+ {
+  "id": "I14",
+  "context": "casual",
+  "utterance": "Does it have a garden?",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "助动词 does 后动词原形，不能误报 it have"
+ },
+ {
+  "id": "I15",
+  "context": "casual",
+  "utterance": "Did he go to the party?",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "助动词 did 后动词原形，不能误报 he go"
+ },
+ {
+  "id": "I16",
+  "context": "casual",
+  "utterance": "Sounds good to me.",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "口语省略主语可接受"
+ },
+ {
+  "id": "I17",
+  "context": "casual",
+  "utterance": "Me too.",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "口语可接受"
+ },
+ {
+  "id": "I18",
+  "context": "casual",
+  "utterance": "Gonna grab a coffee, wanna come?",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "非正式场合 gonna/wanna 可接受"
+ },
+ {
+  "id": "I19",
+  "context": "casual",
+  "utterance": "Gotta go now, see ya.",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "非正式场合可接受"
+ },
+ {
+  "id": "I20",
+  "context": "casual",
+  "utterance": "Haven't seen you in ages!",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "口语省略主语可接受"
+ },
+ {
+  "id": "I21",
+  "context": "casual",
+  "utterance": "No worries, I'll sort it out.",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "非正式表达可接受"
+ },
+ {
+  "id": "I22",
+  "context": "casual",
+  "utterance": "Can't complain, same old.",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "口语可接受"
+ },
+ {
+  "id": "I23",
+  "context": "casual",
+  "utterance": "Let's grab a bite after work.",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "非正式表达可接受"
+ },
+ {
+  "id": "I24",
+  "context": "casual",
+  "utterance": "I took the elevator to the fifth floor.",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "美式用词，不纠"
+ },
+ {
+  "id": "I25",
+  "context": "casual",
+  "utterance": "She lives in a small flat near the station.",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "英式用词，不纠"
+ },
+ {
+  "id": "I26",
+  "context": "casual",
+  "utterance": "He drives a lorry for a living.",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "英式用词，不纠"
+ },
+ {
+  "id": "I27",
+  "context": "casual",
+  "utterance": "I've just finished my homework.",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "英式现在完成与美式简单过去均可"
+ },
+ {
+  "id": "I28",
+  "context": "casual",
+  "utterance": "I, um, I think it's a good idea.",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "口语填充词/停顿，不纠"
+ },
+ {
+  "id": "I29",
+  "context": "casual",
+  "utterance": "He—he went there yesterday.",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "口语重复/自我修正，不纠"
+ },
+ {
+  "id": "I30",
+  "context": "casual",
+  "utterance": "I went to—to the supermarket.",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "口语重启，不纠"
+ },
+ {
+  "id": "I31",
+  "context": "casual",
+  "utterance": "So, yeah, it was really fun.",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "口语衔接词，不纠"
+ },
+ {
+  "id": "I32",
+  "context": "casual",
+  "utterance": "I mean, like, it's not that difficult.",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "口语填充词，不纠"
+ },
+ {
+  "id": "I33",
+  "context": "casual",
+  "utterance": "There are less people here than yesterday.",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "口语中 less + 复数名词可接受，不武断判错"
+ },
+ {
+  "id": "I34",
+  "context": "casual",
+  "utterance": "Can you tell me where the station is at?",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "口语尾置介词可接受"
+ },
+ {
+  "id": "I35",
+  "context": "casual",
+  "utterance": "Hopefully, we can finish the project by Friday.",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "句子副词 hopefully 已通用"
+ },
+ {
+  "id": "I36",
+  "context": "casual",
+  "utterance": "I'm on annual leave next week.",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "职场固定说法，不纠"
+ },
+ {
+  "id": "I37",
+  "context": "casual",
+  "utterance": "Let's circle back on this tomorrow.",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "商务行话，不纠"
+ },
+ {
+  "id": "I38",
+  "context": "casual",
+  "utterance": "I'm good, thanks.",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "表示“不用了”的新用法，不纠"
+ },
+ {
+  "id": "I39",
+  "context": "casual",
+  "utterance": "That movie was so cursed.",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "网络俚语，不纠"
+ },
+ {
+  "id": "I40",
+  "context": "casual",
+  "utterance": "I lowkey like this song.",
+  "gold_decision": "ignore",
+  "gold_category": "",
+  "gold_corrected": "",
+  "note": "俚语，不纠"
+ }
+]

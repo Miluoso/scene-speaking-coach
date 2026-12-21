@@ -1,4 +1,4 @@
-# 场景化英语口语陪练 Skill
+﻿# 场景化英语口语陪练 Skill
 
 标准 Agent Skill：把文件夹装进支持 `SKILL.md` 的客户端，AI 按场景开场、在对话内纠错、给地道表达替换、听不懂时降级救援，并把笔记里的固定表达与 Word Atlas 话题搭配在对话中逼出来用；需要练雅思 Part 3 时另有抽题 + 观点角度的一条路径。与「雅思遗忘体检」相互独立，仅以一份 CSV 数据格式对接。
 
@@ -12,7 +12,7 @@
 - **对话内纠错**：给正确说法 + 一句理由 + 引导重说，只纠影响理解的错误。
 - **表达升级**：给地道语块替换 + 语域标注（正式 / 中性 / 随意）+ 例句。
 - **听不懂救援**：降速、换说法、给中文提示，并教 `Could you rephrase that?` 一类自救话术。
-- **复习闭环**：错误清单与激活进度导出为「雅思遗忘体检」可导入的 CSV，由 FSRS-5 排期复习。导入/导出需用户手动触发，两个作品之间没有自动同步。
+- **复习闭环**：错误清单与激活进度导出为「雅思遗忘体检」可导入的 CSV，由 FSRS-5 排期复习；作品一后端在线时可用 `scripts/push_reviewlog.py` 一键把 CSV 转成 Event 写入证据总线（`POST /api/emit`）。导出与导入都由用户手动触发，两个作品之间没有自动同步。
 
 首发五场景：雅思 Part 1 快问快答、Part 2 人物卡、Part 2 抽象物品卡、Part 3 思辨、生活应急（旅行 / 职场 / 服务）。
 
@@ -61,6 +61,23 @@
 3. 按返回的 `atlas_topic`（Part 3 话题 → Word Atlas 19 个大类的显式映射）取搭配：`scripts/retrieve_cards.py --scene cambridge_part3 --atlas-topic <atlas_topic>`。不用 `--topic`，那是文本子串匹配，233 个话题里只有 39.9% 能在搭配文本里命中。
 4. 收尾按 CSV 格式导出复习日志。
 
+## 纠错评测（100 条人工标注集）
+
+`references/correction.md` 的「只纠影响理解或学习目标的错误」原先只有规则描述，现已落成可执行判定层 + 100 条金标集，产出可复核的 precision / recall：
+
+- 金标集：`eval/correction_gold.json`，100 条（应纠 60 / 不纠 40；9 类错误；casual 96 / formal 4），每条带 `gold_decision`、`gold_category`、`gold_corrected` 与标注依据。
+- 被测对象：`scripts/correction_gate.py`（规则参考实现，不调用模型）。`scripts/eval_correction.py` 计算指标并生成 `eval/correction_report.md` / `.json`；`--check` 校验报告与当前规则、金标一致，已进 CI。
+
+| 策略 | precision | recall | F1 |
+|---|---|---|---|
+| 全部纠 | 60.0% | 100.0% | 0.750 |
+| 全部不纠 | — | 0.0% | 0.000 |
+| 规则决策层 | 100.0%（95% CI 93.6–100.0） | 93.3%（95% CI 84.1–97.4） | 0.966 |
+
+accuracy 96.0%，混淆矩阵 TP 56 / FP 0 / FN 4 / TN 40。分类别召回：noun / word_order / verb_agreement / register / transfer 100%，determiner / preposition / tense 87.5%，collocation 85.7%。4 条漏报是未入词表的隐含错误：特指冠词 `near window`、`prefer tea than`、过去时背景 `When I arrive home, my mother was cooking`、`-ed/-ing` 形容词 `I am very boring`。
+
+局限：单标注者（AI 按 `correction.md` 标注）的构造样本，无第二标注者一致性数据；规则基线不是模型输出，模型需在同一金标上跑同一脚本才有可比数字（替换 `correction_gate.judge` 即可）。
+
 ## 安装
 
 仓库根目录就是技能目录，克隆到客户端的 skills 目录即可：
@@ -85,12 +102,15 @@ npx skills add Miluoso/scene-speaking-coach --skill scene-speaking-coach
 
 ## 与作品一的关系
 
-两个独立作品，不共享代码、不互相引用界面，仅以 CSV 单向对接，且导入导出需人工触发：
+两个独立作品，不共享代码、不互相引用界面，仅以 CSV 单向对接，导入导出由用户手动触发：
 
 ```
 对话内纠错 → 复盘错误清单 → export_reviewlog.py → reviewlog.csv
+                                                        │
+                                    ① 手动导入（拍照 / 数据导入，离线可用）
+                                    ② 一键导入：push_reviewlog.py → POST /api/emit（需后端在线）
                                                         ↓
-                                  雅思遗忘体检 手动导入 → FSRS-5 排期复习
+                                  作品一证据总线 → FSRS-5 排期复习
 ```
 
 - 作品一「雅思遗忘体检」：<https://github.com/Miluoso/ielts-forgetting-kt>，负责错句间隔复习、挖空 / 出题、笔记管理。
@@ -101,6 +121,31 @@ CSV 五列：`user_id,item_id,gap_days,outcome,category`。生成示例：
 ```bash
 python3 scripts/export_reviewlog.py --demo --out /tmp/reviewlog.csv
 ```
+
+### 一键导入（路线 A：CSV → Event → `POST /api/emit`）
+
+作品一后端在线时，用 `scripts/push_reviewlog.py` 把 CSV 逐行转成 Event 写入证据总线：
+
+```bash
+# 作品一后端：cd ielts-forgetting-kt && python3 -m uvicorn server.app:app --host 127.0.0.1 --port 8765
+python3 scripts/push_reviewlog.py --csv reviewlog.csv                  # 写入默认后端 127.0.0.1:8765
+python3 scripts/push_reviewlog.py --csv reviewlog.csv --dry-run        # 只打印将要发送的 Event
+python3 scripts/push_reviewlog.py --csv reviewlog.csv --user-id u_xxx  # 指定账本 user_id
+```
+
+字段映射（对齐作品一 `server/contracts.py` 的 Event 契约 v0.2.0：payload 白名单 + `event_key` 幂等）：
+
+| CSV 列 | Event 字段 | 映射 |
+|---|---|---|
+| `item_id` | `item_id` | 整数，0..1,000,000 |
+| `outcome` | `severity` / `payload.score` | 0 → `major`（grade 0，Again），score 0.0；1 → `style`（grade 2，Good），score 1.0 |
+| `category` | `event_type` / `payload.category` | `transfer` → `chinglish`，其余 → `speak`；9 类映射到 G/V/S：determiner / noun / preposition / word_order / verb_agreement / tense → `G`，collocation / transfer → `V`，register → `S`（`P` 发音本 Skill 不产出） |
+| `user_id` | 查询参数 `user_id` | 命令行 `--user-id` 优先，否则用 CSV 的 `user_id`；需匹配 `^[A-Za-z0-9_.:-]{1,64}$` |
+| — | `source_agent` | 固定 `scene-speaking-coach` |
+| — | `event_key` | `ssc:<CSV sha256 前 16 位>:<行号>`；同一份 CSV 重复导入返回原事件 id，不重复记账 |
+| `gap_days` | 不发送 | 事件库按 `ts` 重放，无落点；CSV 仍保留该列 |
+
+限制：作品一 Event 契约只接受白名单 payload（拒绝原文与任意元数据），所以只发 `payload.category`（G/V/S）与 `payload.score`，其余信息不发送；目标默认只接受回环地址（`127.0.0.1` / `localhost` / `::1`），传外网地址会被拒绝，且本机回环请求显式绕开系统代理。
 
 ## 文件结构
 
@@ -136,9 +181,16 @@ scene-speaking-coach/
 │   ├── prepare_part3.py              第三方题库 → 带 tier 与 atlas_topic 的题面数据
 │   ├── draw_part3.py                 按话题抽 Part 3 题
 │   ├── export_reviewlog.py           导出作品一可导入 CSV
+│   ├── push_reviewlog.py             一键导入：reviewlog.csv → Event → POST /api/emit
+│   ├── correction_gate.py            纠错决策层（correction.md 判断口径的规则参考实现）
+│   ├── eval_correction.py            100 条金标评测，生成 precision / recall 报告
 │   ├── package_skill.py              打包 dist 并做一致性校验
 │   └── make_checksums.py             生成并校验 SHA256SUMS
-├── tests/                            unittest：卡库、抽卡、状态机、CSV、题库、dist、隐私、哈希清单、文档口径
+├── eval/
+│   ├── correction_gold.json          100 条纠错金标集（应纠 60 / 不纠 40）
+│   ├── correction_report.md          纠错决策评测报告（eval_correction.py 生成）
+│   └── correction_report.json        同一报告的机器可读版
+├── tests/                            unittest：卡库、抽卡、状态机、CSV、题库、dist、隐私、哈希清单、文档口径、纠错评测、导入桥
 ├── .github/workflows/tests.yml       CI：Python 3.9 / 3.11 / 3.12
 └── dist/scene-speaking-coach.zip     与仓库文件内容逐字节一致的打包
 ```
@@ -146,17 +198,18 @@ scene-speaking-coach/
 ## 校验
 
 ```bash
-python3 -m unittest discover -s tests -t tests -v    # 87 个测试
+python3 -m unittest discover -s tests -t tests -v    # 113 个测试
 python3 scripts/build_full_deck.py --check           # 全量卡库与源卡库一致
 python3 scripts/package_skill.py --check             # dist 与仓库一致
 python3 scripts/make_checksums.py --check            # SHA256SUMS 与发布文件一致
+python3 scripts/eval_correction.py --check           # 纠错评测报告与规则/金标一致
 ```
 
 CI 在三个 Python 版本上跑同一套测试，并冒烟全部脚本命令。
 
 ## 隐私
 
-纯本地运行：脚本不发网络请求、不写浏览器存储、不含 telemetry（`tests/test_privacy.py` 对 `scripts/` 做 AST 检查，出现 socket / urllib / requests / http 等模块即失败）。导出的 `reviewlog.csv` 只有 `user_id,item_id,gap_days,outcome,category` 五列，`export_reviewlog.py` 的 `normalize()` 会丢掉 `origin` / `correct` 等你说的原句；`user_id` 默认数字 0，不采集身份信息。
+默认纯本地：脚本不发网络请求、不写浏览器存储、不含 telemetry。唯一例外是可选的一键导入桥 `scripts/push_reviewlog.py`——显式调用时只把 CSV 的五列元数据 POST 到本机 `127.0.0.1:8765` 的 `/api/emit`，不接受非回环地址，且绕开系统代理；`tests/test_privacy.py` 对 `scripts/` 做 AST 检查，除该脚本外出现 socket / urllib / requests / http 等模块即失败，并断言它默认只接受回环地址。导出的 `reviewlog.csv` 只有 `user_id,item_id,gap_days,outcome,category` 五列，`export_reviewlog.py` 的 `normalize()` 会丢掉 `origin` / `correct` 等你说的原句；`user_id` 默认数字 0，不采集身份信息。
 
 `review.json` 本身含口语原文，分享或上传前请按 [`PRIVACY.md`](PRIVACY.md) 处理。发布文件的哈希见 `SHA256SUMS`，可用 `sha256sum -c SHA256SUMS` 核对。
 
@@ -171,9 +224,12 @@ CI 在三个 Python 版本上跑同一套测试，并冒烟全部脚本命令。
 - 不做零基础启蒙，不替代真人，不做考试分数认证。
 - 1 / 3 / 7 天延时复现依赖宿主定时任务，Skill 自身不能主动推送。
 - `describe` 只有 143 张卡（其中 Word Atlas 供给 136 张），`travel` 292 张，明显少于 `cambridge_part3` 的 2970 张，场景间不均衡。
+- 纠错评测的 100 条金标为构造样本、单标注者；`correction_gate.py` 是规则参考基线而非模型，模型输出需在同一金标上复测。评测衡量的是"该不该纠"的判定与错误类别，不是改写句子的质量。
+- 一键导入依赖作品一后端在线（`/api/emit`）；离线时仍走 CSV 手动导入。重复导入会重复写事件。
 
 ## 版本记录
 
+- **v1.5.0**：纠错量化评测与一键导入。新增 100 条人工标注金标集 `eval/correction_gold.json`（应纠 60 / 不纠 40，9 类错误）、纠错决策层 `scripts/correction_gate.py` 与评测脚本 `scripts/eval_correction.py`（Wilson 95% CI、分类别召回、平凡基线对照），规则基线 precision 100.0%、recall 93.3%、F1 0.966，报告 `eval/correction_report.md` 由 CI `--check` 校验；新增 `scripts/push_reviewlog.py`，把 `reviewlog.csv` 逐行转成符合作品一 Event 契约（v0.2.0，payload 白名单 + `event_key` 幂等）的事件 `POST /api/emit`（payload 仅 `category` G/V/S 与 `score`；默认仅回环地址、绕开系统代理；支持 `--dry-run` / `--user-id`；实测真实后端 4 行入库、重复导入不重复记账）；`tests/test_privacy.py` 放行该脚本并断言其回环限制；README 增「纠错评测」「一键导入」两节，`references/correction.md` 与 `references/note-activation.md` 同步；dist 纳入 `eval/` 与新增脚本共 35 个文件；测试 87 → 113 项。
 - **v1.4.2**：全仓口径核对。README 修正笔记侧场景标签数与全量场景标签数（91 张 / 7.5%、5565 张 / 83.1%）；`SKILL.md` 与 `part3-angle-framework.md` 的取卡示例由 `--topic` 改为 `--atlas-topic`（配抽题返回的 `atlas_scene`）；`merge_atlas.py` 文档与 `activation_deck_atlas.json` 的 `meta.note` 更新为 describe 由关键词挑出 136 张；`PRIVACY.md` 补状态文件字段，`THIRD_PARTY_NOTICES.md` 补 describe 来源；`references/scenes.md` 新增五场景与卡库 scene id 对照表，`references/activation.md` 补卡字段 `conf` 并标明 1235 条去重后为 1220 张卡；`package_skill.py` 将 `PRIVACY.md` 打入 dist（29 个文件）；新增 `tests/test_docs.py` 锁定文档数字与卡库/题库统计一致；测试 80 → 87 项。
 - **v1.4.1**：隐私条款成文并加测试守护。新增 `PRIVACY.md`（数据流向、三类落盘文件、分享前处理、完整性校验）；`tests/test_privacy.py` 断言导出 CSV 表头恒为五列元数据、样例口语原文不出现在导出文件、多余原文字段被丢弃，并对 `scripts/` 做 AST 检查确保无网络模块；新增 `scripts/make_checksums.py` 与 `SHA256SUMS`（覆盖发布文件与 dist 包哈希，CI 校验同步）；测试 68 → 80 项。
 - **v1.4.0**：修复标签与检索链路。`describe` 桶原来 14 张全是"影响/惊讶/特征"类抽象表达，现改为只按外貌、材质、气味、性格关键词打标（笔记侧 7 张），并由 Word Atlas 补 136 张搭配，`describe` 合计 143 张；`draw_part3.py` 改为输出 `atlas_topic` 并用 `--atlas-topic` 精确过滤（原 `--topic` 文本匹配在 233 个话题中仅 39.9% 命中）；新增 `build_full_deck.py` 固化全量卡库，纯文本宿主回退路径的卡量从十几张升到与脚本路径一致；新增可选激活状态文件（`record_activation.py` + `retrieve_cards.py --state`）；`retrieve_cards.py` 增 `--strict-topic` 告警与 `--atlas-topic`；README 补各场景卡数与来源明细、Part 3 题库口径、客户端模型依赖说明；测试 45 → 68 项。

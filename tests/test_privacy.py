@@ -68,12 +68,17 @@ class ExportMinimalismTest(unittest.TestCase):
 
 
 class NoNetworkTest(unittest.TestCase):
+    # 唯一允许带网络的脚本：push_reviewlog.py（可选一键导入桥，只 POST 到本机回环地址）
+    NETWORK_ALLOWED = {"push_reviewlog.py"}
+
     def test_scripts_do_not_import_network_modules(self):
         import ast
         from pathlib import Path as P
         banned = {"socket", "urllib", "requests", "http", "httpx", "ssl", "ftplib", "telnetlib"}
         root = P(__file__).resolve().parent.parent / "scripts"
         for p in root.glob("*.py"):
+            if p.name in self.NETWORK_ALLOWED:
+                continue
             tree = ast.parse(p.read_text(encoding="utf-8"))
             for node in ast.walk(tree):
                 names = []
@@ -83,6 +88,15 @@ class NoNetworkTest(unittest.TestCase):
                     names = [node.module.split(".")[0]]
                 hit = banned.intersection(names)
                 self.assertFalse(hit, f"{p.name} 引入了网络模块 {hit}")
+
+    def test_network_bridge_is_loopback_only(self):
+        """允许联网的只有导入桥，且它默认只接受回环地址。"""
+        import push_reviewlog as pr
+        self.assertEqual(pr.LOOPBACK_HOSTS, {"127.0.0.1", "localhost", "::1"})
+        self.assertEqual(pr.DEFAULT_API, "http://127.0.0.1:8765")
+        with self.assertRaises(ValueError):
+            pr.validate_api("http://example.com:8765")
+        self.assertEqual(pr.validate_api("http://127.0.0.1:8765/"), "http://127.0.0.1:8765")
 
 
 if __name__ == "__main__":
