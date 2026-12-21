@@ -1,4 +1,4 @@
-﻿# 场景化英语口语陪练 Skill
+# 场景化英语口语陪练 Skill
 
 ## 1. 定位
 
@@ -62,7 +62,7 @@
 
 ### 3.2 Part 3 题库
 
-`scripts/prepare_part3.py` 把第三方题库整理为 `references/part3-questions.json`，题库 1351 题 / 233 话题，按提问形式分三层：part3 272 题（抽象讨论）、part1 845 题（个人化事实提问）、unsure 234 题。`scripts/draw_part3.py` 默认只抽 part3 层，返回 `direction`（查 `references/part3-angle-framework.md` 得角度与论证套路）与 `atlas_topic`（Part 3 话题 → Word Atlas 19 个大类的显式映射，取搭配用 `retrieve_cards.py --scene cambridge_part3 --atlas-topic <类>`）。233 个话题的映射全部能检索到卡。
+`scripts/prepare_part3.py` 把第三方题库整理为 `references/part3-questions.json`，题库 1351 题 / 233 话题，按提问形式分三层：part3 272 题（抽象讨论）、part1 845 题（个人化事实提问）、unsure 234 题。`scripts/draw_part3.py` 默认只抽 part3 层，返回 `direction`（查 `references/part3-angle-framework.md` 得角度与论证套路）、`atlas_topic`（Word Atlas 19 个大类的显式映射）与 `atlas_scene`（该话题所在的场景桶）。取搭配用 `retrieve_cards.py --scene <atlas_scene> --atlas-topic <atlas_topic>`，两个字段都取抽题返回值；233 个话题的（场景, 话题）组合全部能取到卡（最少 52 张、中位 342 张，`tests/test_part3.py` 断言）。固定写 `--scene cambridge_part3` 会让 233 个话题中的 78 个取不到卡。
 
 ### 3.3 评测数据
 
@@ -101,7 +101,7 @@
 | 规则基线在 R（语义／逻辑不通）类召回 20.0%（2/10） | 8 条漏报全为 R 类（逻辑矛盾、语义指向说反） | 词表规则覆盖不了语义层，是规则参考基线的上限；模型需在同一金标上替换 `judge` 复测 |
 | κ=1.000，bootstrap 退化到 [1.000, 1.000] | A/B 二分类 100% 一致，无分歧 | 构造样本 + 同规范双 AI 标注者，本集偏易；一致性只反映规范可复现性，不代表真人标注者间信度 |
 | `describe` 桶首版 14 张全是"影响/惊讶/特征"类抽象表达 | 场景桶里没有可用的人物/物品描述卡 | 只按外貌、材质、气味、性格关键词重打标（笔记 7 张），并由 Word Atlas 补 136 张，`describe` 合计 143 张；打标率不等于可用性 |
-| Part 3 取搭配用 `--topic` 文本子串匹配 | 233 个话题中仅 39.9% 能在搭配文本里命中 | 改为 `atlas_topic` 显式映射 + `--atlas-topic` 精确过滤，233 个话题全部可检索到卡 |
+| Part 3 取搭配用 `--topic` 文本子串匹配 | 233 个话题仅 96 个（41.2%）能在搭配的 en+cn 文本里子串命中（旧记录 39.9%，2026-12-21 复算）；若再固定 `--scene cambridge_part3`，78 个话题在该桶下为 0 张卡 | 改用 `atlas_topic` 显式映射并按抽题返回的 `atlas_scene` 精确过滤，233 个话题全部能取到卡（`tests/test_part3.py::test_atlas_topic_hint_resolves_in_deck`） |
 | 纯文本宿主回退路径只读 1220 张小卡库 | 场景桶极薄，与脚本路径取卡量不一致 | `build_full_deck.py` 固化 6694 张全量卡库，两条路径读同一份数据 |
 | 文档数字与数据脱节 | README 与参考文档曾出现与实际卡库、题库不符的旧口径张数、标签数与已废弃的取卡参数示例 | `tests/test_docs.py` 从卡库与题库 JSON 校验文档数字，并把旧口径字符串列为禁止项；旧数字只保留在 `docs/HISTORY.md` |
 | 一键导入桥首测回环请求返回 503 | 本机系统代理 127.0.0.1:10809 拦下 urllib 回环请求 | 导入桥显式 `build_opener(ProxyHandler({}))`；真实后端端到端验证 4 行入库、二次导入幂等（`event_key`） |
