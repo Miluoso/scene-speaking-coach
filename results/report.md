@@ -33,7 +33,7 @@ A/B 二分类分歧 0 条；类别分歧 2 条：S004（A=R / B=Wform → 仲裁
 | precision | 100.0% | [100.0%, 100.0%] |
 | recall | 86.7% | [76.8%, 94.5%] |
 | F0.5（precision 权重 2×） | 0.970 | [0.943, 0.989] |
-| accuracy | 92.0% | — |
+| accuracy | 92.0% | [86.0%, 97.0%] |
 
 混淆矩阵：TP 52 / FP 0 / FN 8 / TN 40（见 `results/confusion_matrix.svg`）。
 

@@ -116,7 +116,8 @@ def render_report(m: dict, ag: dict, adj: dict) -> str:
         f"| precision | {pct(met['precision'])} | {ci(met['ci95']['precision'])} |",
         f"| recall | {pct(met['recall'])} | {ci(met['ci95']['recall'])} |",
         f"| F0.5（precision 权重 2×） | {met['f0_5']:.3f} | [{met['ci95']['f0_5'][0]:.3f}, {met['ci95']['f0_5'][1]:.3f}] |",
-        f"| accuracy | {pct(met['accuracy'])} | — |",
+        f"| accuracy | {pct(met['accuracy'])} | "
+        f"[{pct(met['ci95']['accuracy'][0])}, {pct(met['ci95']['accuracy'][1])}] |",
         "",
         f"混淆矩阵：TP {cm['tp']} / FP {cm['fp']} / FN {cm['fn']} / TN {cm['tn']}（见 `results/confusion_matrix.svg`）。",
         "",

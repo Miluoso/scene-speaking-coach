@@ -159,6 +159,33 @@ class DrawTest(unittest.TestCase):
             self.assertTrue(cards, t)
             self.assertTrue(all(c.get("topic") == v["atlas_topic"] for c in cards), t)
 
+    def test_atlas_topic_mapping_ambiguity_counts(self):
+        """话题→19 大类为关键词打分、同分按规则表顺序取第一个；README 引用的歧义数由此锁定。"""
+        data = questions()
+        idx = topic_index()
+        atlas = atlas_deck()
+        cards = {}
+        for cs in atlas["deck"].values():
+            for c in cs:
+                cards[c["topic"]] = cards.get(c["topic"], 0) + 1
+        ambiguous, smaller = 0, 0
+        for slug, body in data["topics"].items():
+            text = slug.replace("-", " ").replace("&", " ").lower()
+            qtext = " ".join(q["q"] for q in body["questions"]).lower()
+            scores = {topic: 2 * sum(1 for k in kws if k in text) + sum(1 for k in kws if k in qtext)
+                      for topic, kws in pp.ATLAS_TOPIC_RULES.items()}
+            top = max(scores.values())
+            winners = [k for k, v in scores.items() if v == top]
+            if top and len(winners) > 1:
+                ambiguous += 1
+                chosen = idx[slug]["atlas_topic"]
+                if cards.get(chosen, 0) < max(cards.get(w, 0) for w in winners):
+                    smaller += 1
+        self.assertEqual(ambiguous, 69, f"同分多解话题数变了：{ambiguous}")
+        self.assertEqual(smaller, 31, f"取到并列候选中较小桶的话题数变了：{smaller}")
+        society = sum(1 for v in idx.values() if v["atlas_topic"] == "society")
+        self.assertEqual(society, 71, f"落 society 的话题数变了：{society}")
+
 
 if __name__ == "__main__":
     unittest.main()

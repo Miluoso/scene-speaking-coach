@@ -1,4 +1,4 @@
-# 场景化英语口语陪练 Skill
+﻿# 场景化英语口语陪练 Skill
 
 ## 1. 定位
 
@@ -18,7 +18,7 @@
 | 纠错 precision | 100.0% | `gold/` 100 条冻结样本（该纠 60 / 不纠 40，6 类各 10）；被测 = `scripts/correction_gate.py` 规则参考基线，非模型输出 | [100.0%, 100.0%] | 自跑：`scripts/evaluate_corrector.py` |
 | 纠错 recall | 86.7% | 同上 | [76.8%, 94.5%] | 自跑 |
 | F0.5（precision 权重 2×） | 0.970 | 同上 | [0.943, 0.989] | 自跑 |
-| accuracy | 92.0% | 同上，TP 52 / FP 0 / FN 8 / TN 40 | 未计算（单次点估计） | 自跑 |
+| accuracy | 92.0% | 同上，TP 52 / FP 0 / FN 8 / TN 40 | [86.0%, 97.0%] | 自跑 |
 | 分类别召回 | ArtOrDet / Nn_SVA / Prep / Wci / Wform 各 100%，R 20.0%（2/10） | 同上，每类 n=10 | 未计算（n=10 时区间过宽） | 自跑 |
 | 标注一致性 Cohen's κ | 1.000 | A/B 二分类，100 条，两位标注者均为 AI | [1.000, 1.000]（退化区间） | 自跑：`scripts/score_agreement.py` |
 | 平凡基线（全部纠） | precision 60.0% / recall 100.0% / F0.5 0.652 | 同上 | 未计算 | 自跑 |
@@ -100,8 +100,9 @@
 | **已撤回（2026-12-21）**：v1.5.0 的 100 条 9 类金标评测 | precision 100.0% / recall 93.3% / F1 0.966 | 9 类标签互相重叠、判定单位与仲裁规则未定义、单标注者且无一致性检验、样本无冻结哈希 → 重建为 `gold/` 的 6 类 100 条冻结样本 + A/B 双标注 + κ；原数字与旧目录 `eval/` 已删除，撤回原文见 `docs/HISTORY.md` |
 | 规则基线在 R（语义／逻辑不通）类召回 20.0%（2/10） | 8 条漏报全为 R 类（逻辑矛盾、语义指向说反） | 词表规则覆盖不了语义层，是规则参考基线的上限；模型需在同一金标上替换 `judge` 复测 |
 | κ=1.000，bootstrap 退化到 [1.000, 1.000] | A/B 二分类 100% 一致，无分歧 | 构造样本 + 同规范双 AI 标注者，本集偏易；一致性只反映规范可复现性，不代表真人标注者间信度 |
-| `describe` 桶首版 14 张全是"影响/惊讶/特征"类抽象表达 | 场景桶里没有可用的人物/物品描述卡 | 只按外貌、材质、气味、性格关键词重打标（笔记 7 张），并由 Word Atlas 补 136 张，`describe` 合计 143 张；打标率不等于可用性 |
-| Part 3 取搭配用 `--topic` 文本子串匹配 | 233 个话题仅 96 个（41.2%）能在搭配的 en+cn 文本里子串命中（旧记录 39.9%，2026-12-21 复算）；若再固定 `--scene cambridge_part3`，78 个话题在该桶下为 0 张卡 | 改用 `atlas_topic` 显式映射并按抽题返回的 `atlas_scene` 精确过滤，233 个话题全部能取到卡（`tests/test_part3.py::test_atlas_topic_hint_resolves_in_deck`） |
+| `describe` 桶首版 14 张全是"影响/惊讶/特征"类抽象表达 | 重打标后仍不彻底：笔记侧 7 张里只有 `out of character`、`give off sth` 属感知类，其余 5 张（`be designed to do`、`be characteristic of`、`be characterized by`、`take shape`、`in shape`）是功能/特征类抽象搭配 | Word Atlas 侧按外貌、材质、气味、性格关键词挑出 136 张，`describe` 合计 143 张；笔记侧 5 张未清，属已知残留 |
+| Part 3 取搭配用 `--topic` 文本子串匹配 | 233 个话题仅 96 个（41.2%，多种子串口径 41.2%–42.9%）能在搭配文本里命中；旧记录 39.9% 用当前数据与四种口径均复算不出，待核实；若固定 `--scene cambridge_part3`，78 个话题在该桶下为 0 张卡 | 改用 `atlas_topic` 显式映射并按抽题返回的 `atlas_scene` 精确过滤，233 个话题全部能取到卡（`tests/test_part3.py::test_atlas_topic_hint_resolves_in_deck`） |
+| Part 3 话题 → Word Atlas 19 大类为关键词打分，同分时按规则表顺序取第一个 | 233 个话题中 69 个（29.6%）存在同分多解（2–7 个候选并列），其中 31 个取到的是并列候选中卡量较小的桶；71 个话题（30.5%）落在通用大类 `society` | 映射是规则近似，不是语义最优；数字由 `tests/test_part3.py` 锁定，人工复核 69 个歧义话题列为待办 |
 | 纯文本宿主回退路径只读 1220 张小卡库 | 场景桶极薄，与脚本路径取卡量不一致 | `build_full_deck.py` 固化 6694 张全量卡库，两条路径读同一份数据 |
 | 文档数字与数据脱节 | README 与参考文档曾出现与实际卡库、题库不符的旧口径张数、标签数与已废弃的取卡参数示例 | `tests/test_docs.py` 从卡库与题库 JSON 校验文档数字，并把旧口径字符串列为禁止项；旧数字只保留在 `docs/HISTORY.md` |
 | 一键导入桥首测回环请求返回 503 | 本机系统代理 127.0.0.1:10809 拦下 urllib 回环请求 | 导入桥显式 `build_opener(ProxyHandler({}))`；真实后端端到端验证 4 行入库、二次导入幂等（`event_key`） |
@@ -147,7 +148,7 @@ python3 scripts/export_reviewlog.py --demo --out reviewlog.csv # 生成五列示
 ### 5.3 校验
 
 ```bash
-python3 -m unittest discover -s tests -t tests -v    # 133 个测试
+python3 -m unittest discover -s tests -t tests -v    # 134 个测试
 python3 scripts/build_full_deck.py --check           # 全量卡库与源卡库一致
 python3 scripts/package_skill.py --check             # dist 与仓库一致
 python3 scripts/make_checksums.py --check            # SHA256SUMS 与发布文件一致

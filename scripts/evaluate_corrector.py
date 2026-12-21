@@ -62,13 +62,13 @@ def percentile(sorted_vals, q):
 
 
 def bootstrap_ci(pairs, boot: int = BOOT, seed: int = SEED):
-    """pairs: [(gold_pos: bool, pred_pos: bool)]；返回 P/R/F0.5 的 95% CI。"""
+    """pairs: [(gold_pos: bool, pred_pos: bool)]；返回 P/R/F0.5/accuracy 的 95% CI。"""
     rng = random.Random(seed)
     n = len(pairs)
-    ps, rs, fs = [], [], []
+    ps, rs, fs, accs = [], [], [], []
     for _ in range(boot):
         idx = [rng.randrange(n) for _ in range(n)]
-        tp = fp = fn = 0
+        tp = fp = fn = tn = 0
         for i in idx:
             g, p = pairs[i]
             if p and g:
@@ -77,6 +77,8 @@ def bootstrap_ci(pairs, boot: int = BOOT, seed: int = SEED):
                 fp += 1
             elif (not p) and g:
                 fn += 1
+            else:
+                tn += 1
         p_, r_, f_ = prf(tp, fp, fn)
         if p_ is not None:
             ps.append(p_)
@@ -84,8 +86,9 @@ def bootstrap_ci(pairs, boot: int = BOOT, seed: int = SEED):
             rs.append(r_)
         if f_ is not None:
             fs.append(f_)
+        accs.append((tp + tn) / n)
     ci = {}
-    for name, vals in (("precision", ps), ("recall", rs), ("f0_5", fs)):
+    for name, vals in (("precision", ps), ("recall", rs), ("f0_5", fs), ("accuracy", accs)):
         vals = sorted(vals)
         ci[name] = [round(percentile(vals, 0.025), 4), round(percentile(vals, 0.975), 4)]
     return ci
