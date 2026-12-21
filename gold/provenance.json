@@ -1,0 +1,802 @@
+{
+ "S001": {
+  "cid": "P-Wci-12",
+  "bucket": "Wci",
+  "should_correct": true,
+  "error_type": "Wci",
+  "card": "traffic jam",
+  "note": "traffic 用 heavy/busy"
+ },
+ "S002": {
+  "cid": "P-Art-10",
+  "bucket": "ArtOrDet",
+  "should_correct": true,
+  "error_type": "ArtOrDet",
+  "card": "job offer",
+  "note": "缺冠词 a"
+ },
+ "S003": {
+  "cid": "N-39",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "",
+  "note": "正确用法"
+ },
+ "S004": {
+  "cid": "P-R-02",
+  "bucket": "R",
+  "should_correct": true,
+  "error_type": "R",
+  "card": "",
+  "note": "learn/teach 角色说反"
+ },
+ "S005": {
+  "cid": "P-Wf-02",
+  "bucket": "Wform",
+  "should_correct": true,
+  "error_type": "Wform",
+  "card": "be bored with/be fed up with/be tired of",
+  "note": "-ed/-ing 形容词混淆"
+ },
+ "S006": {
+  "cid": "N-38",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "",
+  "note": "正确用法"
+ },
+ "S007": {
+  "cid": "P-Nn-11",
+  "bucket": "Nn_SVA",
+  "should_correct": true,
+  "error_type": "Nn_SVA",
+  "card": "civil servant",
+  "note": "名词单复数：are 后接复数"
+ },
+ "S008": {
+  "cid": "N-14",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "at the moment",
+  "note": "正确用法"
+ },
+ "S009": {
+  "cid": "P-Prep-06",
+  "bucket": "Prep",
+  "should_correct": true,
+  "error_type": "Prep",
+  "card": "be satisfied with",
+  "note": "satisfied with"
+ },
+ "S010": {
+  "cid": "N-02",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "on board",
+  "note": "正确用法"
+ },
+ "S011": {
+  "cid": "P-Wci-02",
+  "bucket": "Wci",
+  "should_correct": true,
+  "error_type": "Wci",
+  "card": "",
+  "note": "make a mistake"
+ },
+ "S012": {
+  "cid": "P-Art-04",
+  "bucket": "ArtOrDet",
+  "should_correct": true,
+  "error_type": "ArtOrDet",
+  "card": "on the road",
+  "note": "缺冠词 the"
+ },
+ "S013": {
+  "cid": "N-46",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "",
+  "note": "口语省略可接受"
+ },
+ "S014": {
+  "cid": "N-51",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "",
+  "note": "口语尾置介词可接受"
+ },
+ "S015": {
+  "cid": "P-Nn-06",
+  "bucket": "Nn_SVA",
+  "should_correct": true,
+  "error_type": "Nn_SVA",
+  "card": "care for sb",
+  "note": "主谓一致：复数主语配 -s 动词"
+ },
+ "S016": {
+  "cid": "N-37",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "be bored with/be fed up with/be tired of",
+  "note": "正确用法"
+ },
+ "S017": {
+  "cid": "P-Prep-01",
+  "bucket": "Prep",
+  "should_correct": true,
+  "error_type": "Prep",
+  "card": "depend on",
+  "note": "depend on"
+ },
+ "S018": {
+  "cid": "P-Wci-05",
+  "bucket": "Wci",
+  "should_correct": true,
+  "error_type": "Wci",
+  "card": "make progress",
+  "note": "make progress"
+ },
+ "S019": {
+  "cid": "N-04",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "be fond of",
+  "note": "正确用法"
+ },
+ "S020": {
+  "cid": "N-45",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "",
+  "note": "非正式口语可接受"
+ },
+ "S021": {
+  "cid": "P-Prep-07",
+  "bucket": "Prep",
+  "should_correct": true,
+  "error_type": "Prep",
+  "card": "be responsible for",
+  "note": "responsible for"
+ },
+ "S022": {
+  "cid": "N-31",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "",
+  "note": "正确用法"
+ },
+ "S023": {
+  "cid": "N-43",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "",
+  "note": "正确用法（与正例 P-Wf-12 对照）"
+ },
+ "S024": {
+  "cid": "N-17",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "depend on",
+  "note": "正确用法（与正例 P-Nn-04 对照）"
+ },
+ "S025": {
+  "cid": "N-41",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "",
+  "note": "正确用法（与正例 P-Wf-10 对照）"
+ },
+ "S026": {
+  "cid": "P-Prep-09",
+  "bucket": "Prep",
+  "should_correct": true,
+  "error_type": "Prep",
+  "card": "accuse sb of sth",
+  "note": "accuse sb of"
+ },
+ "S027": {
+  "cid": "P-Wci-10",
+  "bucket": "Wci",
+  "should_correct": true,
+  "error_type": "Wci",
+  "card": "",
+  "note": "improve my English"
+ },
+ "S028": {
+  "cid": "P-Art-08",
+  "bucket": "ArtOrDet",
+  "should_correct": true,
+  "error_type": "ArtOrDet",
+  "card": "a wealth of sth",
+  "note": "缺冠词 a"
+ },
+ "S029": {
+  "cid": "P-Art-11",
+  "bucket": "ArtOrDet",
+  "should_correct": true,
+  "error_type": "ArtOrDet",
+  "card": "a preference for",
+  "note": "缺冠词 a"
+ },
+ "S030": {
+  "cid": "P-Wf-03",
+  "bucket": "Wform",
+  "should_correct": true,
+  "error_type": "Wform",
+  "card": "",
+  "note": "副词 very well"
+ },
+ "S031": {
+  "cid": "P-Prep-12",
+  "bucket": "Prep",
+  "should_correct": true,
+  "error_type": "Prep",
+  "card": "be aware of",
+  "note": "aware of"
+ },
+ "S032": {
+  "cid": "N-12",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "attach importance to sth",
+  "note": "正确用法"
+ },
+ "S033": {
+  "cid": "P-Art-09",
+  "bucket": "ArtOrDet",
+  "should_correct": true,
+  "error_type": "ArtOrDet",
+  "card": "a candidate for sth",
+  "note": "缺冠词 a"
+ },
+ "S034": {
+  "cid": "N-47",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "",
+  "note": "口语省略可接受"
+ },
+ "S035": {
+  "cid": "N-05",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "apply for sth",
+  "note": "正确用法"
+ },
+ "S036": {
+  "cid": "P-Nn-08",
+  "bucket": "Nn_SVA",
+  "should_correct": true,
+  "error_type": "Nn_SVA",
+  "card": "a candidate for sth",
+  "note": "名词单复数：three 后接复数"
+ },
+ "S037": {
+  "cid": "P-Art-02",
+  "bucket": "ArtOrDet",
+  "should_correct": true,
+  "error_type": "ArtOrDet",
+  "card": "in the long run",
+  "note": "缺冠词 the"
+ },
+ "S038": {
+  "cid": "P-R-11",
+  "bucket": "R",
+  "should_correct": true,
+  "error_type": "R",
+  "card": "",
+  "note": "remember/remind 说反"
+ },
+ "S039": {
+  "cid": "P-R-12",
+  "bucket": "R",
+  "should_correct": true,
+  "error_type": "R",
+  "card": "",
+  "note": "前后矛盾，语义不通"
+ },
+ "S040": {
+  "cid": "P-Wf-06",
+  "bucket": "Wform",
+  "should_correct": true,
+  "error_type": "Wform",
+  "card": "",
+  "note": "look forward to doing"
+ },
+ "S041": {
+  "cid": "N-42",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "",
+  "note": "正确用法（与正例 P-Wf-11 对照）"
+ },
+ "S042": {
+  "cid": "N-52",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "",
+  "note": "表示“不用了”的固定说法"
+ },
+ "S043": {
+  "cid": "P-R-03",
+  "bucket": "R",
+  "should_correct": true,
+  "error_type": "R",
+  "card": "",
+  "note": "双重否定导致语义相反"
+ },
+ "S044": {
+  "cid": "P-R-07",
+  "bucket": "R",
+  "should_correct": true,
+  "error_type": "R",
+  "card": "",
+  "note": "前后矛盾，语义不通"
+ },
+ "S045": {
+  "cid": "P-R-06",
+  "bucket": "R",
+  "should_correct": true,
+  "error_type": "R",
+  "card": "",
+  "note": "原因与常识矛盾，语义不通"
+ },
+ "S046": {
+  "cid": "P-Wci-09",
+  "bucket": "Wci",
+  "should_correct": true,
+  "error_type": "Wci",
+  "card": "",
+  "note": "price 用 high"
+ },
+ "S047": {
+  "cid": "N-32",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "",
+  "note": "正确用法"
+ },
+ "S048": {
+  "cid": "N-21",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "a set of sth",
+  "note": "正确用法"
+ },
+ "S049": {
+  "cid": "P-Wf-07",
+  "bucket": "Wform",
+  "should_correct": true,
+  "error_type": "Wform",
+  "card": "encourage sb to do",
+  "note": "encourage sb to do 缺 to"
+ },
+ "S050": {
+  "cid": "N-03",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "on schedule",
+  "note": "正确用法"
+ },
+ "S051": {
+  "cid": "N-26",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "",
+  "note": "正确用法"
+ },
+ "S052": {
+  "cid": "P-Wf-01",
+  "bucket": "Wform",
+  "should_correct": true,
+  "error_type": "Wform",
+  "card": "",
+  "note": "very 不能修饰动词"
+ },
+ "S053": {
+  "cid": "N-20",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "a candidate for sth",
+  "note": "正确用法"
+ },
+ "S054": {
+  "cid": "N-48",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "",
+  "note": "非正式表达可接受"
+ },
+ "S055": {
+  "cid": "P-R-10",
+  "bucket": "R",
+  "should_correct": true,
+  "error_type": "R",
+  "card": "",
+  "note": "因果矛盾，语义不通"
+ },
+ "S056": {
+  "cid": "P-R-08",
+  "bucket": "R",
+  "should_correct": true,
+  "error_type": "R",
+  "card": "",
+  "note": "因果矛盾，语义不通"
+ },
+ "S057": {
+  "cid": "P-Nn-10",
+  "bucket": "Nn_SVA",
+  "should_correct": true,
+  "error_type": "Nn_SVA",
+  "card": "a preference for",
+  "note": "名词单复数：different 后接复数"
+ },
+ "S058": {
+  "cid": "P-Nn-02",
+  "bucket": "Nn_SVA",
+  "should_correct": true,
+  "error_type": "Nn_SVA",
+  "card": "be friendly to sb",
+  "note": "主谓一致：people 作复数"
+ },
+ "S059": {
+  "cid": "P-Wf-05",
+  "bucket": "Wform",
+  "should_correct": true,
+  "error_type": "Wform",
+  "card": "",
+  "note": "suggest 不接 sb to do"
+ },
+ "S060": {
+  "cid": "N-35",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "traffic jam",
+  "note": "正确用法"
+ },
+ "S061": {
+  "cid": "P-Wf-10",
+  "bucket": "Wform",
+  "should_correct": true,
+  "error_type": "Wform",
+  "card": "",
+  "note": "过去时间用过去式"
+ },
+ "S062": {
+  "cid": "P-R-05",
+  "bucket": "R",
+  "should_correct": true,
+  "error_type": "R",
+  "card": "",
+  "note": "亲属称谓说错，语义不通"
+ },
+ "S063": {
+  "cid": "P-Wci-06",
+  "bucket": "Wci",
+  "should_correct": true,
+  "error_type": "Wci",
+  "card": "",
+  "note": "make a decision"
+ },
+ "S064": {
+  "cid": "P-Nn-01",
+  "bucket": "Nn_SVA",
+  "should_correct": true,
+  "error_type": "Nn_SVA",
+  "card": "make progress",
+  "note": "主谓一致：第三人称单数"
+ },
+ "S065": {
+  "cid": "N-07",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "be capable of sth",
+  "note": "正确用法"
+ },
+ "S066": {
+  "cid": "P-Prep-02",
+  "bucket": "Prep",
+  "should_correct": true,
+  "error_type": "Prep",
+  "card": "apply for sth",
+  "note": "apply for 缺 for"
+ },
+ "S067": {
+  "cid": "P-Wf-04",
+  "bucket": "Wform",
+  "should_correct": true,
+  "error_type": "Wform",
+  "card": "",
+  "note": "interested in"
+ },
+ "S068": {
+  "cid": "N-27",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "",
+  "note": "正确用法"
+ },
+ "S069": {
+  "cid": "P-Art-12",
+  "bucket": "ArtOrDet",
+  "should_correct": true,
+  "error_type": "ArtOrDet",
+  "card": "in a hurry",
+  "note": "缺冠词 a"
+ },
+ "S070": {
+  "cid": "P-Nn-09",
+  "bucket": "Nn_SVA",
+  "should_correct": true,
+  "error_type": "Nn_SVA",
+  "card": "a set of sth",
+  "note": "名词单复数：two sets"
+ },
+ "S071": {
+  "cid": "P-Wf-09",
+  "bucket": "Wform",
+  "should_correct": true,
+  "error_type": "Wform",
+  "card": "",
+  "note": "间接疑问句语序"
+ },
+ "S072": {
+  "cid": "P-R-09",
+  "bucket": "R",
+  "should_correct": true,
+  "error_type": "R",
+  "card": "",
+  "note": "因果矛盾，语义不通"
+ },
+ "S073": {
+  "cid": "P-Nn-05",
+  "bucket": "Nn_SVA",
+  "should_correct": true,
+  "error_type": "Nn_SVA",
+  "card": "a range of sth",
+  "note": "主谓一致：the range of 作单数"
+ },
+ "S074": {
+  "cid": "P-Art-06",
+  "bucket": "ArtOrDet",
+  "should_correct": true,
+  "error_type": "ArtOrDet",
+  "card": "a couple of days",
+  "note": "缺冠词 a"
+ },
+ "S075": {
+  "cid": "P-Prep-03",
+  "bucket": "Prep",
+  "should_correct": true,
+  "error_type": "Prep",
+  "card": "arrive at/in",
+  "note": "arrive at/in，不用 to"
+ },
+ "S076": {
+  "cid": "P-Prep-11",
+  "bucket": "Prep",
+  "should_correct": true,
+  "error_type": "Prep",
+  "card": "in accordance with",
+  "note": "in accordance with"
+ },
+ "S077": {
+  "cid": "N-15",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "depend on",
+  "note": "正确用法"
+ },
+ "S078": {
+  "cid": "N-50",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "",
+  "note": "口语中 less + 复数可接受"
+ },
+ "S079": {
+  "cid": "N-33",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "",
+  "note": "正确用法"
+ },
+ "S080": {
+  "cid": "N-49",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "",
+  "note": "口语可接受"
+ },
+ "S081": {
+  "cid": "P-Wci-07",
+  "bucket": "Wci",
+  "should_correct": true,
+  "error_type": "Wci",
+  "card": "",
+  "note": "turn on the light"
+ },
+ "S082": {
+  "cid": "P-Nn-12",
+  "bucket": "Nn_SVA",
+  "should_correct": true,
+  "error_type": "Nn_SVA",
+  "card": "a brain worker",
+  "note": "名词单复数：one of the + 复数"
+ },
+ "S083": {
+  "cid": "N-30",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "",
+  "note": "正确用法"
+ },
+ "S084": {
+  "cid": "N-44",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "",
+  "note": "正确用法（与正例 P-Wf-13 对照）"
+ },
+ "S085": {
+  "cid": "N-25",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "",
+  "note": "正确用法"
+ },
+ "S086": {
+  "cid": "N-28",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "",
+  "note": "正确用法"
+ },
+ "S087": {
+  "cid": "P-Art-01",
+  "bucket": "ArtOrDet",
+  "should_correct": true,
+  "error_type": "ArtOrDet",
+  "card": "daily life",
+  "note": "缺冠词 a"
+ },
+ "S088": {
+  "cid": "P-Prep-05",
+  "bucket": "Prep",
+  "should_correct": true,
+  "error_type": "Prep",
+  "card": "focus on",
+  "note": "focus on"
+ },
+ "S089": {
+  "cid": "N-09",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "be responsible for",
+  "note": "正确用法"
+ },
+ "S090": {
+  "cid": "N-40",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "encourage sb to do",
+  "note": "正确用法"
+ },
+ "S091": {
+  "cid": "P-Nn-04",
+  "bucket": "Nn_SVA",
+  "should_correct": true,
+  "error_type": "Nn_SVA",
+  "card": "depend on",
+  "note": "主谓一致：中心词 result 为单数"
+ },
+ "S092": {
+  "cid": "P-Wci-03",
+  "bucket": "Wci",
+  "should_correct": true,
+  "error_type": "Wci",
+  "card": "",
+  "note": "take a photo"
+ },
+ "S093": {
+  "cid": "P-Wf-13",
+  "bucket": "Wform",
+  "should_correct": true,
+  "error_type": "Wform",
+  "card": "",
+  "note": "since 用现在完成时"
+ },
+ "S094": {
+  "cid": "N-18",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "a range of sth",
+  "note": "正确用法"
+ },
+ "S095": {
+  "cid": "P-Wci-01",
+  "bucket": "Wci",
+  "should_correct": true,
+  "error_type": "Wci",
+  "card": "",
+  "note": "learn knowledge → gain/acquire knowledge"
+ },
+ "S096": {
+  "cid": "P-Wci-11",
+  "bucket": "Wci",
+  "should_correct": true,
+  "error_type": "Wci",
+  "card": "",
+  "note": "take medicine"
+ },
+ "S097": {
+  "cid": "N-19",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "job offer",
+  "note": "正确用法"
+ },
+ "S098": {
+  "cid": "N-23",
+  "bucket": "negative",
+  "should_correct": false,
+  "error_type": "",
+  "card": "a brain worker",
+  "note": "正确用法"
+ },
+ "S099": {
+  "cid": "P-Art-07",
+  "bucket": "ArtOrDet",
+  "should_correct": true,
+  "error_type": "ArtOrDet",
+  "card": "a range of sth",
+  "note": "缺冠词 a"
+ },
+ "S100": {
+  "cid": "P-Prep-04",
+  "bucket": "Prep",
+  "should_correct": true,
+  "error_type": "Prep",
+  "card": "be capable of sth",
+  "note": "capable of doing"
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "dataset": {
+  "items": "gold/items.jsonl",
+  "gold": "gold/adjudicated.jsonl",
+  "n": 100,
+  "gold_correct": 60,
+  "gold_ignore": 40
+ },
+ "system": "scripts/correction_gate.py（规则参考基线）",
+ "confusion": {
+  "tp": 52,
+  "fp": 0,
+  "fn": 8,
+  "tn": 40
+ },
+ "metrics": {
+  "precision": 1.0,
+  "recall": 0.8667,
+  "f0_5": 0.9701,
+  "accuracy": 0.92,
+  "ci95": {
+   "precision": [
+    1.0,
+    1.0
+   ],
+   "recall": [
+    0.7678,
+    0.9455
+   ],
+   "f0_5": [
+    0.943,
+    0.9886
+   ]
+  }
+ },
+ "by_type": {
+  "ArtOrDet": {
+   "gold": 10,
+   "detected": 10,
+   "recall": 1.0,
+   "type_correct": 10
+  },
+  "Nn_SVA": {
+   "gold": 10,
+   "detected": 10,
+   "recall": 1.0,
+   "type_correct": 10
+  },
+  "Prep": {
+   "gold": 10,
+   "detected": 10,
+   "recall": 1.0,
+   "type_correct": 10
+  },
+  "Wci": {
+   "gold": 10,
+   "detected": 10,
+   "recall": 1.0,
+   "type_correct": 10
+  },
+  "Wform": {
+   "gold": 10,
+   "detected": 10,
+   "recall": 1.0,
+   "type_correct": 10
+  },
+  "R": {
+   "gold": 10,
+   "detected": 2,
+   "recall": 0.2,
+   "type_correct": 2
+  }
+ },
+ "baselines": {
+  "always_correct": {
+   "precision": 0.6,
+   "recall": 1.0,
+   "f0_5": 0.6522
+  },
+  "always_ignore": {
+   "precision": null,
+   "recall": 0.0,
+   "f0_5": 0.0
+  }
+ },
+ "false_negatives": [
+  {
+   "id": "S038",
+   "utterance": "Please remember me to bring the book.",
+   "gold_type": "R"
+  },
+  {
+   "id": "S039",
+   "utterance": "She is very generous, but she never shares anything with others.",
+   "gold_type": "R"
+  },
+  {
+   "id": "S044",
+   "utterance": "I am the only child, but I have a sister.",
+   "gold_type": "R"
+  },
+  {
+   "id": "S045",
+   "utterance": "I like winter because it is very hot.",
+   "gold_type": "R"
+  },
+  {
+   "id": "S055",
+   "utterance": "I didn't eat breakfast, so I am very full now.",
+   "gold_type": "R"
+  },
+  {
+   "id": "S056",
+   "utterance": "The bag is cheap, so I can't afford it.",
+   "gold_type": "R"
+  },
+  {
+   "id": "S062",
+   "utterance": "My mother's sister is my uncle.",
+   "gold_type": "R"
+  },
+  {
+   "id": "S072",
+   "utterance": "I ran out of money, so I bought a new car.",
+   "gold_type": "R"
+  }
+ ],
+ "false_positives": [],
+ "category_mismatches": []
+}

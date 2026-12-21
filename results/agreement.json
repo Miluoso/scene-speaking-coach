@@ -1,0 +1,85 @@
+{
+ "n": 100,
+ "binary": {
+  "both_should_correct": 60,
+  "both_ignore": 40,
+  "a_only": 0,
+  "b_only": 0,
+  "observed_agreement": 1.0,
+  "cohen_kappa": 1.0,
+  "kappa_ci95": [
+   1.0,
+   1.0
+  ],
+  "interpretation": "几乎完全一致（Landis & Koch）"
+ },
+ "by_type": {
+  "ArtOrDet": {
+   "a_positive": 10,
+   "b_also_positive": 10,
+   "decision_agreement": 1.0,
+   "type_match": 10
+  },
+  "Nn_SVA": {
+   "a_positive": 10,
+   "b_also_positive": 10,
+   "decision_agreement": 1.0,
+   "type_match": 10
+  },
+  "Prep": {
+   "a_positive": 10,
+   "b_also_positive": 10,
+   "decision_agreement": 1.0,
+   "type_match": 10
+  },
+  "Wci": {
+   "a_positive": 10,
+   "b_also_positive": 10,
+   "decision_agreement": 1.0,
+   "type_match": 10
+  },
+  "Wform": {
+   "a_positive": 10,
+   "b_also_positive": 10,
+   "decision_agreement": 1.0,
+   "type_match": 10
+  },
+  "R": {
+   "a_positive": 10,
+   "b_also_positive": 10,
+   "decision_agreement": 1.0,
+   "type_match": 8
+  }
+ },
+ "disagreements": [],
+ "type_mismatches": [
+  {
+   "id": "S004",
+   "a_error_type": "R",
+   "b_error_type": "Wform"
+  },
+  {
+   "id": "S038",
+   "a_error_type": "R",
+   "b_error_type": "Wform"
+  }
+ ],
+ "label_counts_a": {
+  "Wci": 10,
+  "ArtOrDet": 10,
+  "ignore": 40,
+  "R": 10,
+  "Wform": 10,
+  "Nn_SVA": 10,
+  "Prep": 10
+ },
+ "label_counts_b": {
+  "Wci": 10,
+  "ArtOrDet": 10,
+  "ignore": 40,
+  "Wform": 12,
+  "Nn_SVA": 10,
+  "Prep": 10,
+  "R": 8
+ }
+}

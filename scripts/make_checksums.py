@@ -2,7 +2,7 @@
 """生成 SHA256SUMS：列出发布文件的哈希，供用户核对未被篡改。
 
 覆盖范围与 dist 包一致（SKILL.md、README.md、LICENSE、PRIVACY.md、THIRD_PARTY_NOTICES.md、
-references/、scripts/、eval/）+ dist/scene-speaking-coach.zip 本身。
+references/、scripts/、gold/、results/）+ dist/scene-speaking-coach.zip 本身。
 不包含：SHA256SUMS 自身、tests/、.github/（这些是仓库侧文件，不随技能分发）。
 
 用法：
@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "SHA256SUMS"
 DIST = ROOT / "dist" / "scene-speaking-coach.zip"
 EXTRA_FILES = ["SKILL.md", "README.md", "LICENSE", "PRIVACY.md", "THIRD_PARTY_NOTICES.md"]
-EXTRA_DIRS = ["references", "scripts", "eval", "assets"]
+EXTRA_DIRS = ["references", "scripts", "gold", "results", "assets"]
 EXCLUDE = {"__pycache__"}
 EXCLUDE_SUFFIX = {".pyc", ".pyo"}
 

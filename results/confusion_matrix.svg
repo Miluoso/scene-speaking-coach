@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="400" viewBox="0 0 460 400" font-family="Georgia, serif">
+<rect width="460" height="400" fill="#f7f4ec"/>
+<text x="230.0" y="34" text-anchor="middle" font-size="16" fill="#26221e">Confusion matrix (n=100)</text>
+<text x="185" y="62" text-anchor="middle" font-size="12" fill="#7a7264">system: should correct</text>
+<text x="370" y="62" text-anchor="middle" font-size="12" fill="#7a7264">system: ignore</text>
+<text x="30" y="160" text-anchor="middle" font-size="12" fill="#7a7264" transform="rotate(-90 30 160)">gold: should correct</text>
+<text x="30" y="290" text-anchor="middle" font-size="12" fill="#7a7264" transform="rotate(-90 30 290)">gold: ignore</text>
+<rect x="70" y="90" width="130" height="100" fill="#efe7d6" stroke="#cfc6b4"/>
+<text x="135" y="140" text-anchor="middle" font-size="30" fill="#26221e">52</text>
+<text x="135" y="166" text-anchor="middle" font-size="12" fill="#7a7264">TP</text>
+<rect x="260" y="90" width="130" height="100" fill="#f3ddd3" stroke="#cfc6b4"/>
+<text x="325" y="140" text-anchor="middle" font-size="30" fill="#26221e">8</text>
+<text x="325" y="166" text-anchor="middle" font-size="12" fill="#7a7264">FN</text>
+<rect x="70" y="220" width="130" height="100" fill="#f3ddd3" stroke="#cfc6b4"/>
+<text x="135" y="270" text-anchor="middle" font-size="30" fill="#26221e">0</text>
+<text x="135" y="296" text-anchor="middle" font-size="12" fill="#7a7264">FP</text>
+<rect x="260" y="220" width="130" height="100" fill="#efe7d6" stroke="#cfc6b4"/>
+<text x="325" y="270" text-anchor="middle" font-size="30" fill="#26221e">40</text>
+<text x="325" y="296" text-anchor="middle" font-size="12" fill="#7a7264">TN</text>
+</svg>

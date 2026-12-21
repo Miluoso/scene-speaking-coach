@@ -1,4 +1,4 @@
-﻿# 场景化英语口语陪练 Skill
+# 场景化英语口语陪练 Skill
 
 标准 Agent Skill：把文件夹装进支持 `SKILL.md` 的客户端，AI 按场景开场、在对话内纠错、给地道表达替换、听不懂时降级救援，并把笔记里的固定表达与 Word Atlas 话题搭配在对话中逼出来用；需要练雅思 Part 3 时另有抽题 + 观点角度的一条路径。与「雅思遗忘体检」相互独立，仅以一份 CSV 数据格式对接。
 
@@ -61,22 +61,26 @@
 3. 按返回的 `atlas_topic`（Part 3 话题 → Word Atlas 19 个大类的显式映射）取搭配：`scripts/retrieve_cards.py --scene cambridge_part3 --atlas-topic <atlas_topic>`。不用 `--topic`，那是文本子串匹配，233 个话题里只有 39.9% 能在搭配文本里命中。
 4. 收尾按 CSV 格式导出复习日志。
 
-## 纠错评测（100 条人工标注集）
+## 纠错评测（100 条冻结样本）
 
-`references/correction.md` 的「只纠影响理解或学习目标的错误」原先只有规则描述，现已落成可执行判定层 + 100 条金标集，产出可复核的 precision / recall：
+`references/correction.md` 的「只纠影响理解或学习目标的错误」落成可评估的二分类任务：给定一条学习者口语输出，判断「该不该纠」，并给出 6 类错误标签（`ArtOrDet` / `Nn_SVA` / `Prep` / `Wci` / `Wform` / `R`）。标注单位是一条 utterance，只判「该不该纠 + 属于哪类」，不要求唯一改法。
 
-- 金标集：`eval/correction_gold.json`，100 条（应纠 60 / 不纠 40；9 类错误；casual 96 / formal 4），每条带 `gold_decision`、`gold_category`、`gold_corrected` 与标注依据。
-- 被测对象：`scripts/correction_gate.py`（规则参考实现，不调用模型）。`scripts/eval_correction.py` 计算指标并生成 `eval/correction_report.md` / `.json`；`--check` 校验报告与当前规则、金标一致，已进 CI。
+- 样本：`gold/`，100 条冻结样本（该纠 60 / 不纠 40；6 类各 10 条；种子 20261221；`build_sample.py --check` 防止漂移）。候选池 125 条，以自有卡库（1220 张固定表达卡）与 `upgrade.md` / `rescue.md` 语料为锚点；负例是卡句正确用法与口语可接受变体，正例是注入单一典型错误的对照句。
+- 标注：A（构建者）与 B（独立上下文标注员，只见盲测句与规范）各自标注 100 条；仲裁记录在 `gold/adjudicated.jsonl`，完整规范见 [`gold/README.md`](gold/README.md)。
+- 被测对象：`scripts/correction_gate.py`（规则参考基线，不调用模型）；`scripts/evaluate_corrector.py` 算指标，`scripts/make_report.py` 出报告与图，CI 用 `--check` 校验全部产物与当前金标一致。
 
-| 策略 | precision | recall | F1 |
-|---|---|---|---|
-| 全部纠 | 60.0% | 100.0% | 0.750 |
-| 全部不纠 | — | 0.0% | 0.000 |
-| 规则决策层 | 100.0%（95% CI 93.6–100.0） | 93.3%（95% CI 84.1–97.4） | 0.966 |
+| 指标 | 点估计 | 95% CI（1000 次 bootstrap） |
+|---|---|---|
+| precision | 100.0% | [100.0%, 100.0%] |
+| recall | 86.7% | [76.8%, 94.5%] |
+| F0.5（precision 权重 2×） | 0.970 | [0.943, 0.989] |
+| Cohen's κ（A/B 二分类） | 1.000 | [1.000, 1.000] |
 
-accuracy 96.0%，混淆矩阵 TP 56 / FP 0 / FN 4 / TN 40。分类别召回：noun / word_order / verb_agreement / register / transfer 100%，determiner / preposition / tense 87.5%，collocation 85.7%。4 条漏报是未入词表的隐含错误：特指冠词 `near window`、`prefer tea than`、过去时背景 `When I arrive home, my mother was cooking`、`-ed/-ing` 形容词 `I am very boring`。
+混淆矩阵 TP 52 / FP 0 / FN 8 / TN 40（[confusion_matrix.svg](results/confusion_matrix.svg)）；逐类一致率见 [agreement_by_type.svg](results/agreement_by_type.svg)。平凡基线：全部纠 P 60.0% / R 100.0% / F0.5 0.652；全部不纠 R 0.0%。分类别召回：ArtOrDet / Nn_SVA / Prep / Wci / Wform 均为 100%，R（语义／逻辑不通）20.0%——逻辑矛盾与语义指向错误靠词表规则覆盖不了，是规则基线与模型之间最需要补的差距。
 
-局限：单标注者（AI 按 `correction.md` 标注）的构造样本，无第二标注者一致性数据；规则基线不是模型输出，模型需在同一金标上跑同一脚本才有可比数字（替换 `correction_gate.judge` 即可）。
+局限：这是 100 条小样本，结论仅限此集；本 Skill 不落盘用户对话日志，样本为构造样本；两位标注者均为 AI（无真人标注者），κ=1.000 属「几乎完全一致」，按 Landis & Koch 阈值需警惕样本偏易；被测对象是规则参考基线而非宿主模型输出，模型需在同一冻结金标上替换 `correction_gate.judge` 复测才有可比数字。
+
+能力陈述：把口语纠错建成可评估的二分类系统，报 P/R/F0.5 与标注一致性，样本 100 条，CI 见 `results/report.md`。
 
 ## 安装
 
@@ -182,14 +186,28 @@ scene-speaking-coach/
 │   ├── draw_part3.py                 按话题抽 Part 3 题
 │   ├── export_reviewlog.py           导出作品一可导入 CSV
 │   ├── push_reviewlog.py             一键导入：reviewlog.csv → Event → POST /api/emit
-│   ├── correction_gate.py            纠错决策层（correction.md 判断口径的规则参考实现）
-│   ├── eval_correction.py            100 条金标评测，生成 precision / recall 报告
+│   ├── correction_gate.py            纠错决策层（规则参考基线，6 类错误标签）
+│   ├── build_sample.py               分层抽样并冻结 100 条样本
+│   ├── score_agreement.py            Cohen's κ、逐类一致率、分歧清单
+│   ├── evaluate_corrector.py         P / R / F0.5 + bootstrap 95% CI
+│   ├── make_report.py                生成 results/report.md 与两张 SVG
 │   ├── package_skill.py              打包 dist 并做一致性校验
 │   └── make_checksums.py             生成并校验 SHA256SUMS
-├── eval/
-│   ├── correction_gold.json          100 条纠错金标集（应纠 60 / 不纠 40）
-│   ├── correction_report.md          纠错决策评测报告（eval_correction.py 生成）
-│   └── correction_report.json        同一报告的机器可读版
+├── gold/                             纠错评测金标（说明见 gold/README.md）
+│   ├── candidates.json               125 条候选（6 类正例 73 + 负例 52）
+│   ├── sample_ids.json               冻结记录：种子、分层配额、items_sha256、100 个 ID
+│   ├── items.jsonl                   冻结的 100 条样本（S001–S100，已打乱）
+│   ├── items_for_annotation.jsonl    盲测文件（仅 id 与句子）
+│   ├── provenance.json               每条 ID 的构造来源与对应卡
+│   ├── annotations_A.jsonl           标注者 A
+│   ├── annotations_B.jsonl           标注者 B（独立上下文）
+│   └── adjudicated.jsonl             仲裁后最终金标（含分歧标记与理由）
+├── results/
+│   ├── report.md                     评测报告（指标 + κ + 分类别召回 + 局限）
+│   ├── metrics.json                  指标与 bootstrap CI（机器可读）
+│   ├── agreement.json                Cohen's κ 与逐类一致率
+│   ├── confusion_matrix.svg          混淆矩阵
+│   └── agreement_by_type.svg         逐类一致率条形图
 ├── tests/                            unittest：卡库、抽卡、状态机、CSV、题库、dist、隐私、哈希清单、文档口径、纠错评测、导入桥
 ├── .github/workflows/tests.yml       CI：Python 3.9 / 3.11 / 3.12
 └── dist/scene-speaking-coach.zip     与仓库文件内容逐字节一致的打包
@@ -198,11 +216,14 @@ scene-speaking-coach/
 ## 校验
 
 ```bash
-python3 -m unittest discover -s tests -t tests -v    # 113 个测试
+python3 -m unittest discover -s tests -t tests -v    # 129 个测试
 python3 scripts/build_full_deck.py --check           # 全量卡库与源卡库一致
 python3 scripts/package_skill.py --check             # dist 与仓库一致
 python3 scripts/make_checksums.py --check            # SHA256SUMS 与发布文件一致
-python3 scripts/eval_correction.py --check           # 纠错评测报告与规则/金标一致
+python3 scripts/build_sample.py --check              # 冻结样本与候选池/种子一致
+python3 scripts/score_agreement.py --check           # results/agreement.json 与 A/B 标注一致
+python3 scripts/evaluate_corrector.py --check        # results/metrics.json 与金标/规则一致
+python3 scripts/make_report.py --check               # 报告与两张 SVG 与结果一致
 ```
 
 CI 在三个 Python 版本上跑同一套测试，并冒烟全部脚本命令。
@@ -224,11 +245,12 @@ CI 在三个 Python 版本上跑同一套测试，并冒烟全部脚本命令。
 - 不做零基础启蒙，不替代真人，不做考试分数认证。
 - 1 / 3 / 7 天延时复现依赖宿主定时任务，Skill 自身不能主动推送。
 - `describe` 只有 143 张卡（其中 Word Atlas 供给 136 张），`travel` 292 张，明显少于 `cambridge_part3` 的 2970 张，场景间不均衡。
-- 纠错评测的 100 条金标为构造样本、单标注者；`correction_gate.py` 是规则参考基线而非模型，模型输出需在同一金标上复测。评测衡量的是"该不该纠"的判定与错误类别，不是改写句子的质量。
-- 一键导入依赖作品一后端在线（`/api/emit`）；离线时仍走 CSV 手动导入。重复导入会重复写事件。
+- 纠错评测的 100 条金标为构造样本、双 AI 标注者（无真人），κ=1.000 说明样本偏易；`correction_gate.py` 是规则参考基线而非模型，模型输出需在同一金标上复测。评测衡量「该不该纠」的判定与错误类别，不是改写句子的质量；规则基线在 R（语义／逻辑不通）类召回 20.0%，是当前最明显的短板。
+- 一键导入依赖作品一后端在线（`/api/emit`）；离线时仍走 CSV 手动导入；同一份 CSV 重复导入幂等。
 
 ## 版本记录
 
+- **v1.6.0**：纠错评测按可评估二分类系统重建。金标迁移到 `gold/`：125 条候选（6 类正例 73 + 负例 52）经 `build_sample.py` 固定种子 20261221 分层抽 10 条/类 + 负例 40、打乱编号 S001–S100 并冻结（`sample_ids.json` 含 `items_sha256`）；标注者 A（构建者）与 B（独立上下文，只见盲测句与规范）各标 100 条，Cohen's κ=1.000（Landis & Koch 几乎完全一致，样本偏易），A/B 类别分歧 2 条经仲裁归 R 并留理由（`adjudicated.jsonl`）；`correction_gate.py` 改为 6 类标签（ArtOrDet / Nn_SVA / Prep / Wci / Wform / R）；新增 `score_agreement.py`（κ + 1000 次 bootstrap CI + 逐类一致率）、`evaluate_corrector.py`（P 100.0% / R 86.7% / F0.5 0.970，95% CI 见 `results/metrics.json`）、`make_report.py`（`results/report.md`、`confusion_matrix.svg`、`agreement_by_type.svg`）；`gold/README.md` 写明标注规范、抽样与局限；测试替换为 `test_score_agreement.py`（κ 已知样例）、`test_evaluate.py`（构造 TP/FP/FN 验 P/R/F0.5）、`test_correction_eval.py`（冻结/标注/产物一致性）；CI 校验四份 `--check`。
 - **v1.5.0**：纠错量化评测与一键导入。新增 100 条人工标注金标集 `eval/correction_gold.json`（应纠 60 / 不纠 40，9 类错误）、纠错决策层 `scripts/correction_gate.py` 与评测脚本 `scripts/eval_correction.py`（Wilson 95% CI、分类别召回、平凡基线对照），规则基线 precision 100.0%、recall 93.3%、F1 0.966，报告 `eval/correction_report.md` 由 CI `--check` 校验；新增 `scripts/push_reviewlog.py`，把 `reviewlog.csv` 逐行转成符合作品一 Event 契约（v0.2.0，payload 白名单 + `event_key` 幂等）的事件 `POST /api/emit`（payload 仅 `category` G/V/S 与 `score`；默认仅回环地址、绕开系统代理；支持 `--dry-run` / `--user-id`；实测真实后端 4 行入库、重复导入不重复记账）；`tests/test_privacy.py` 放行该脚本并断言其回环限制；README 增「纠错评测」「一键导入」两节，`references/correction.md` 与 `references/note-activation.md` 同步；dist 纳入 `eval/` 与新增脚本共 35 个文件；测试 87 → 113 项。
 - **v1.4.2**：全仓口径核对。README 修正笔记侧场景标签数与全量场景标签数（91 张 / 7.5%、5565 张 / 83.1%）；`SKILL.md` 与 `part3-angle-framework.md` 的取卡示例由 `--topic` 改为 `--atlas-topic`（配抽题返回的 `atlas_scene`）；`merge_atlas.py` 文档与 `activation_deck_atlas.json` 的 `meta.note` 更新为 describe 由关键词挑出 136 张；`PRIVACY.md` 补状态文件字段，`THIRD_PARTY_NOTICES.md` 补 describe 来源；`references/scenes.md` 新增五场景与卡库 scene id 对照表，`references/activation.md` 补卡字段 `conf` 并标明 1235 条去重后为 1220 张卡；`package_skill.py` 将 `PRIVACY.md` 打入 dist（29 个文件）；新增 `tests/test_docs.py` 锁定文档数字与卡库/题库统计一致；测试 80 → 87 项。
 - **v1.4.1**：隐私条款成文并加测试守护。新增 `PRIVACY.md`（数据流向、三类落盘文件、分享前处理、完整性校验）；`tests/test_privacy.py` 断言导出 CSV 表头恒为五列元数据、样例口语原文不出现在导出文件、多余原文字段被丢弃，并对 `scripts/` 做 AST 检查确保无网络模块；新增 `scripts/make_checksums.py` 与 `SHA256SUMS`（覆盖发布文件与 dist 包哈希，CI 校验同步）；测试 68 → 80 项。

@@ -1,0 +1,1134 @@
+{
+ "meta": {
+  "source": "references/activation_deck.json（1220 张卡）与 references/upgrade.md / rescue.md 自有语料",
+  "note": "候选用语：负例为正确用法/口语可接受变体，正例为注入单一典型错误的对照句；card 字段为对应的固定表达卡（短语级），无对应卡时为空",
+  "count": 125
+ },
+ "candidates": [
+  {
+   "cid": "P-Art-01",
+   "bucket": "ArtOrDet",
+   "should_correct": true,
+   "error_type": "ArtOrDet",
+   "utterance": "Daily life in big city is very busy.",
+   "card": "daily life",
+   "note": "缺冠词 a"
+  },
+  {
+   "cid": "P-Art-02",
+   "bucket": "ArtOrDet",
+   "should_correct": true,
+   "error_type": "ArtOrDet",
+   "utterance": "In long run, learning English is good for my career.",
+   "card": "in the long run",
+   "note": "缺冠词 the"
+  },
+  {
+   "cid": "P-Art-03",
+   "bucket": "ArtOrDet",
+   "should_correct": true,
+   "error_type": "ArtOrDet",
+   "utterance": "At moment, I am preparing for the exam.",
+   "card": "at the moment",
+   "note": "缺冠词 the"
+  },
+  {
+   "cid": "P-Art-04",
+   "bucket": "ArtOrDet",
+   "should_correct": true,
+   "error_type": "ArtOrDet",
+   "utterance": "I spend a lot of time on road for work.",
+   "card": "on the road",
+   "note": "缺冠词 the"
+  },
+  {
+   "cid": "P-Art-05",
+   "bucket": "ArtOrDet",
+   "should_correct": true,
+   "error_type": "ArtOrDet",
+   "utterance": "The new policy changed my life for better.",
+   "card": "for the better",
+   "note": "缺冠词 the"
+  },
+  {
+   "cid": "P-Art-06",
+   "bucket": "ArtOrDet",
+   "should_correct": true,
+   "error_type": "ArtOrDet",
+   "utterance": "I need couple of days to finish the report.",
+   "card": "a couple of days",
+   "note": "缺冠词 a"
+  },
+  {
+   "cid": "P-Art-07",
+   "bucket": "ArtOrDet",
+   "should_correct": true,
+   "error_type": "ArtOrDet",
+   "utterance": "The shop offers wide range of products.",
+   "card": "a range of sth",
+   "note": "缺冠词 a"
+  },
+  {
+   "cid": "P-Art-08",
+   "bucket": "ArtOrDet",
+   "should_correct": true,
+   "error_type": "ArtOrDet",
+   "utterance": "She has wealth of experience in teaching.",
+   "card": "a wealth of sth",
+   "note": "缺冠词 a"
+  },
+  {
+   "cid": "P-Art-09",
+   "bucket": "ArtOrDet",
+   "should_correct": true,
+   "error_type": "ArtOrDet",
+   "utterance": "He is strong candidate for the job.",
+   "card": "a candidate for sth",
+   "note": "缺冠词 a"
+  },
+  {
+   "cid": "P-Art-10",
+   "bucket": "ArtOrDet",
+   "should_correct": true,
+   "error_type": "ArtOrDet",
+   "utterance": "She received job offer from a big company.",
+   "card": "job offer",
+   "note": "缺冠词 a"
+  },
+  {
+   "cid": "P-Art-11",
+   "bucket": "ArtOrDet",
+   "should_correct": true,
+   "error_type": "ArtOrDet",
+   "utterance": "I have strong preference for tea.",
+   "card": "a preference for",
+   "note": "缺冠词 a"
+  },
+  {
+   "cid": "P-Art-12",
+   "bucket": "ArtOrDet",
+   "should_correct": true,
+   "error_type": "ArtOrDet",
+   "utterance": "Sorry, I am in hurry this morning.",
+   "card": "in a hurry",
+   "note": "缺冠词 a"
+  },
+  {
+   "cid": "P-Nn-01",
+   "bucket": "Nn_SVA",
+   "should_correct": true,
+   "error_type": "Nn_SVA",
+   "utterance": "He make progress in English every day.",
+   "card": "make progress",
+   "note": "主谓一致：第三人称单数"
+  },
+  {
+   "cid": "P-Nn-02",
+   "bucket": "Nn_SVA",
+   "should_correct": true,
+   "error_type": "Nn_SVA",
+   "utterance": "People is friendly to visitors in my hometown.",
+   "card": "be friendly to sb",
+   "note": "主谓一致：people 作复数"
+  },
+  {
+   "cid": "P-Nn-03",
+   "bucket": "Nn_SVA",
+   "should_correct": true,
+   "error_type": "Nn_SVA",
+   "utterance": "My sister are fond of cooking.",
+   "card": "be fond of",
+   "note": "主谓一致：单数主语配 are"
+  },
+  {
+   "cid": "P-Nn-04",
+   "bucket": "Nn_SVA",
+   "should_correct": true,
+   "error_type": "Nn_SVA",
+   "utterance": "The result of the exam depend on how hard you work.",
+   "card": "depend on",
+   "note": "主谓一致：中心词 result 为单数"
+  },
+  {
+   "cid": "P-Nn-05",
+   "bucket": "Nn_SVA",
+   "should_correct": true,
+   "error_type": "Nn_SVA",
+   "utterance": "The range of activities are very wide in our school.",
+   "card": "a range of sth",
+   "note": "主谓一致：the range of 作单数"
+  },
+  {
+   "cid": "P-Nn-06",
+   "bucket": "Nn_SVA",
+   "should_correct": true,
+   "error_type": "Nn_SVA",
+   "utterance": "My parents cares for me very much.",
+   "card": "care for sb",
+   "note": "主谓一致：复数主语配 -s 动词"
+  },
+  {
+   "cid": "P-Nn-07",
+   "bucket": "Nn_SVA",
+   "should_correct": true,
+   "error_type": "Nn_SVA",
+   "utterance": "She got two job offer yesterday.",
+   "card": "job offer",
+   "note": "名词单复数：two 后接复数"
+  },
+  {
+   "cid": "P-Nn-08",
+   "bucket": "Nn_SVA",
+   "should_correct": true,
+   "error_type": "Nn_SVA",
+   "utterance": "There are three candidate for this position.",
+   "card": "a candidate for sth",
+   "note": "名词单复数：three 后接复数"
+  },
+  {
+   "cid": "P-Nn-09",
+   "bucket": "Nn_SVA",
+   "should_correct": true,
+   "error_type": "Nn_SVA",
+   "utterance": "I need two set of keys.",
+   "card": "a set of sth",
+   "note": "名词单复数：two sets"
+  },
+  {
+   "cid": "P-Nn-10",
+   "bucket": "Nn_SVA",
+   "should_correct": true,
+   "error_type": "Nn_SVA",
+   "utterance": "Different people have different preference.",
+   "card": "a preference for",
+   "note": "名词单复数：different 后接复数"
+  },
+  {
+   "cid": "P-Nn-11",
+   "bucket": "Nn_SVA",
+   "should_correct": true,
+   "error_type": "Nn_SVA",
+   "utterance": "My cousin and his wife are civil servant.",
+   "card": "civil servant",
+   "note": "名词单复数：are 后接复数"
+  },
+  {
+   "cid": "P-Nn-12",
+   "bucket": "Nn_SVA",
+   "should_correct": true,
+   "error_type": "Nn_SVA",
+   "utterance": "He is one of the brain worker in this company.",
+   "card": "a brain worker",
+   "note": "名词单复数：one of the + 复数"
+  },
+  {
+   "cid": "P-Prep-01",
+   "bucket": "Prep",
+   "should_correct": true,
+   "error_type": "Prep",
+   "utterance": "It depends of the weather.",
+   "card": "depend on",
+   "note": "depend on"
+  },
+  {
+   "cid": "P-Prep-02",
+   "bucket": "Prep",
+   "should_correct": true,
+   "error_type": "Prep",
+   "utterance": "She applied the position of sales manager.",
+   "card": "apply for sth",
+   "note": "apply for 缺 for"
+  },
+  {
+   "cid": "P-Prep-03",
+   "bucket": "Prep",
+   "should_correct": true,
+   "error_type": "Prep",
+   "utterance": "We arrived to the airport at nine.",
+   "card": "arrive at/in",
+   "note": "arrive at/in，不用 to"
+  },
+  {
+   "cid": "P-Prep-04",
+   "bucket": "Prep",
+   "should_correct": true,
+   "error_type": "Prep",
+   "utterance": "He is capable to do this job.",
+   "card": "be capable of sth",
+   "note": "capable of doing"
+  },
+  {
+   "cid": "P-Prep-05",
+   "bucket": "Prep",
+   "should_correct": true,
+   "error_type": "Prep",
+   "utterance": "We should focus in our study.",
+   "card": "focus on",
+   "note": "focus on"
+  },
+  {
+   "cid": "P-Prep-06",
+   "bucket": "Prep",
+   "should_correct": true,
+   "error_type": "Prep",
+   "utterance": "I am satisfied to my current job.",
+   "card": "be satisfied with",
+   "note": "satisfied with"
+  },
+  {
+   "cid": "P-Prep-07",
+   "bucket": "Prep",
+   "should_correct": true,
+   "error_type": "Prep",
+   "utterance": "Parents are responsible of their children's safety.",
+   "card": "be responsible for",
+   "note": "responsible for"
+  },
+  {
+   "cid": "P-Prep-08",
+   "bucket": "Prep",
+   "should_correct": true,
+   "error_type": "Prep",
+   "utterance": "Many people object the new plan.",
+   "card": "object to",
+   "note": "object to 缺 to"
+  },
+  {
+   "cid": "P-Prep-09",
+   "bucket": "Prep",
+   "should_correct": true,
+   "error_type": "Prep",
+   "utterance": "They accused him for stealing the money.",
+   "card": "accuse sb of sth",
+   "note": "accuse sb of"
+  },
+  {
+   "cid": "P-Prep-10",
+   "bucket": "Prep",
+   "should_correct": true,
+   "error_type": "Prep",
+   "utterance": "We should attach importance on environmental protection.",
+   "card": "attach importance to sth",
+   "note": "attach importance to"
+  },
+  {
+   "cid": "P-Prep-11",
+   "bucket": "Prep",
+   "should_correct": true,
+   "error_type": "Prep",
+   "utterance": "We must act in accordance to the law.",
+   "card": "in accordance with",
+   "note": "in accordance with"
+  },
+  {
+   "cid": "P-Prep-12",
+   "bucket": "Prep",
+   "should_correct": true,
+   "error_type": "Prep",
+   "utterance": "We should be aware about the risks.",
+   "card": "be aware of",
+   "note": "aware of"
+  },
+  {
+   "cid": "P-Wci-01",
+   "bucket": "Wci",
+   "should_correct": true,
+   "error_type": "Wci",
+   "utterance": "I want to learn knowledge about history.",
+   "card": "",
+   "note": "learn knowledge → gain/acquire knowledge"
+  },
+  {
+   "cid": "P-Wci-02",
+   "bucket": "Wci",
+   "should_correct": true,
+   "error_type": "Wci",
+   "utterance": "I did a mistake in the exam.",
+   "card": "",
+   "note": "make a mistake"
+  },
+  {
+   "cid": "P-Wci-03",
+   "bucket": "Wci",
+   "should_correct": true,
+   "error_type": "Wci",
+   "utterance": "Can you make a photo for me?",
+   "card": "",
+   "note": "take a photo"
+  },
+  {
+   "cid": "P-Wci-04",
+   "bucket": "Wci",
+   "should_correct": true,
+   "error_type": "Wci",
+   "utterance": "He said the truth at last.",
+   "card": "",
+   "note": "tell the truth"
+  },
+  {
+   "cid": "P-Wci-05",
+   "bucket": "Wci",
+   "should_correct": true,
+   "error_type": "Wci",
+   "utterance": "We should do progress every day.",
+   "card": "make progress",
+   "note": "make progress"
+  },
+  {
+   "cid": "P-Wci-06",
+   "bucket": "Wci",
+   "should_correct": true,
+   "error_type": "Wci",
+   "utterance": "Please do a decision quickly.",
+   "card": "",
+   "note": "make a decision"
+  },
+  {
+   "cid": "P-Wci-07",
+   "bucket": "Wci",
+   "should_correct": true,
+   "error_type": "Wci",
+   "utterance": "I opened the light in the living room.",
+   "card": "",
+   "note": "turn on the light"
+  },
+  {
+   "cid": "P-Wci-08",
+   "bucket": "Wci",
+   "should_correct": true,
+   "error_type": "Wci",
+   "utterance": "I made a party last weekend.",
+   "card": "",
+   "note": "have a party"
+  },
+  {
+   "cid": "P-Wci-09",
+   "bucket": "Wci",
+   "should_correct": true,
+   "error_type": "Wci",
+   "utterance": "The price of this bag is very expensive.",
+   "card": "",
+   "note": "price 用 high"
+  },
+  {
+   "cid": "P-Wci-10",
+   "bucket": "Wci",
+   "should_correct": true,
+   "error_type": "Wci",
+   "utterance": "I want to improve my English level.",
+   "card": "",
+   "note": "improve my English"
+  },
+  {
+   "cid": "P-Wci-11",
+   "bucket": "Wci",
+   "should_correct": true,
+   "error_type": "Wci",
+   "utterance": "I have to eat medicine every day.",
+   "card": "",
+   "note": "take medicine"
+  },
+  {
+   "cid": "P-Wci-12",
+   "bucket": "Wci",
+   "should_correct": true,
+   "error_type": "Wci",
+   "utterance": "The traffic is very crowded in the morning.",
+   "card": "traffic jam",
+   "note": "traffic 用 heavy/busy"
+  },
+  {
+   "cid": "P-Wf-01",
+   "bucket": "Wform",
+   "should_correct": true,
+   "error_type": "Wform",
+   "utterance": "I very like this song.",
+   "card": "",
+   "note": "very 不能修饰动词"
+  },
+  {
+   "cid": "P-Wf-02",
+   "bucket": "Wform",
+   "should_correct": true,
+   "error_type": "Wform",
+   "utterance": "I am very boring in this class.",
+   "card": "be bored with/be fed up with/be tired of",
+   "note": "-ed/-ing 形容词混淆"
+  },
+  {
+   "cid": "P-Wf-03",
+   "bucket": "Wform",
+   "should_correct": true,
+   "error_type": "Wform",
+   "utterance": "He speaks English very good.",
+   "card": "",
+   "note": "副词 very well"
+  },
+  {
+   "cid": "P-Wf-04",
+   "bucket": "Wform",
+   "should_correct": true,
+   "error_type": "Wform",
+   "utterance": "I am interesting in history.",
+   "card": "",
+   "note": "interested in"
+  },
+  {
+   "cid": "P-Wf-05",
+   "bucket": "Wform",
+   "should_correct": true,
+   "error_type": "Wform",
+   "utterance": "I suggested him to go home early.",
+   "card": "",
+   "note": "suggest 不接 sb to do"
+  },
+  {
+   "cid": "P-Wf-06",
+   "bucket": "Wform",
+   "should_correct": true,
+   "error_type": "Wform",
+   "utterance": "I am looking forward to see you.",
+   "card": "",
+   "note": "look forward to doing"
+  },
+  {
+   "cid": "P-Wf-07",
+   "bucket": "Wform",
+   "should_correct": true,
+   "error_type": "Wform",
+   "utterance": "My teacher always encourages me study hard.",
+   "card": "encourage sb to do",
+   "note": "encourage sb to do 缺 to"
+  },
+  {
+   "cid": "P-Wf-08",
+   "bucket": "Wform",
+   "should_correct": true,
+   "error_type": "Wform",
+   "utterance": "I will can finish it tomorrow.",
+   "card": "",
+   "note": "情态动词不能叠加"
+  },
+  {
+   "cid": "P-Wf-09",
+   "bucket": "Wform",
+   "should_correct": true,
+   "error_type": "Wform",
+   "utterance": "I don't know what should I do.",
+   "card": "",
+   "note": "间接疑问句语序"
+  },
+  {
+   "cid": "P-Wf-10",
+   "bucket": "Wform",
+   "should_correct": true,
+   "error_type": "Wform",
+   "utterance": "Yesterday I go to the park with my friend.",
+   "card": "",
+   "note": "过去时间用过去式"
+  },
+  {
+   "cid": "P-Wf-11",
+   "bucket": "Wform",
+   "should_correct": true,
+   "error_type": "Wform",
+   "utterance": "I have went to Beijing three times.",
+   "card": "",
+   "note": "have + 过去分词"
+  },
+  {
+   "cid": "P-Wf-12",
+   "bucket": "Wform",
+   "should_correct": true,
+   "error_type": "Wform",
+   "utterance": "He has came back from London.",
+   "card": "",
+   "note": "has + 过去分词 come"
+  },
+  {
+   "cid": "P-Wf-13",
+   "bucket": "Wform",
+   "should_correct": true,
+   "error_type": "Wform",
+   "utterance": "I am living here since 2020.",
+   "card": "",
+   "note": "since 用现在完成时"
+  },
+  {
+   "cid": "P-R-01",
+   "bucket": "R",
+   "should_correct": true,
+   "error_type": "R",
+   "utterance": "Can you borrow me your pen?",
+   "card": "",
+   "note": "borrow/lend 方向说反"
+  },
+  {
+   "cid": "P-R-02",
+   "bucket": "R",
+   "should_correct": true,
+   "error_type": "R",
+   "utterance": "My teacher learned us how to write essays.",
+   "card": "",
+   "note": "learn/teach 角色说反"
+  },
+  {
+   "cid": "P-R-03",
+   "bucket": "R",
+   "should_correct": true,
+   "error_type": "R",
+   "utterance": "I didn't see nothing in the room.",
+   "card": "",
+   "note": "双重否定导致语义相反"
+  },
+  {
+   "cid": "P-R-04",
+   "bucket": "R",
+   "should_correct": true,
+   "error_type": "R",
+   "utterance": "I borrowed him my bike yesterday.",
+   "card": "",
+   "note": "borrow/lend 方向说反"
+  },
+  {
+   "cid": "P-R-05",
+   "bucket": "R",
+   "should_correct": true,
+   "error_type": "R",
+   "utterance": "My mother's sister is my uncle.",
+   "card": "",
+   "note": "亲属称谓说错，语义不通"
+  },
+  {
+   "cid": "P-R-06",
+   "bucket": "R",
+   "should_correct": true,
+   "error_type": "R",
+   "utterance": "I like winter because it is very hot.",
+   "card": "",
+   "note": "原因与常识矛盾，语义不通"
+  },
+  {
+   "cid": "P-R-07",
+   "bucket": "R",
+   "should_correct": true,
+   "error_type": "R",
+   "utterance": "I am the only child, but I have a sister.",
+   "card": "",
+   "note": "前后矛盾，语义不通"
+  },
+  {
+   "cid": "P-R-08",
+   "bucket": "R",
+   "should_correct": true,
+   "error_type": "R",
+   "utterance": "The bag is cheap, so I can't afford it.",
+   "card": "",
+   "note": "因果矛盾，语义不通"
+  },
+  {
+   "cid": "P-R-09",
+   "bucket": "R",
+   "should_correct": true,
+   "error_type": "R",
+   "utterance": "I ran out of money, so I bought a new car.",
+   "card": "",
+   "note": "因果矛盾，语义不通"
+  },
+  {
+   "cid": "P-R-10",
+   "bucket": "R",
+   "should_correct": true,
+   "error_type": "R",
+   "utterance": "I didn't eat breakfast, so I am very full now.",
+   "card": "",
+   "note": "因果矛盾，语义不通"
+  },
+  {
+   "cid": "P-R-11",
+   "bucket": "R",
+   "should_correct": true,
+   "error_type": "R",
+   "utterance": "Please remember me to bring the book.",
+   "card": "",
+   "note": "remember/remind 说反"
+  },
+  {
+   "cid": "P-R-12",
+   "bucket": "R",
+   "should_correct": true,
+   "error_type": "R",
+   "utterance": "She is very generous, but she never shares anything with others.",
+   "card": "",
+   "note": "前后矛盾，语义不通"
+  },
+  {
+   "cid": "N-01",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "I booked the ticket in advance.",
+   "card": "in advance",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-02",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "We met on board the ferry.",
+   "card": "on board",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-03",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "The train arrived on schedule.",
+   "card": "on schedule",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-04",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "I am fond of jazz music.",
+   "card": "be fond of",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-05",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "She applied for a job in a bank.",
+   "card": "apply for sth",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-06",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "We should focus on our study.",
+   "card": "focus on",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-07",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "He is capable of doing this job.",
+   "card": "be capable of sth",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-08",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "I am satisfied with my current job.",
+   "card": "be satisfied with",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-09",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "Parents are responsible for their children's safety.",
+   "card": "be responsible for",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-10",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "Many people object to the new plan.",
+   "card": "object to",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-11",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "They accused him of stealing the money.",
+   "card": "accuse sb of sth",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-12",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "We should attach importance to environmental protection.",
+   "card": "attach importance to sth",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-13",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "We must act in accordance with the law.",
+   "card": "in accordance with",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-14",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "I am busy at the moment.",
+   "card": "at the moment",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-15",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "It depends on the weather.",
+   "card": "depend on",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-16",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "He makes progress in English every day.",
+   "card": "make progress",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-17",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "The result of the exam depends on how hard you work.",
+   "card": "depend on",
+   "note": "正确用法（与正例 P-Nn-04 对照）"
+  },
+  {
+   "cid": "N-18",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "The range of activities is very wide in our school.",
+   "card": "a range of sth",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-19",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "She got two job offers yesterday.",
+   "card": "job offer",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-20",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "There are three candidates for this position.",
+   "card": "a candidate for sth",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-21",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "I need two sets of keys.",
+   "card": "a set of sth",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-22",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "My cousin and his wife are civil servants.",
+   "card": "civil servant",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-23",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "He is one of the brain workers in this company.",
+   "card": "a brain worker",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-24",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "The library has a wealth of information about history.",
+   "card": "a wealth of sth",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-25",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "I made a mistake in the exam.",
+   "card": "",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-26",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "Can you take a photo for me?",
+   "card": "",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-27",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "He told the truth at last.",
+   "card": "",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-28",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "We make progress every day.",
+   "card": "",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-29",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "Please make a decision quickly.",
+   "card": "",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-30",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "I turned on the light in the living room.",
+   "card": "",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-31",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "I had a party last weekend.",
+   "card": "",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-32",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "The price of this bag is very high.",
+   "card": "",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-33",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "I want to improve my English.",
+   "card": "",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-34",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "I have to take medicine every day.",
+   "card": "",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-35",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "The traffic is very heavy today.",
+   "card": "traffic jam",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-36",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "I really like this song.",
+   "card": "",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-37",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "I am very bored in this class.",
+   "card": "be bored with/be fed up with/be tired of",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-38",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "He speaks English very well.",
+   "card": "",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-39",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "I am interested in history.",
+   "card": "",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-40",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "My teacher always encourages me to study hard.",
+   "card": "encourage sb to do",
+   "note": "正确用法"
+  },
+  {
+   "cid": "N-41",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "Yesterday I went to the park with my friend.",
+   "card": "",
+   "note": "正确用法（与正例 P-Wf-10 对照）"
+  },
+  {
+   "cid": "N-42",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "I have been to Beijing three times.",
+   "card": "",
+   "note": "正确用法（与正例 P-Wf-11 对照）"
+  },
+  {
+   "cid": "N-43",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "He has come back from London.",
+   "card": "",
+   "note": "正确用法（与正例 P-Wf-12 对照）"
+  },
+  {
+   "cid": "N-44",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "I have lived here since 2020.",
+   "card": "",
+   "note": "正确用法（与正例 P-Wf-13 对照）"
+  },
+  {
+   "cid": "N-45",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "I'm gonna grab a coffee, wanna come?",
+   "card": "",
+   "note": "非正式口语可接受"
+  },
+  {
+   "cid": "N-46",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "Sounds good to me.",
+   "card": "",
+   "note": "口语省略可接受"
+  },
+  {
+   "cid": "N-47",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "Haven't seen you in ages!",
+   "card": "",
+   "note": "口语省略可接受"
+  },
+  {
+   "cid": "N-48",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "No worries, I'll sort it out.",
+   "card": "",
+   "note": "非正式表达可接受"
+  },
+  {
+   "cid": "N-49",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "Me too.",
+   "card": "",
+   "note": "口语可接受"
+  },
+  {
+   "cid": "N-50",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "There are less people here than yesterday.",
+   "card": "",
+   "note": "口语中 less + 复数可接受"
+  },
+  {
+   "cid": "N-51",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "Can you tell me where the station is at?",
+   "card": "",
+   "note": "口语尾置介词可接受"
+  },
+  {
+   "cid": "N-52",
+   "bucket": "negative",
+   "should_correct": false,
+   "error_type": "",
+   "utterance": "I'm good, thanks.",
+   "card": "",
+   "note": "表示“不用了”的固定说法"
+  }
+ ]
+}

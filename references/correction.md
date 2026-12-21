@@ -48,16 +48,20 @@ category 标签与作品一的错误归因体系对接，导出时用这里的�
 - 用户在做听不懂救援——先解决理解，纠错延后。
 - 不确定是不是错的（如方言、行业术语、新用法）——说"这里有几种说法，看语境"，不要武断判错。
 
-## 量化基准（100 条人工标注集）
+## 量化基准（100 条冻结样本）
 
-「只纠影响理解或学习目标的错误」在 `scripts/correction_gate.py` 里有可执行版本（规则参考实现），在 `eval/correction_gold.json`（100 条：应纠 60 / 不纠 40，9 类错误，casual 96 / formal 4）上评测：
+「只纠影响理解或学习目标的错误」在 `scripts/correction_gate.py` 里有可执行版本（规则参考基线，6 类标签），在 `gold/` 的 100 条冻结样本（该纠 60 / 不纠 40，种子 20261221，A/B 双标注，详见 `gold/README.md`）上评测：
 
-| 策略 | precision | recall | F1 |
-|---|---|---|---|
-| 全部纠 | 60.0% | 100.0% | 0.750 |
-| 规则决策层 | 100.0%（95% CI 93.6–100.0） | 93.3%（95% CI 84.1–97.4） | 0.966 |
+| 指标 | 点估计 | 95% CI（1000 次 bootstrap） |
+|---|---|---|
+| precision | 100.0% | [100.0%, 100.0%] |
+| recall | 86.7% | [76.8%, 94.5%] |
+| F0.5（precision 权重 2×） | 0.970 | [0.943, 0.989] |
+| Cohen's κ（A/B 二分类） | 1.000 | [1.000, 1.000] |
 
-混淆矩阵 TP 56 / FP 0 / FN 4 / TN 40。4 条漏报集中在未入词表的隐含错误：特指冠词（`near window`）、`prefer tea than`、过去时背景混用、`-ed/-ing` 形容词。完整分类别数字、漏报清单与局限见 `eval/correction_report.md`；重跑或校验：`python3 scripts/eval_correction.py` / `--check`。
+混淆矩阵 TP 52 / FP 0 / FN 8 / TN 40。分类别召回：ArtOrDet / Nn_SVA / Prep / Wci / Wform 均为 100%，R（语义／逻辑不通）20.0%——逻辑矛盾与语义指向错误不在词表规则覆盖范围内。完整数字、逐类一致率、漏报清单与局限见 `results/report.md`；重跑或校验：`build_sample.py` / `score_agreement.py` / `evaluate_corrector.py` / `make_report.py` 均带 `--check`。
+
+评测 6 类与上文导出用 9 类 `category` 标签的对应：`ArtOrDet`←determiner；`Nn_SVA`←noun + verb_agreement；`Prep`←preposition；`Wci`←collocation + transfer；`Wform`←word_order + tense；`R` 为语义／逻辑不通（导出时按最近类别标签归入，如词义说反记 `transfer`）。本集只代表这 100 条：构造样本、双 AI 标注者、κ=1.000 说明偏易，不外推。
 
 ## 复盘时的错误清单格式
 

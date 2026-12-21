@@ -43,6 +43,6 @@ python3 scripts/prepare_part3.py --raw /path/to/raw-bank.json
 python3 scripts/build_activation_deck.py --source /path/to/app_v9_source.html
 ```
 
-## 5. 纠错评测集（`eval/correction_gold.json`）
+## 5. 纠错评测集（`gold/`）
 
-本仓库原创构造的 100 条学习者输出样本与标注（应纠 60 / 不纠 40），不含任何第三方语料，可随本仓库自由使用。
+本仓库原创构造的候选句与标注（`gold/candidates.json` 125 条 → 冻结 100 条；A/B 双标注与仲裁），锚定自有卡库 `references/activation_deck.json` 与 `references/upgrade.md` / `rescue.md`，不含任何第三方语料，可随本仓库自由使用。
