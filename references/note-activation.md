@@ -1,5 +1,7 @@
 # 笔记激活与复习日志导出
 
+> 状态：**【方法记录】** 复习日志导出格式与 Event 契约映射。
+
 口语里说错的句子、想不起来的短语，聊完就忘是本 Skill 要解决的最后一环。做法是把它们导出成「雅思遗忘体检」可导入的复习日志，交给作品一的 FSRS-5 算法安排间隔复习。两个作品独立，只靠这个 CSV 格式对接。
 
 ## 导出流程
@@ -29,6 +31,22 @@ user_id,item_id,gap_days,outcome,category
 `outcome` 的判定：复盘清单里"重说 = 已改正"填 1，"仍错 / 未重说"填 0。待激活短语按"本轮是否主动用上"填，用上 1，没用上 0。
 
 作品一收到 CSV 后按 `gap_days` 和 `outcome` 计算记忆状态并排期；本 Skill 不计算，不写 FSRS 状态。
+
+## 一键导入桥（Event 契约 v0.2.0）
+
+作品一后端在线时，`scripts/push_reviewlog.py --csv <路径>` 把 CSV 逐行转成 Event 写入证据总线（`POST /api/emit`）；`--dry-run` 只打印将要发送的 Event，`--user-id` 覆盖 CSV 的 `user_id`。
+
+| CSV 列 | Event 字段 | 映射 |
+|---|---|---|
+| `item_id` | `item_id` | 整数，0..1,000,000 |
+| `outcome` | `severity` / `payload.score` | 0 → `major`（grade 0，Again），score 0.0；1 → `style`（grade 2，Good），score 1.0 |
+| `category` | `event_type` / `payload.category` | `transfer` → `chinglish`，其余 → `speak`；9 类映射到 G/V/S：determiner / noun / preposition / word_order / verb_agreement / tense → `G`，collocation / transfer → `V`，register → `S`（`P` 发音本 Skill 不产出） |
+| `user_id` | 查询参数 `user_id` | 命令行 `--user-id` 优先，否则用 CSV 的 `user_id`；需匹配 `^[A-Za-z0-9_.:-]{1,64}$` |
+| — | `source_agent` | 固定 `scene-speaking-coach` |
+| — | `event_key` | `ssc:<CSV sha256 前 16 位>:<行号>`；同一份 CSV 重复导入返回原事件 id，不重复记账 |
+| `gap_days` | 不发送 | 事件库按 `ts` 重放，无落点；CSV 仍保留该列 |
+
+限制：作品一 Event 契约只接受白名单 payload（拒绝原文与任意元数据），因此只发 `payload.category`（G/V/S）与 `payload.score`；目标默认只接受回环地址（`127.0.0.1` / `localhost` / `::1`），传外网地址会被拒绝，且本机回环请求显式绕开系统代理。
 
 ## 待激活短语的来源
 

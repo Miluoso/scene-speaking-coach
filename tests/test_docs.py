@@ -78,13 +78,50 @@ class ReadmeStatsTest(unittest.TestCase):
             for s in stale:
                 self.assertNotIn(s, text, f"{name} 仍含旧口径：{s}")
 
-    def test_skill_version_matches_readme_latest(self):
+    def test_skill_version_matches_history_latest(self):
         skill = (ROOT / "SKILL.md").read_text(encoding="utf-8")
         m = re.search(r"^version:\s*(\S+)", skill, re.M)
         self.assertTrue(m, "SKILL.md 缺少 version")
-        versions = re.findall(r"^- \*\*v([\d.]+)\*\*", self.readme, re.M)
-        self.assertTrue(versions, "README 没有版本记录")
-        self.assertEqual(m.group(1), versions[0], "SKILL.md version 与 README 最新版本记录不一致")
+        history = (ROOT / "docs" / "HISTORY.md").read_text(encoding="utf-8")
+        versions = re.findall(r"^- \*\*v([\d.]+)\*\*", history, re.M)
+        self.assertTrue(versions, "docs/HISTORY.md 没有版本记录")
+        self.assertEqual(m.group(1), versions[0], "SKILL.md version 与 docs/HISTORY.md 最新版本记录不一致")
+
+    def test_readme_has_no_version_log(self):
+        """版本记录只在 docs/HISTORY.md，README 只留链接。"""
+        self.assertNotRegex(self.readme, r"(?m)^- \*\*v[\d.]+\*\*")
+        self.assertIn("docs/HISTORY.md", self.readme)
+        self.assertIn("docs/INDEX.md", self.readme)
+
+
+class DocsNavigationTest(unittest.TestCase):
+    STATUS = ("**【当前有效】**", "**【历史快照·结论已撤回】**", "**【方法记录】**")
+
+    def test_every_doc_has_status_line(self):
+        targets = sorted(REFS.glob("*.md")) + [
+            ROOT / "gold" / "README.md", ROOT / "results" / "report.md",
+            ROOT / "docs" / "HISTORY.md",
+        ]
+        for p in targets:
+            head = "\n".join(p.read_text(encoding="utf-8").splitlines()[:6])
+            self.assertTrue(any(s in head for s in self.STATUS), f"{p.name} 开头缺少三态状态标注")
+
+    def test_index_covers_all_docs(self):
+        index = (ROOT / "docs" / "INDEX.md").read_text(encoding="utf-8")
+        for p in sorted(REFS.glob("*.md")):
+            self.assertIn(f"references/{p.name}", index, f"docs/INDEX.md 未列出 {p.name}")
+        for rel in ("README.md", "results/report.md", "gold/README.md", "PRIVACY.md",
+                    "THIRD_PARTY_NOTICES.md", "HISTORY.md"):
+            self.assertIn(rel, index, f"docs/INDEX.md 未列出 {rel}")
+        self.assertIn("**【当前有效】**", index)
+        self.assertIn("**【历史快照·结论已撤回】**", index)
+        self.assertIn("**【方法记录】**", index)
+
+    def test_withdrawn_numbers_marked_in_history(self):
+        history = (ROOT / "docs" / "HISTORY.md").read_text(encoding="utf-8")
+        self.assertIn("撤回", history)
+        self.assertIn("93.3%", history, "撤回的旧数字应保留在 HISTORY 而不是静默删除")
+        self.assertIn("**【历史快照·结论已撤回】**", history)
 
 
 if __name__ == "__main__":
